@@ -1,66 +1,102 @@
 {
-  "generated_at": "2026-12-06T15:04:21.541968+00:00",
+  "generated_at": "2026-12-06T22:26:53.517257+00:00",
   "count": 50,
   "articles": [
     {
       "source": "TechCrunch",
       "flag": "US",
       "category": "startup",
-      "title_en": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary_en": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "published": "Sat, 05 Dec 2026 20:22:40 +0000",
-      "title_th": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary_th": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+      "title_en": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary_en": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "published": "Sun, 06 Dec 2026 21:42:49 +0000",
+      "title_th": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary_th": "Anything is recommending that its app-building customers migrate to rival Replit."
     },
     {
       "source": "TechCrunch",
       "flag": "US",
       "category": "startup",
-      "title_en": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary_en": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "published": "Sat, 05 Dec 2026 18:51:03 +0000",
-      "title_th": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary_th": "YouTube stopped short of removing or fully demonetizing AI-generated music."
-    },
-    {
-      "source": "TechCrunch",
-      "flag": "US",
-      "category": "review",
-      "title_en": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-      "summary_en": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.13.39-PM.png?resize=1200,902",
-      "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-      "published": "Sat, 05 Dec 2026 17:00:00 +0000",
-      "title_th": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-      "summary_th": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors."
+      "title_en": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary_en": "This was probably inevitable.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "published": "Sun, 06 Dec 2026 21:03:40 +0000",
+      "title_th": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary_th": "This was probably inevitable."
     },
     {
       "source": "TechCrunch",
       "flag": "US",
       "category": "startup",
-      "title_en": "Jensen Huang does not recall",
-      "summary_en": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
-      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "published": "Sat, 05 Dec 2026 16:45:11 +0000",
-      "title_th": "Jensen Huang does not recall",
-      "summary_th": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+      "title_en": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary_en": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "published": "Sun, 06 Dec 2026 20:29:22 +0000",
+      "title_th": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary_th": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
     },
     {
       "source": "TechCrunch",
       "flag": "US",
       "category": "startup",
-      "title_en": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "summary_en": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675",
-      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-      "published": "Sat, 05 Dec 2026 16:15:00 +0000",
-      "title_th": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "summary_th": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI."
+      "title_en": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "summary_en": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/laura-major-motional.jpg?resize=1200,800",
+      "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "published": "Sun, 06 Dec 2026 17:05:00 +0000",
+      "title_th": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "summary_th": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
+    },
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "startup",
+      "title_en": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary_en": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "published": "Sun, 06 Dec 2026 16:32:36 +0000",
+      "title_th": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary_th": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "software",
+      "title_en": "Apple could build an App Store for AI agents",
+      "summary_en": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "published": "2026-12-06T14:11:59-05:00",
+      "title_th": "Apple could build an App Store for AI agents",
+      "summary_th": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "software",
+      "title_en": "The uncredited father of the CD has died",
+      "summary_en": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&strip=all&crop=0%2C10.737667300434%2C100%2C78.524665399133&w=1200",
+      "link": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "published": "2026-12-06T13:25:27-05:00",
+      "title_th": "The uncredited father of the CD has died",
+      "summary_th": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "gadget",
+      "title_en": "YouTube is demonetizing AI music",
+      "summary_en": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "published": "2026-12-06T11:21:15-05:00",
+      "title_th": "YouTube is demonetizing AI music",
+      "summary_th": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]"
     },
     {
       "source": "The Verge",
@@ -85,42 +121,6 @@
       "published": "2026-12-06T08:00:00-05:00",
       "title_th": "There are too many yearly app recaps",
       "summary_th": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "software",
-      "title_en": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "summary_en": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0%2C10.782006784713%2C100%2C78.435986430574&w=1200",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "published": "2026-12-05T17:46:47-05:00",
-      "title_th": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "summary_th": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "gadget",
-      "title_en": "Yo, one of the most pointless apps ever, is back",
-      "summary_en": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&strip=all&crop=4.6537414965986%2C0%2C90.692517006803%2C100&w=1200",
-      "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-      "published": "2026-12-05T15:55:57-05:00",
-      "title_th": "Yo, one of the most pointless apps ever, is back",
-      "summary_th": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "gadget",
-      "title_en": "Fortnite launches its ‘next era’ with a new way to play",
-      "summary_en": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-      "published": "2026-12-05T15:33:04-05:00",
-      "title_th": "Fortnite launches its ‘next era’ with a new way to play",
-      "summary_th": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]"
     },
     {
       "source": "Ars Technica",
@@ -305,62 +305,62 @@
     {
       "source": "Engadget",
       "flag": "US",
-      "category": "gadget",
-      "title_en": "How to properly clean a keyboard",
-      "summary_en": "Regular cleaning helps any keyboard last longer. Find the right tools and steps for laptop, membrane and mechanical models, from quick wipes to keycap soaks.",
-      "image": "https://www.engadget.com/img/gallery/how-to-properly-clean-a-keyboard/l-intro-1796216579.jpg",
-      "link": "https://www.engadget.com/2333604/how-to-clean-keyboard/",
-      "published": "Sun, 06 Dec 2026 14:30:00 +0000",
-      "title_th": "How to properly clean a keyboard",
-      "summary_th": "Regular cleaning helps any keyboard last longer. Find the right tools and steps for laptop, membrane and mechanical models, from quick wipes to keycap soaks."
+      "category": "chip",
+      "title_en": "4 ways to test your PC's power supply and find out if it's failing",
+      "summary_en": "You can't always rely on symptoms to figure out whether you have a faulty PSU or some other component has failed, so these PSU tests can be very useful.",
+      "image": "https://www.engadget.com/img/gallery/4-ways-to-test-your-pcs-power-supply-and-find-out-if-its-failing/l-intro-1796270378.jpg",
+      "link": "https://www.engadget.com/2334454/how-to-test-your-pc-power-supply/",
+      "published": "Sun, 06 Dec 2026 21:45:00 +0000",
+      "title_th": "4 ways to test your PC's power supply and find out if it's failing",
+      "summary_th": "You can't always rely on symptoms to figure out whether you have a faulty PSU or some other component has failed, so these PSU tests can be very useful."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "Four reasons why you might want to rethink building your own server",
-      "summary_en": "Rising hardware costs are making this decision trickier than it used to be.",
-      "image": "https://www.engadget.com/img/gallery/four-reasons-why-you-might-want-to-rethink-building-your-own-server/l-intro-1796226167.jpg",
-      "link": "https://www.engadget.com/2333508/disadvantages-of-building-own-home-server/",
-      "published": "Sun, 06 Dec 2026 14:00:00 +0000",
-      "title_th": "Four reasons why you might want to rethink building your own server",
-      "summary_th": "Rising hardware costs are making this decision trickier than it used to be."
+      "title_en": "Why do TVs use HDMI instead of DisplayPort?",
+      "summary_en": "Wondering why your new TV uses HDMI instead of DisplayPort? Here is why HDMI maintains its iron grip on the living room entertainment market.",
+      "image": "https://www.engadget.com/img/gallery/why-do-tvs-use-hdmi-instead-of-displayport/l-intro-1795623549.jpg",
+      "link": "https://www.engadget.com/2334573/why-tvs-use-hdmi-not-displayport/",
+      "published": "Sun, 06 Dec 2026 21:30:00 +0000",
+      "title_th": "Why do TVs use HDMI instead of DisplayPort?",
+      "summary_th": "Wondering why your new TV uses HDMI instead of DisplayPort? Here is why HDMI maintains its iron grip on the living room entertainment market."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "How to stop Outlook from syncing your personal data to Microsoft Cloud",
-      "summary_en": "To keep your email and other data off of Microsoft Cloud servers when using the Outlook app, there are some privacy and synchronization settings to modify.",
-      "image": "https://www.engadget.com/img/gallery/how-to-stop-outlook-from-syncing-your-personal-data-to-microsoft-cloud/l-intro-1796225216.jpg",
-      "link": "https://www.engadget.com/2333475/stop-outlook-from-syncing-to-microsoft-cloud/",
-      "published": "Sun, 06 Dec 2026 13:45:00 +0000",
-      "title_th": "How to stop Outlook from syncing your personal data to Microsoft Cloud",
-      "summary_th": "To keep your email and other data off of Microsoft Cloud servers when using the Outlook app, there are some privacy and synchronization settings to modify."
+      "title_en": "How Google Maps uses AI to forecast traffic",
+      "summary_en": "Google Maps' ability to predict traffic and suggest alternate routes on the fly unsurprisingly relies on the firm's AI smarts. Here's how it all comes together.",
+      "image": "https://www.engadget.com/img/gallery/how-google-maps-uses-ai-to-forecast-traffic/l-intro-1796280491.jpg",
+      "link": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
+      "published": "Sun, 06 Dec 2026 21:15:00 +0000",
+      "title_th": "How Google Maps uses AI to forecast traffic",
+      "summary_th": "Google Maps' ability to predict traffic and suggest alternate routes on the fly unsurprisingly relies on the firm's AI smarts. Here's how it all comes together."
     },
     {
       "source": "Engadget",
       "flag": "US",
-      "category": "gadget",
-      "title_en": "How to cast any device to your Google TV",
-      "summary_en": "Use this guide to cast from Android, iPhone, iPad or Chrome to a Google TV. It covers Wi-Fi requirements, app casting, screen mirroring and Cast settings.",
-      "image": "https://www.engadget.com/img/gallery/how-to-cast-any-device-to-your-google-tv/l-intro-1796149897.jpg",
-      "link": "https://www.engadget.com/2333320/how-to-cast-devices-google-tv/",
-      "published": "Sun, 06 Dec 2026 13:30:00 +0000",
-      "title_th": "How to cast any device to your Google TV",
-      "summary_th": "Use this guide to cast from Android, iPhone, iPad or Chrome to a Google TV. It covers Wi-Fi requirements, app casting, screen mirroring and Cast settings."
+      "category": "chip",
+      "title_en": "The downsides of switching from Fitbit to Apple Watch",
+      "summary_en": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit.",
+      "image": "https://www.engadget.com/img/gallery/the-downsides-of-switching-from-fitbit-to-apple-watch/l-intro-1796271579.jpg",
+      "link": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
+      "published": "Sun, 06 Dec 2026 21:00:00 +0000",
+      "title_th": "The downsides of switching from Fitbit to Apple Watch",
+      "summary_th": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit."
     },
     {
       "source": "Engadget",
       "flag": "US",
-      "category": "gadget",
-      "title_en": "11 iOS features that will help you get the most out of your iPhone",
-      "summary_en": "iOS hides so many tips and little features that it's easy to lose track of them all. These are some every iPhone owner should know about.",
-      "image": "https://www.engadget.com/img/gallery/11-ios-features-that-will-help-you-get-the-most-out-of-your-iphone/l-intro-1795046681.jpg",
-      "link": "https://www.engadget.com/2330836/ios-features-get-most-out-of-iphone/",
-      "published": "Sun, 06 Dec 2026 13:15:00 +0000",
-      "title_th": "11 iOS features that will help you get the most out of your iPhone",
-      "summary_th": "iOS hides so many tips and little features that it's easy to lose track of them all. These are some every iPhone owner should know about."
+      "category": "chip",
+      "title_en": "Why you should never dock your Nintendo Switch 2 without a screen protector",
+      "summary_en": "The Switch 2's screen can get scratched from something you're meant to do with it regularly, so you should make a few tweaks to protect it.",
+      "image": "https://www.engadget.com/img/gallery/why-you-should-never-dock-your-nintendo-switch-2-without-a-screen-protector/l-intro-1796258140.jpg",
+      "link": "https://www.engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning/",
+      "published": "Sun, 06 Dec 2026 20:15:00 +0000",
+      "title_th": "Why you should never dock your Nintendo Switch 2 without a screen protector",
+      "summary_th": "The Switch 2's screen can get scratched from something you're meant to do with it regularly, so you should make a few tweaks to protect it."
     },
     {
       "source": "IEEE Spectrum",
@@ -426,6 +426,18 @@
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
+      "title_en": "Apple developing new fake leather material to replace TechWoven: report",
+      "summary_en": "Bloomberg’s Mark Gurman today reports that Apple is developing a new material to potentially replace its current lineup of TechWoven iPhone cases and other accessories. The new fake leather material is based on mycelium; fungal fibers found in mushrooms. This material apparently can be made to be a direct leather substitute, rather than TechWoven’s textured nylon-like properties. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Apple-TechWoven-iPhone-18-Pro.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
+      "published": "Sun, 06 Dec 2026 15:21:36 +0000",
+      "title_th": "Apple developing new fake leather material to replace TechWoven: report",
+      "summary_th": "Bloomberg’s Mark Gurman today reports that Apple is developing a new material to potentially replace its current lineup of TechWoven iPhone cases and other accessories. The new fake leather material is based on mycelium; fungal fibers found in mushrooms. This material apparently can be made to be a direct leather substitute, rather than TechWoven’s textured nylon-like properties. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
       "title_en": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?",
       "summary_en": "The holiday shopping season is here, and Apple Watch is always a popular gift. Apple’s lineup includes the affordable Apple Watch SE 3 and the more advanced Apple Watch Series 12. Here’s how those two Apple Watch models stack up… Apple Watch SE 3 GPS 40mm: from $199 (Reg. $249) Apple Watch SE 3 GPS 44mm: from $229 (Reg. $279) Apple Watch Series 12 GPS 42mm: from $299 (Reg. $399) Apple Watch Series 12 GPS 46mm: from $349 (Reg. $449) more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-watch-holiday-red.jpg?quality=82&strip=all&resize=1200,628",
@@ -469,18 +481,6 @@
       "published": "Sat, 05 Dec 2026 20:06:09 +0000",
       "title_th": "HomeView is great, but its widgets have room for improvement",
       "summary_th": "Apple released the HomeView last month, its first smart home display. I’ve been using mine for a handful of weeks, though admittedly I’m not an avid smart home user. For that reason, I’ve been moreso using it as a ambient display, digital photo frame, occasional FaceTime machine, and smart speaker. It works well, even if you don’t use it as a smart home hub, but it certainly doesn’t feel fully thought out at times. more…"
-    },
-    {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
-      "summary_en": "Apple delivered a jam-packed product lineup this year. Between iPhone Duo, PROLED XDR MacBook Pros , HomeView, MacBook Neo , and so much more, it was an exciting time to be an Apple enthusiast. Despite all of those releases, there’s even more in the pipeline for the first few months of 2027 – and those releases aren’t too far away. Here’s what’s coming. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-iphone-duo-introduction.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/",
-      "published": "Sat, 05 Dec 2026 18:53:27 +0000",
-      "title_th": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
-      "summary_th": "Apple delivered a jam-packed product lineup this year. Between iPhone Duo, PROLED XDR MacBook Pros , HomeView, MacBook Neo , and so much more, it was an exciting time to be an Apple enthusiast. Despite all of those releases, there’s even more in the pipeline for the first few months of 2027 – and those releases aren’t too far away. Here’s what’s coming. more…"
     },
     {
       "source": "9to5Google",
@@ -546,6 +546,30 @@
       "source": "Electrek",
       "flag": "",
       "category": "ev",
+      "title_en": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
+      "summary_en": "Tesla is using its customer email list to sell a SpaceX product. Owners in the US and Canada are getting a Tesla “Holiday offer” for a $99 Starlink Mini and a free first month of Roam satellite internet, valid through December 31. The timing is awkward. Tesla’s board is in the middle of negotiating a merger with SpaceX, and this blurs the line between the two companies a little more before shareholders get a say. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-starlink-mini-model-y.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/",
+      "published": "Sun, 06 Dec 2026 17:06:30 +0000",
+      "title_th": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
+      "summary_th": "Tesla is using its customer email list to sell a SpaceX product. Owners in the US and Canada are getting a Tesla “Holiday offer” for a $99 Starlink Mini and a free first month of Roam satellite internet, valid through December 31. The timing is awkward. Tesla’s board is in the middle of negotiating a merger with SpaceX, and this blurs the line between the two companies a little more before shareholders get a say. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
+      "title_en": "Why I’d rather have a 45 lb e-bike than a 100-mile e-bike",
+      "summary_en": "If you spend enough time looking at electric bikes, it’s easy to start believing that more is always better. More battery, more range, more motor… more everything. And that’s how we’ve ended up with plenty of e-bikes tipping the scales at 70, 80, or even 100 lb (45 kg or more), often justified by enormous batteries capable of taking riders farther than most will ever need to go. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2024/10/ride1up-roadster-V3-header-e-bike.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike/",
+      "published": "Sun, 06 Dec 2026 14:56:06 +0000",
+      "title_th": "Why I’d rather have a 45 lb e-bike than a 100-mile e-bike",
+      "summary_th": "If you spend enough time looking at electric bikes, it’s easy to start believing that more is always better. More battery, more range, more motor… more everything. And that’s how we’ve ended up with plenty of e-bikes tipping the scales at 70, 80, or even 100 lb (45 kg or more), often justified by enormous batteries capable of taking riders farther than most will ever need to go. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
       "title_en": "Xpeng puts a bullish price on its consumer humanoid robots",
       "summary_en": "XPeng chairman and CEO He Xiaopeng is bullish about the prospects of his new humanoid robots, predicting the company’s profits from robot sales would surpaass those of its automotive business in the next 5 years. more…",
       "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/XPENG-IRON-Robots-Group.jpg?quality=82&strip=all&resize=1200,628",
@@ -577,30 +601,6 @@
       "published": "Sat, 05 Dec 2026 15:14:36 +0000",
       "title_th": "More battery-powered locomotives headed to Union Pacific yards in 2027",
       "summary_th": "Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybrid switcher concept across its rail yards in a bid to cut costs and carbon emissions. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
-      "summary_en": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at the Port of Oakland. It’s going to be a busy one, too – because the Port used the event to confirm a 300-unit Tesla Semi truck order ! more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/watt_ev_MAIN.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
-      "published": "Sat, 05 Dec 2026 14:31:39 +0000",
-      "title_th": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
-      "summary_th": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at the Port of Oakland. It’s going to be a busy one, too – because the Port used the event to confirm a 300-unit Tesla Semi truck order ! more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
-      "summary_en": "Samsung SDI has shipped its first battery energy storage systems (BESS) using lithium iron phosphate (LFP) cells made in Indiana. They’re coming out of the Kokomo factory that Samsung SDI and Stellantis originally planned to use to make EV batteries. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Samsung-SDI-LFP-battery.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/",
-      "published": "Fri, 04 Dec 2026 23:34:18 +0000",
-      "title_th": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
-      "summary_th": "Samsung SDI has shipped its first battery energy storage systems (BESS) using lithium iron phosphate (LFP) cells made in Indiana. They’re coming out of the Kokomo factory that Samsung SDI and Stellantis originally planned to use to make EV batteries. more…"
     }
   ],
   "indices": [
@@ -673,6 +673,16 @@
     {
       "channel": "MKBHD",
       "country": "US",
+      "title_en": "Is Motorola... Back?",
+      "video_id": "m4sSThxGQL4",
+      "link": "https://www.youtube.com/watch?v=m4sSThxGQL4",
+      "thumbnail": "https://i2.ytimg.com/vi/m4sSThxGQL4/hqdefault.jpg",
+      "published": "2026-12-06T20:48:09+00:00",
+      "title_th": "Is Motorola... Back?"
+    },
+    {
+      "channel": "MKBHD",
+      "country": "US",
       "title_en": "YouTube Recap 2026 #YouTubePartner",
       "video_id": "0PFOp-3L1mE",
       "link": "https://www.youtube.com/shorts/0PFOp-3L1mE",
@@ -689,16 +699,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/ZvqYNSnsIDY/hqdefault.jpg",
       "published": "2026-11-27T18:06:02+00:00",
       "title_th": "Welcome to MKBHQ! The Ultimate Video Studio Tour"
-    },
-    {
-      "channel": "MKBHD",
-      "country": "US",
-      "title_en": "I've Been Keeping This A Secret",
-      "video_id": "-Cd_JmKG1SM",
-      "link": "https://www.youtube.com/watch?v=-Cd_JmKG1SM",
-      "thumbnail": "https://i2.ytimg.com/vi/-Cd_JmKG1SM/hqdefault.jpg",
-      "published": "2026-11-25T18:32:40+00:00",
-      "title_th": "I've Been Keeping This A Secret"
     },
     {
       "channel": "Unbox Therapy",
@@ -763,6 +763,16 @@
     {
       "channel": "Droidsans",
       "country": "TH",
+      "title_en": "มือถือแปลก HONOR Play20A มีจอข้างหลังด้วย พรีวิวกล้องหลังได้ แสดงนาฬิกาได้ #HONOR #HONORPlay20A",
+      "video_id": "YtBUK3WFevY",
+      "link": "https://www.youtube.com/shorts/YtBUK3WFevY",
+      "thumbnail": "https://i2.ytimg.com/vi/YtBUK3WFevY/hqdefault.jpg",
+      "published": "2026-12-06T16:04:13+00:00",
+      "title_th": "มือถือแปลก HONOR Play20A มีจอข้างหลังด้วย พรีวิวกล้องหลังได้ แสดงนาฬิกาได้ #HONOR #HONORPlay20A"
+    },
+    {
+      "channel": "Droidsans",
+      "country": "TH",
       "title_en": "10 มือถือแรงที่สุดช่วงนี้/ เตือน! รหัสผ่านหลุดสองพันล้านรายการ/ Siri AI จะจำกัดโควต้า ต้องจ่ายเพิ่ม",
       "video_id": "F2nX0SeN1nU",
       "link": "https://www.youtube.com/watch?v=F2nX0SeN1nU",
@@ -779,16 +789,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/jT7p2W6zjDM/hqdefault.jpg",
       "published": "2026-12-03T12:30:30+00:00",
       "title_th": "รีวิว vivo V80 FE น่าซื้อไหม ? ตีบวกกล้อง ZEISS แบตใหญ่ 7000mAh ในงบ 2 หมื่น!"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "แชร์หูฟัง Clip On ที่ชอบมากที่สุด หลังลองมา 7 รุ่น #รีวิวหูฟัง #หูฟังClipOn",
-      "video_id": "B9nBXQLwAG0",
-      "link": "https://www.youtube.com/shorts/B9nBXQLwAG0",
-      "thumbnail": "https://i3.ytimg.com/vi/B9nBXQLwAG0/hqdefault.jpg",
-      "published": "2026-12-02T12:56:59+00:00",
-      "title_th": "แชร์หูฟัง Clip On ที่ชอบมากที่สุด หลังลองมา 7 รุ่น #รีวิวหูฟัง #หูฟังClipOn"
     }
   ]
 }
