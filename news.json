@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:26:53.517257+00:00",
+  "generated_at": "2026-12-07T05:05:31.608431+00:00",
   "count": 50,
   "articles": [
     {
@@ -66,6 +66,18 @@
       "source": "The Verge",
       "flag": "US",
       "category": "software",
+      "title_en": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "summary_en": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+      "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "published": "2026-12-06T20:05:21-05:00",
+      "title_th": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "summary_th": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "software",
       "title_en": "Apple could build an App Store for AI agents",
       "summary_en": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
@@ -109,18 +121,6 @@
       "published": "2026-12-06T09:00:00-05:00",
       "title_th": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
       "summary_th": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "software",
-      "title_en": "There are too many yearly app recaps",
-      "summary_en": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268890_The_Stepback-_Year_in_reviews_are_getting_out_of_control_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-      "published": "2026-12-06T08:00:00-05:00",
-      "title_th": "There are too many yearly app recaps",
-      "summary_th": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't […]"
     },
     {
       "source": "Ars Technica",
@@ -306,61 +306,61 @@
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "4 ways to test your PC's power supply and find out if it's failing",
-      "summary_en": "You can't always rely on symptoms to figure out whether you have a faulty PSU or some other component has failed, so these PSU tests can be very useful.",
-      "image": "https://www.engadget.com/img/gallery/4-ways-to-test-your-pcs-power-supply-and-find-out-if-its-failing/l-intro-1796270378.jpg",
-      "link": "https://www.engadget.com/2334454/how-to-test-your-pc-power-supply/",
-      "published": "Sun, 06 Dec 2026 21:45:00 +0000",
-      "title_th": "4 ways to test your PC's power supply and find out if it's failing",
-      "summary_th": "You can't always rely on symptoms to figure out whether you have a faulty PSU or some other component has failed, so these PSU tests can be very useful."
+      "title_en": "Why it's important to change your PC's thermal paste (and how to know it's time)",
+      "summary_en": "One of your PC's most overlooked maintenance tasks can have a bigger impact than you might think, leading to costly repairs and a lot of headache if ignored.",
+      "image": "https://www.engadget.com/img/gallery/why-its-important-to-change-your-pcs-thermal-paste-and-how-to-know-its-time/l-intro-1796320030.jpg",
+      "link": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
+      "published": "Mon, 07 Dec 2026 01:30:00 +0000",
+      "title_th": "Why it's important to change your PC's thermal paste (and how to know it's time)",
+      "summary_th": "One of your PC's most overlooked maintenance tasks can have a bigger impact than you might think, leading to costly repairs and a lot of headache if ignored."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "Why do TVs use HDMI instead of DisplayPort?",
-      "summary_en": "Wondering why your new TV uses HDMI instead of DisplayPort? Here is why HDMI maintains its iron grip on the living room entertainment market.",
-      "image": "https://www.engadget.com/img/gallery/why-do-tvs-use-hdmi-instead-of-displayport/l-intro-1795623549.jpg",
-      "link": "https://www.engadget.com/2334573/why-tvs-use-hdmi-not-displayport/",
-      "published": "Sun, 06 Dec 2026 21:30:00 +0000",
-      "title_th": "Why do TVs use HDMI instead of DisplayPort?",
-      "summary_th": "Wondering why your new TV uses HDMI instead of DisplayPort? Here is why HDMI maintains its iron grip on the living room entertainment market."
+      "title_en": "The one PC part you should never buy used or refurbished",
+      "summary_en": "There is one PC part you should never buy used or refurbished because the risk is not worth the discount and it may cause long-term damage to your device.",
+      "image": "https://www.engadget.com/img/gallery/the-one-pc-part-you-should-never-buy-used-or-refurbished/l-intro-1796154185.jpg",
+      "link": "https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/",
+      "published": "Mon, 07 Dec 2026 00:45:00 +0000",
+      "title_th": "The one PC part you should never buy used or refurbished",
+      "summary_th": "There is one PC part you should never buy used or refurbished because the risk is not worth the discount and it may cause long-term damage to your device."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "gadget",
+      "title_en": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
+      "summary_en": "Choosing between the Google Pixel Tag and Samsung Galaxy SmartTag 3? We break down how their designs, battery life, alerts and prices stack up.",
+      "image": "https://www.engadget.com/img/gallery/google-pixel-tag-vs-galaxy-smarttag-how-are-these-smart-trackers-different/l-intro-1796308396.jpg",
+      "link": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
+      "published": "Mon, 07 Dec 2026 00:30:00 +0000",
+      "title_th": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
+      "summary_th": "Choosing between the Google Pixel Tag and Samsung Galaxy SmartTag 3? We break down how their designs, battery life, alerts and prices stack up."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "How Google Maps uses AI to forecast traffic",
-      "summary_en": "Google Maps' ability to predict traffic and suggest alternate routes on the fly unsurprisingly relies on the firm's AI smarts. Here's how it all comes together.",
-      "image": "https://www.engadget.com/img/gallery/how-google-maps-uses-ai-to-forecast-traffic/l-intro-1796280491.jpg",
-      "link": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
-      "published": "Sun, 06 Dec 2026 21:15:00 +0000",
-      "title_th": "How Google Maps uses AI to forecast traffic",
-      "summary_th": "Google Maps' ability to predict traffic and suggest alternate routes on the fly unsurprisingly relies on the firm's AI smarts. Here's how it all comes together."
+      "title_en": "10 of the coolest Meta Quest apps that could change how you use the headset",
+      "summary_en": "The Meta Quest is popular for gaming, but it can also help you work out, get immersed in video, relax or even travel around the world with friends.",
+      "image": "https://www.engadget.com/img/gallery/10-of-the-coolest-meta-quest-apps-that-could-change-how-you-use-the-headset/l-intro-1795551572.jpg",
+      "link": "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/",
+      "published": "Mon, 07 Dec 2026 00:15:00 +0000",
+      "title_th": "10 of the coolest Meta Quest apps that could change how you use the headset",
+      "summary_th": "The Meta Quest is popular for gaming, but it can also help you work out, get immersed in video, relax or even travel around the world with friends."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "The downsides of switching from Fitbit to Apple Watch",
-      "summary_en": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit.",
-      "image": "https://www.engadget.com/img/gallery/the-downsides-of-switching-from-fitbit-to-apple-watch/l-intro-1796271579.jpg",
-      "link": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
-      "published": "Sun, 06 Dec 2026 21:00:00 +0000",
-      "title_th": "The downsides of switching from Fitbit to Apple Watch",
-      "summary_th": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "Why you should never dock your Nintendo Switch 2 without a screen protector",
-      "summary_en": "The Switch 2's screen can get scratched from something you're meant to do with it regularly, so you should make a few tweaks to protect it.",
-      "image": "https://www.engadget.com/img/gallery/why-you-should-never-dock-your-nintendo-switch-2-without-a-screen-protector/l-intro-1796258140.jpg",
-      "link": "https://www.engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning/",
-      "published": "Sun, 06 Dec 2026 20:15:00 +0000",
-      "title_th": "Why you should never dock your Nintendo Switch 2 without a screen protector",
-      "summary_th": "The Switch 2's screen can get scratched from something you're meant to do with it regularly, so you should make a few tweaks to protect it."
+      "title_en": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+      "summary_en": "NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown.",
+      "image": "https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/l-intro-1795766522.jpg",
+      "link": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+      "published": "Mon, 07 Dec 2026 00:00:00 +0000",
+      "title_th": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+      "summary_th": "NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown."
     },
     {
       "source": "IEEE Spectrum",
@@ -546,6 +546,30 @@
       "source": "Electrek",
       "flag": "",
       "category": "ev",
+      "title_en": "New GM patent extends winter range by using brakes to heat the cabin",
+      "summary_en": "Electric vehicles tend to lose range in extreme cold weather – but most of that loss is due to the energy spent trying to heat the car’s cabin. A new patent from General Motors claims to slash that range loss by harnessing the heat generated during braking to keep the cabin warm. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/gm-patent_brakes.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/",
+      "published": "Mon, 07 Dec 2026 00:45:24 +0000",
+      "title_th": "New GM patent extends winter range by using brakes to heat the cabin",
+      "summary_th": "Electric vehicles tend to lose range in extreme cold weather – but most of that loss is due to the energy spent trying to heat the car’s cabin. A new patent from General Motors claims to slash that range loss by harnessing the heat generated during braking to keep the cabin warm. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "E-quipment highlight: Einride reveals Level 4 autonomous snow tank",
+      "summary_en": "Not content to show up its rivals with its full self driving semi trucks, the Swedish autonomy experts at Einride AB have set their sights on the snowy slopes withe launch of an L4 autonomous tracked vehicle designed to deliver essential supplies to some of the most remote communities in some of the worst conditions imaginable. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/einride_snow_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/",
+      "published": "Sun, 06 Dec 2026 23:02:56 +0000",
+      "title_th": "E-quipment highlight: Einride reveals Level 4 autonomous snow tank",
+      "summary_th": "Not content to show up its rivals with its full self driving semi trucks, the Swedish autonomy experts at Einride AB have set their sights on the snowy slopes withe launch of an L4 autonomous tracked vehicle designed to deliver essential supplies to some of the most remote communities in some of the worst conditions imaginable. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
       "title_en": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
       "summary_en": "Tesla is using its customer email list to sell a SpaceX product. Owners in the US and Canada are getting a Tesla “Holiday offer” for a $99 Starlink Mini and a free first month of Roam satellite internet, valid through December 31. The timing is awkward. Tesla’s board is in the middle of negotiating a merger with SpaceX, and this blurs the line between the two companies a little more before shareholders get a say. more…",
       "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-starlink-mini-model-y.jpg?quality=82&strip=all&resize=1200,628",
@@ -577,30 +601,6 @@
       "published": "Sat, 05 Dec 2026 22:16:15 +0000",
       "title_th": "Xpeng puts a bullish price on its consumer humanoid robots",
       "summary_th": "XPeng chairman and CEO He Xiaopeng is bullish about the prospects of his new humanoid robots, predicting the company’s profits from robot sales would surpaass those of its automotive business in the next 5 years. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
-      "summary_en": "Buick opened the order books for the all-new GL8 ENCASA plug-in hybrid minivan at China’s Auto Guangzhou this week, and its 738 hp, long-range PHEV powertrain is a painful reminder of all the nice things we can’t have. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/gl8-encasa_MAIN.png?resize=1200,628",
-      "link": "https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/",
-      "published": "Sat, 05 Dec 2026 21:02:41 +0000",
-      "title_th": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
-      "summary_th": "Buick opened the order books for the all-new GL8 ENCASA plug-in hybrid minivan at China’s Auto Guangzhou this week, and its 738 hp, long-range PHEV powertrain is a painful reminder of all the nice things we can’t have. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "More battery-powered locomotives headed to Union Pacific yards in 2027",
-      "summary_en": "Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybrid switcher concept across its rail yards in a bid to cut costs and carbon emissions. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/UP_MAIN.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027/",
-      "published": "Sat, 05 Dec 2026 15:14:36 +0000",
-      "title_th": "More battery-powered locomotives headed to Union Pacific yards in 2027",
-      "summary_th": "Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybrid switcher concept across its rail yards in a bid to cut costs and carbon emissions. more…"
     }
   ],
   "indices": [
@@ -733,32 +733,32 @@
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "จอดเรียงแบบนี้ ไม่ใช่สวยอย่างเดียว มาตรฐานเยอรมัน",
-      "video_id": "_d_1chfp73o",
-      "link": "https://www.youtube.com/shorts/_d_1chfp73o",
-      "thumbnail": "https://i4.ytimg.com/vi/_d_1chfp73o/hqdefault.jpg",
-      "published": "2026-12-06T14:00:30+00:00",
-      "title_th": "จอดเรียงแบบนี้ ไม่ใช่สวยอย่างเดียว มาตรฐานเยอรมัน"
+      "title_en": "อินเวอร์เตอร์ แบต SmartGuard รวมในกล่องเดียว ไฟดับสลับไม่ถึง 10ms กับ HUAWEI LUTERRA S2 #โซลาร์เซลล์",
+      "video_id": "Hhwo2iYlZFA",
+      "link": "https://www.youtube.com/shorts/Hhwo2iYlZFA",
+      "thumbnail": "https://i1.ytimg.com/vi/Hhwo2iYlZFA/hqdefault.jpg",
+      "published": "2026-12-07T04:00:23+00:00",
+      "title_th": "อินเวอร์เตอร์ แบต SmartGuard รวมในกล่องเดียว ไฟดับสลับไม่ถึง 10ms กับ HUAWEI LUTERRA S2 #โซลาร์เซลล์"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "อยากเก่งลงทุน เริ่มจากปรับฟีด",
-      "video_id": "VNSjeqwSv40",
-      "link": "https://www.youtube.com/shorts/VNSjeqwSv40",
-      "thumbnail": "https://i3.ytimg.com/vi/VNSjeqwSv40/hqdefault.jpg",
-      "published": "2026-12-06T12:00:22+00:00",
-      "title_th": "อยากเก่งลงทุน เริ่มจากปรับฟีด"
+      "title_en": "เงินสดแพ้เงินเฟ้อ กองทรัสต์ Freehold คือคำตอบ?",
+      "video_id": "fMipPJQ4-x8",
+      "link": "https://www.youtube.com/watch?v=fMipPJQ4-x8",
+      "thumbnail": "https://i3.ytimg.com/vi/fMipPJQ4-x8/hqdefault.jpg",
+      "published": "2026-12-07T04:00:21+00:00",
+      "title_th": "เงินสดแพ้เงินเฟ้อ กองทรัสต์ Freehold คือคำตอบ?"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "หูฟังในตำนานกลับมาแล้ว Sony MDR-3R",
-      "video_id": "6oAlXbz4QP0",
-      "link": "https://www.youtube.com/shorts/6oAlXbz4QP0",
-      "thumbnail": "https://i3.ytimg.com/vi/6oAlXbz4QP0/hqdefault.jpg",
-      "published": "2026-12-06T10:00:24+00:00",
-      "title_th": "หูฟังในตำนานกลับมาแล้ว Sony MDR-3R"
+      "title_en": "iPhone จะไม่เหมือนเดิมอีกต่อไป",
+      "video_id": "3CsBgLydBmw",
+      "link": "https://www.youtube.com/shorts/3CsBgLydBmw",
+      "thumbnail": "https://i4.ytimg.com/vi/3CsBgLydBmw/hqdefault.jpg",
+      "published": "2026-12-07T02:00:06+00:00",
+      "title_th": "iPhone จะไม่เหมือนเดิมอีกต่อไป"
     },
     {
       "channel": "Droidsans",
