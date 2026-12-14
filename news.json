@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-13T20:46:50.170907+00:00",
+  "generated_at": "2026-12-14T09:32:45.673478+00:00",
   "count": 50,
   "articles": [
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "gadget",
+      "title_en": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary_en": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "published": "Sun, 13 Dec 2026 21:51:05 +0000",
+      "title_th": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary_th": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+    },
     {
       "source": "TechCrunch",
       "flag": "US",
@@ -49,18 +61,6 @@
       "published": "Sun, 13 Dec 2026 17:05:00 +0000",
       "title_th": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
       "summary_th": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
-    },
-    {
-      "source": "TechCrunch",
-      "flag": "US",
-      "category": "startup",
-      "title_en": "There’s more to the AI viking slop that’s circulating the internet",
-      "summary_en": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "published": "Sun, 13 Dec 2026 16:00:00 +0000",
-      "title_th": "There’s more to the AI viking slop that’s circulating the internet",
-      "summary_th": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
     },
     {
       "source": "The Verge",
@@ -305,62 +305,62 @@
     {
       "source": "Engadget",
       "flag": "US",
-      "category": "chip",
-      "title_en": "How to listen to music on your Roku TV with the screen off",
-      "summary_en": "Don't waste electricity lighting up your TV just to play a playlist. Learn how to turn off your Roku TV screen during audio playback - even from standby.",
-      "image": "https://www.engadget.com/img/gallery/how-to-listen-to-music-on-your-roku-tv-with-the-screen-off/l-intro-1796720227.jpg",
-      "link": "https://www.engadget.com/2339012/roku-tv-listen-to-music-with-screen-off/",
-      "published": "Sun, 13 Dec 2026 20:15:00 +0000",
-      "title_th": "How to listen to music on your Roku TV with the screen off",
-      "summary_th": "Don't waste electricity lighting up your TV just to play a playlist. Learn how to turn off your Roku TV screen during audio playback - even from standby."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "What's the difference between malware, spyware and ransomware?",
-      "summary_en": "Confused about the difference between malware, spyware and ransomware? Learn how each threat works, how to spot them and how to clean an infected device.",
-      "image": "https://www.engadget.com/img/gallery/whats-the-difference-between-malware-spyware-and-ransomware/l-intro-1796716810.jpg",
-      "link": "https://www.engadget.com/2338989/malware-spyware-ransomware-differences/",
-      "published": "Sun, 13 Dec 2026 20:00:00 +0000",
-      "title_th": "What's the difference between malware, spyware and ransomware?",
-      "summary_th": "Confused about the difference between malware, spyware and ransomware? Learn how each threat works, how to spot them and how to clean an infected device."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "What is Jellyfin used for?",
-      "summary_en": "Home media servers are all the rage now, aided by easy-to-use solutions like Plex and Emby. But there's a third option to consider: Jellyfin.",
-      "image": "https://www.engadget.com/img/gallery/what-is-jellyfin-used-for/l-intro-1796709456.jpg",
-      "link": "https://www.engadget.com/2338960/what-jellyfin-used-for/",
-      "published": "Sun, 13 Dec 2026 19:45:00 +0000",
-      "title_th": "What is Jellyfin used for?",
-      "summary_th": "Home media servers are all the rage now, aided by easy-to-use solutions like Plex and Emby. But there's a third option to consider: Jellyfin."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "4 Android Auto settings that could be affecting your experience",
-      "summary_en": "Android Auto makes interacting with your phone on the go way easier, but a couple of settings tweaks here and there can make it even smoother.",
-      "image": "https://www.engadget.com/img/gallery/4-android-auto-settings-that-could-be-affecting-your-experience/l-intro-1796405795.jpg",
-      "link": "https://www.engadget.com/2338815/android-auto-settings-affecting-experience/",
-      "published": "Sun, 13 Dec 2026 19:30:00 +0000",
-      "title_th": "4 Android Auto settings that could be affecting your experience",
-      "summary_th": "Android Auto makes interacting with your phone on the go way easier, but a couple of settings tweaks here and there can make it even smoother."
+      "category": "gadget",
+      "title_en": "How to find Wi-Fi dead zones in your home using a Samsung Galaxy phone",
+      "summary_en": "A hidden tool can help you locate spots your network doesn't reach.",
+      "image": "https://www.engadget.com/img/gallery/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/l-intro-1796419626.jpg",
+      "link": "https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/",
+      "published": "Mon, 14 Dec 2026 01:30:00 +0000",
+      "title_th": "How to find Wi-Fi dead zones in your home using a Samsung Galaxy phone",
+      "summary_th": "A hidden tool can help you locate spots your network doesn't reach."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "gadget",
-      "title_en": "How to easily factory reset your MacBook Pro",
-      "summary_en": "Even Apple's flagship laptops can malfunction and a factory reset if the nuclear option when nothing else has worked. Thankfully, triggering one is easy.",
-      "image": "https://www.engadget.com/img/gallery/how-to-easily-factory-reset-your-macbook-pro/l-intro-1796422265.jpg",
-      "link": "https://www.engadget.com/2338813/how-to-factory-reset-macbook-pro/",
-      "published": "Sun, 13 Dec 2026 19:00:00 +0000",
-      "title_th": "How to easily factory reset your MacBook Pro",
-      "summary_th": "Even Apple's flagship laptops can malfunction and a factory reset if the nuclear option when nothing else has worked. Thankfully, triggering one is easy."
+      "title_en": "The clever way you can turn any smartphone into a pocket-sized thermal camera",
+      "summary_en": "Apps can't actually see heat, but a plug-in infrared sensor can. See what smartphone thermal cameras do well, what they cost and where they fall short.",
+      "image": "https://www.engadget.com/img/gallery/the-clever-way-you-can-turn-any-smartphone-into-a-pocket-sized-thermal-camera/l-intro-1796746270.jpg",
+      "link": "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/",
+      "published": "Mon, 14 Dec 2026 00:30:00 +0000",
+      "title_th": "The clever way you can turn any smartphone into a pocket-sized thermal camera",
+      "summary_th": "Apps can't actually see heat, but a plug-in infrared sensor can. See what smartphone thermal cameras do well, what they cost and where they fall short."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "Never do these 10 things while on public Wi-Fi",
+      "summary_en": "Before using public Wi-Fi, you should know how to check for basic signs of security and configure your devices for safety.",
+      "image": "https://www.engadget.com/img/gallery/never-do-these-10-things-while-on-public-wi-fi/l-intro-1796410373.jpg",
+      "link": "https://www.engadget.com/2337722/never-do-these-things-on-public-wifi/",
+      "published": "Mon, 14 Dec 2026 00:15:00 +0000",
+      "title_th": "Never do these 10 things while on public Wi-Fi",
+      "summary_th": "Before using public Wi-Fi, you should know how to check for basic signs of security and configure your devices for safety."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "What happens when you plug too many things into your USB ports",
+      "summary_en": "You'll want to use powered USB hubs if you have a lot of devices to connect.",
+      "image": "https://www.engadget.com/img/gallery/what-happens-when-you-plug-too-many-things-into-your-usb-ports/l-intro-1796742235.jpg",
+      "link": "https://www.engadget.com/2339216/usb-ports-what-happens-when-you-plug-too-many-things/",
+      "published": "Mon, 14 Dec 2026 00:00:00 +0000",
+      "title_th": "What happens when you plug too many things into your USB ports",
+      "summary_th": "You'll want to use powered USB hubs if you have a lot of devices to connect."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "The useful food apps you probably never knew were available on Apple CarPlay",
+      "summary_en": "If you absolutely need to order lunch without taking your eyes off the road, a handful of chains have apps that can be used right in your car's touchscreen.",
+      "image": "https://www.engadget.com/img/gallery/the-useful-food-apps-you-probably-never-knew-were-available-on-apple-carplay/l-intro-1796657964.jpg",
+      "link": "https://www.engadget.com/2338829/useful-food-apps-never-knew-apple-carplay/",
+      "published": "Sun, 13 Dec 2026 23:00:00 +0000",
+      "title_th": "The useful food apps you probably never knew were available on Apple CarPlay",
+      "summary_th": "If you absolutely need to order lunch without taking your eyes off the road, a handful of chains have apps that can be used right in your car's touchscreen."
     },
     {
       "source": "IEEE Spectrum",
@@ -426,6 +426,18 @@
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
+      "title_en": "9to5Mac Overtime 094: A proof of concept",
+      "summary_en": "Online shopping used to scare people. Will handing tasks to AI agents feel normal soon too? We talk about where we draw the line with bookings, email, and money. Plus, the iPhone Duo is finally easy to find in stores, and we ask whether anyone really needs a HomeView. Sponsored by Memoket : Memoket Gem is an AI wearable that slots beside your Apple Watch. One press captures a conversation, and KITE memory connects it to what you said weeks ago. Save 10% with code LL86MDO6 on Amazon and Memoket’s websit e. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/9to5Mac-Overtime-094.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/13/9to5mac-overtime-094-a-proof-of-concept/",
+      "published": "Sun, 13 Dec 2026 21:41:36 +0000",
+      "title_th": "9to5Mac Overtime 094: A proof of concept",
+      "summary_th": "Online shopping used to scare people. Will handing tasks to AI agents feel normal soon too? We talk about where we draw the line with bookings, email, and money. Plus, the iPhone Duo is finally easy to find in stores, and we ask whether anyone really needs a HomeView. Sponsored by Memoket : Memoket Gem is an AI wearable that slots beside your Apple Watch. One press captures a conversation, and KITE memory connects it to what you said weeks ago. Save 10% with code LL86MDO6 on Amazon and Memoket’s websit e. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
       "title_en": "iOS 28 could revamp iPhone multitasking, per report",
       "summary_en": "As Apple ramps up work on iOS 28 , the company is reportedly focusing on improving the multitasking experience for iPhone users. The news comes as Apple debuted powerful new multitasking features specifically for iPhone Duo this year. 9to5Mac is supported by Sony : Score Sony’s latest Bravia 6 OLED TVs at up to $1,600 off . They offer pure blacks and stunning contrast, smart features powered by Google, and more. Shop now ! more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo-split-view-reminders.jpg?quality=82&strip=all&resize=1200,628",
@@ -469,18 +481,6 @@
       "published": "Sat, 12 Dec 2026 21:33:21 +0000",
       "title_th": "Hands-on: Baseus PicoGo Air is a purpose-built 5K MagSafe battery for iPhone Duo",
       "summary_th": "If you’re an iPhone Duo owner like I am , you’ll constantly notice that most MagSafe accessories, whether that be a wallet or a battery bank, don’t fit on the iPhone Duo. Accessory makers are adapting, and this new 5K MagSafe battery bank from Baseus is an incredible solution for the iPhone Duo. more…"
-    },
-    {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Indie App Spotlight: ‘Tunelapse’ creates perfectly tuned playlists for your commute",
-      "summary_en": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . Let’s say you’re driving home from a long day at the office. Your drive is 30 minutes, but your playlist is over an hour, and you end up missing your favorite songs. Tunelapse fixes this, with appropriately timed playlists so you’re always left feeling happy. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/e1d16ebeede042e484735c580822b525d33af0aeb0a1822cc58066de51eb696d.png?resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/12/indie-app-spotlight-tunelapse-creates-perfectly-tuned-playlists-for-your-commute/",
-      "published": "Sat, 12 Dec 2026 20:30:00 +0000",
-      "title_th": "Indie App Spotlight: ‘Tunelapse’ creates perfectly tuned playlists for your commute",
-      "summary_th": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . Let’s say you’re driving home from a long day at the office. Your drive is 30 minutes, but your playlist is over an hour, and you end up missing your favorite songs. Tunelapse fixes this, with appropriately timed playlists so you’re always left feeling happy. more…"
     },
     {
       "source": "9to5Google",
@@ -664,9 +664,9 @@
       "symbol": "DELTA.BK",
       "name": "Delta Electronics",
       "market": "TH",
-      "price": 169.0,
-      "change": -6.5,
-      "change_pct": -3.7
+      "price": 172.0,
+      "change": 3.0,
+      "change_pct": 1.78
     }
   ],
   "reviews": [
@@ -703,6 +703,16 @@
     {
       "channel": "Unbox Therapy",
       "country": "US",
+      "title_en": "Google Intelligent Eyewear Smart Glasses by Gentle Monster",
+      "video_id": "Z-BeAh0yKWc",
+      "link": "https://www.youtube.com/watch?v=Z-BeAh0yKWc",
+      "thumbnail": "https://i3.ytimg.com/vi/Z-BeAh0yKWc/hqdefault.jpg",
+      "published": "2026-12-13T22:05:43+00:00",
+      "title_th": "Google Intelligent Eyewear Smart Glasses by Gentle Monster"
+    },
+    {
+      "channel": "Unbox Therapy",
+      "country": "US",
       "title_en": "Have You Ever Seen a Camera Like This?",
       "video_id": "hOI72vkUiYc",
       "link": "https://www.youtube.com/shorts/hOI72vkUiYc",
@@ -721,44 +731,34 @@
       "title_th": "This is the iPhone Air 2"
     },
     {
-      "channel": "Unbox Therapy",
-      "country": "US",
-      "title_en": "This might be TRULY DELIGHTFUL",
-      "video_id": "nBMprZFwOYA",
-      "link": "https://www.youtube.com/shorts/nBMprZFwOYA",
-      "thumbnail": "https://i3.ytimg.com/vi/nBMprZFwOYA/hqdefault.jpg",
-      "published": "2026-12-10T21:37:07+00:00",
-      "title_th": "This might be TRULY DELIGHTFUL"
+      "channel": "Beartai",
+      "country": "TH",
+      "title_en": "เมื่อก่อนก็ดีพอ ทำไมตอนนี้ ไม่พอ ?",
+      "video_id": "Zh09aSXPVZg",
+      "link": "https://www.youtube.com/shorts/Zh09aSXPVZg",
+      "thumbnail": "https://i3.ytimg.com/vi/Zh09aSXPVZg/hqdefault.jpg",
+      "published": "2026-12-14T08:00:05+00:00",
+      "title_th": "เมื่อก่อนก็ดีพอ ทำไมตอนนี้ ไม่พอ ?"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "เลือกเกิดไม่ได้ แต่ไม่ควรจนจนตาย",
-      "video_id": "KhNxCwjMEEw",
-      "link": "https://www.youtube.com/shorts/KhNxCwjMEEw",
-      "thumbnail": "https://i4.ytimg.com/vi/KhNxCwjMEEw/hqdefault.jpg",
-      "published": "2026-12-13T17:00:19+00:00",
-      "title_th": "เลือกเกิดไม่ได้ แต่ไม่ควรจนจนตาย"
+      "title_en": "ทำไม AI ของ Apple ไม่ฉลาด",
+      "video_id": "POSRmb0N46E",
+      "link": "https://www.youtube.com/shorts/POSRmb0N46E",
+      "thumbnail": "https://i1.ytimg.com/vi/POSRmb0N46E/hqdefault.jpg",
+      "published": "2026-12-14T04:00:03+00:00",
+      "title_th": "ทำไม AI ของ Apple ไม่ฉลาด"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "คนไทยอยู่ดึก เยอรมันเลิกบ่าย 3 แต่งานเสร็จ",
-      "video_id": "jQ5h69S95dA",
-      "link": "https://www.youtube.com/shorts/jQ5h69S95dA",
-      "thumbnail": "https://i3.ytimg.com/vi/jQ5h69S95dA/hqdefault.jpg",
-      "published": "2026-12-13T14:00:06+00:00",
-      "title_th": "คนไทยอยู่ดึก เยอรมันเลิกบ่าย 3 แต่งานเสร็จ"
-    },
-    {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "มีครบทุกอย่าง ทำไมยังไม่พอ?",
-      "video_id": "LDdsjIBBN7k",
-      "link": "https://www.youtube.com/shorts/LDdsjIBBN7k",
-      "thumbnail": "https://i1.ytimg.com/vi/LDdsjIBBN7k/hqdefault.jpg",
-      "published": "2026-12-13T12:00:03+00:00",
-      "title_th": "มีครบทุกอย่าง ทำไมยังไม่พอ?"
+      "title_en": "Kodak แบรนด์ที่เกือบหลับ…แต่กลับมาได้",
+      "video_id": "B49PSwWzs7c",
+      "link": "https://www.youtube.com/watch?v=B49PSwWzs7c",
+      "thumbnail": "https://i3.ytimg.com/vi/B49PSwWzs7c/hqdefault.jpg",
+      "published": "2026-12-14T02:33:12+00:00",
+      "title_th": "Kodak แบรนด์ที่เกือบหลับ…แต่กลับมาได้"
     },
     {
       "channel": "Droidsans",
