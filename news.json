@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-18T21:40:34.690698+00:00",
+  "generated_at": "2026-12-19T03:06:48.016208+00:00",
   "count": 50,
   "articles": [
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "startup",
+      "title_en": "Cybersecurity leaders are not alright",
+      "summary_en": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
+      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "published": "Sat, 19 Dec 2026 02:45:00 +0000",
+      "title_th": "Cybersecurity leaders are not alright",
+      "summary_th": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come."
+    },
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "startup",
+      "title_en": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary_en": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published": "Fri, 18 Dec 2026 23:43:27 +0000",
+      "title_th": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary_th": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+    },
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "gadget",
+      "title_en": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary_en": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "title_th": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary_th": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+    },
     {
       "source": "TechCrunch",
       "flag": "US",
@@ -27,40 +63,40 @@
       "summary_th": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years."
     },
     {
-      "source": "TechCrunch",
-      "flag": "US",
-      "category": "startup",
-      "title_en": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "summary_en": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800",
-      "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-      "published": "Fri, 18 Dec 2026 17:04:15 +0000",
-      "title_th": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "summary_th": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing."
-    },
-    {
-      "source": "TechCrunch",
-      "flag": "US",
-      "category": "startup",
-      "title_en": "OpenAI adds live video chat to ChatGPT",
-      "summary_en": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "title_th": "OpenAI adds live video chat to ChatGPT",
-      "summary_th": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
-    },
-    {
-      "source": "TechCrunch",
+      "source": "The Verge",
       "flag": "US",
       "category": "review",
-      "title_en": "Thinking Machines launches its real-time AI model in limited preview",
-      "summary_en": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "published": "Fri, 18 Dec 2026 01:32:25 +0000",
-      "title_th": "Thinking Machines launches its real-time AI model in limited preview",
-      "summary_th": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
+      "title_en": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "summary_en": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "published": "2026-12-18T18:47:42-05:00",
+      "title_th": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "summary_th": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "gadget",
+      "title_en": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary_en": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published": "2026-12-18T18:04:08-05:00",
+      "title_th": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary_th": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "review",
+      "title_en": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary_en": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "published": "2026-12-18T17:37:33-05:00",
+      "title_th": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary_th": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]"
     },
     {
       "source": "The Verge",
@@ -87,40 +123,16 @@
       "summary_th": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or […]"
     },
     {
-      "source": "The Verge",
+      "source": "Ars Technica",
       "flag": "US",
       "category": "software",
-      "title_en": "The Snap Specs are a disaster",
-      "summary_en": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&strip=all&crop=0%2C4.3150736704869%2C100%2C78.504944735311&w=1200",
-      "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-      "published": "2026-12-18T09:39:32-05:00",
-      "title_th": "The Snap Specs are a disaster",
-      "summary_th": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "software",
-      "title_en": "The first live-action Zelda movie footage is coming next week",
-      "summary_en": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage from the film, giving a first look at the […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-      "published": "2026-12-18T09:21:39-05:00",
-      "title_th": "The first live-action Zelda movie footage is coming next week",
-      "summary_th": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage from the film, giving a first look at the […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "gadget",
-      "title_en": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "summary_en": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/pixel11a.jpg?quality=90&strip=all&crop=0%2C10.715127532981%2C100%2C78.569744934037&w=1200",
-      "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-      "published": "2026-12-18T09:18:28-05:00",
-      "title_th": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "summary_th": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]"
+      "title_en": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "summary_en": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "published": "Fri, 18 Dec 2026 22:55:08 +0000",
+      "title_th": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "summary_th": "Nine PBS couldn't access the data after its cloud service provider ghosted it."
     },
     {
       "source": "Ars Technica",
@@ -171,16 +183,16 @@
       "summary_th": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what."
     },
     {
-      "source": "Ars Technica",
+      "source": "Wired",
       "flag": "US",
-      "category": "software",
-      "title_en": "Amazon takes another shot at productivity software, this time with AI agents",
-      "summary_en": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
-      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "published": "Mon, 30 Nov 2026 20:13:36 +0000",
-      "title_th": "Amazon takes another shot at productivity software, this time with AI agents",
-      "summary_th": "AI agents can make edits, leave comments on documents, spreadsheets, presentations."
+      "category": "ai",
+      "title_en": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+      "summary_en": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
+      "image": "https://media.wired.com/photos/6b1c31915b1e55c0e02358a6/master/pass/Switch-to-Verizon-and-Get-Two-Free-Gadgets,-Plus-Powerful-AI.jpg",
+      "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
+      "published": "Fri, 18 Dec 2026 22:30:00 +0000",
+      "title_th": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+      "summary_th": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch."
     },
     {
       "source": "Wired",
@@ -231,18 +243,6 @@
       "summary_th": "I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end."
     },
     {
-      "source": "Wired",
-      "flag": "US",
-      "category": "ai",
-      "title_en": "The Best Gifts Under $25 for Everyone on Your List (2026)",
-      "summary_en": "We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.",
-      "image": "https://media.wired.com/photos/6ac027cfd5ba006200028110/master/pass/Best%20Gifts%20Under%20$25%20102026%20top%20art%20SOURCE%20Amazon.jpg",
-      "link": "https://www.wired.com/story/best-gifts-under-25-2026/",
-      "published": "Fri, 18 Dec 2026 11:00:00 +0000",
-      "title_th": "The Best Gifts Under $25 for Everyone on Your List (2026)",
-      "summary_th": "We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything."
-    },
-    {
       "source": "MIT Technology Review",
       "flag": "US",
       "category": "ai",
@@ -258,12 +258,12 @@
       "source": "MIT Technology Review",
       "flag": "US",
       "category": "ai",
-      "title_en": "Why people aren’t always onboard with longevity research",
+      "title_en": "Why people aren’t always on board with longevity research",
       "summary_en": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_CheckUp.jpg?resize=1200,600",
       "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
       "published": "Fri, 18 Dec 2026 10:00:00 +0000",
-      "title_th": "Why people aren’t always onboard with longevity research",
+      "title_th": "Why people aren’t always on board with longevity research",
       "summary_th": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…"
     },
     {
@@ -305,6 +305,42 @@
     {
       "source": "Engadget",
       "flag": "US",
+      "category": "gadget",
+      "title_en": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+      "summary_en": "Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps.",
+      "image": "https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg",
+      "link": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+      "published": "Sat, 19 Dec 2026 02:24:49 +0000",
+      "title_th": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+      "summary_th": "Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "6 tech gifts for the dad who has everything",
+      "summary_en": "If you can't get Dad something new, at least give him an upgrade.",
+      "image": "https://www.engadget.com/img/gallery/6-tech-gifts-for-the-dad-who-has-everything/l-intro-1797449293.jpg",
+      "link": "https://www.engadget.com/2351202/tech-gifts-for-dad-who-has-everything/",
+      "published": "Fri, 18 Dec 2026 23:36:58 +0000",
+      "title_th": "6 tech gifts for the dad who has everything",
+      "summary_th": "If you can't get Dad something new, at least give him an upgrade."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
+      "summary_en": "There's no evidence any shopping assistant was fooled by the instructions, which told agents to avoid buying from dealer or marketplace listings.",
+      "image": "https://www.engadget.com/img/gallery/fender-changes-its-online-stores-instructions-for-ai-agents-after-accusations-of-prompt-injection/l-intro-1797633667.jpg",
+      "link": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
+      "published": "Fri, 18 Dec 2026 22:49:55 +0000",
+      "title_th": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
+      "summary_th": "There's no evidence any shopping assistant was fooled by the instructions, which told agents to avoid buying from dealer or marketplace listings."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
       "category": "chip",
       "title_en": "Why you shouldn't trust every CAPTCHA you see",
       "summary_en": "It can be easy to fall into some CAPTCHA scams. Here's how to spot them.",
@@ -325,42 +361,6 @@
       "published": "Fri, 18 Dec 2026 20:45:02 +0000",
       "title_th": "7 tech gifts for mom that are anything but boring",
       "summary_th": "She really doesn't need another candle."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "review",
-      "title_en": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
-      "summary_en": "The Soundcore Liberty 5 Pro and Pro Max both offer compelling alternatives to the pricier competition.",
-      "image": "https://www.engadget.com/img/gallery/anker-soundcore-liberty-5-pro-and-pro-max-review-clear-calls-and-useful-ai-note-taking/l-intro-1797624160.jpg",
-      "link": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
-      "published": "Fri, 18 Dec 2026 20:30:00 +0000",
-      "title_th": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
-      "summary_th": "The Soundcore Liberty 5 Pro and Pro Max both offer compelling alternatives to the pricier competition."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "SpaceX will attempt a Starship double catch again this weekend",
-      "summary_en": "The company is hoping to finally snag Starship and its Super Heavy booster in one go.",
-      "image": "https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/l-intro-1797624849.jpg",
-      "link": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
-      "published": "Fri, 18 Dec 2026 20:16:46 +0000",
-      "title_th": "SpaceX will attempt a Starship double catch again this weekend",
-      "summary_th": "The company is hoping to finally snag Starship and its Super Heavy booster in one go."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "Last-minute tech gifts that will still arrive in time for Christmas",
-      "summary_en": "Forgot a present or two? Getting nervous? Christmas Eve approaching? Thankfully, digital gift cards can be sent really fast.",
-      "image": "https://www.engadget.com/img/gallery/last-minute-tech-gifts-that-will-still-arrive-in-time-for-christmas/l-intro-1797413088.jpg",
-      "link": "https://www.engadget.com/2350836/last-minute-tech-gifts-for-christmas-delivery/",
-      "published": "Fri, 18 Dec 2026 19:09:19 +0000",
-      "title_th": "Last-minute tech gifts that will still arrive in time for Christmas",
-      "summary_th": "Forgot a present or two? Getting nervous? Christmas Eve approaching? Thankfully, digital gift cards can be sent really fast."
     },
     {
       "source": "IEEE Spectrum",
@@ -426,6 +426,54 @@
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
+      "title_en": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit",
+      "summary_en": "Apple has filed a motion to dismiss OpenAI’s counterclaims of trade secret theft and unfair competition in the lawsuit it brought against the ChatGPT maker earlier this year. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-02.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/",
+      "published": "Sat, 19 Dec 2026 01:54:37 +0000",
+      "title_th": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit",
+      "summary_th": "Apple has filed a motion to dismiss OpenAI’s counterclaims of trade secret theft and unfair competition in the lawsuit it brought against the ChatGPT maker earlier this year. Here are the details. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update",
+      "summary_en": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Lexar : Meet Lexar Muse, the world’s thinnest portable SSD, featuring a sleek, MagSafe-compatible design, blazing-fast transfer speeds, and support for Apple ProRes 4K at 120fps, making it the perfect storage companion for iPhone creators on the go. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/18/daily-december-18-2026/",
+      "published": "Fri, 18 Dec 2026 23:46:40 +0000",
+      "title_th": "9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update",
+      "summary_th": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Lexar : Meet Lexar Muse, the world’s thinnest portable SSD, featuring a sleek, MagSafe-compatible design, blazing-fast transfer speeds, and support for Apple ProRes 4K at 120fps, making it the perfect storage companion for iPhone creators on the go. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Apple News+ puzzles are now available in more countries",
+      "summary_en": "Among the many new features Apple introduced with this Monday’s release of iOS 27.3 and its counterparts is an expansion of its Apple News+ puzzle collection, which had previously been limited to the US and English-speaking Canada. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/05/crossword-quartiles-games.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries/",
+      "published": "Fri, 18 Dec 2026 22:42:00 +0000",
+      "title_th": "Apple News+ puzzles are now available in more countries",
+      "summary_th": "Among the many new features Apple introduced with this Monday’s release of iOS 27.3 and its counterparts is an expansion of its Apple News+ puzzle collection, which had previously been limited to the US and English-speaking Canada. Here are the details. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
+      "summary_en": "Following WhatsApp’s gradual adoption of Liquid Glass across several elements of its interface, the app is now working on a revamped message composer. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-01.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios/",
+      "published": "Fri, 18 Dec 2026 21:34:12 +0000",
+      "title_th": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
+      "summary_th": "Following WhatsApp’s gradual adoption of Liquid Glass across several elements of its interface, the app is now working on a revamped message composer. Here are the details. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
       "title_en": "iOS 27.3’s redesigned Apple Health app requires newer iPhone model",
       "summary_en": "iOS 27.3 launched this week with an all-new Apple Health experience , but it’s only available on AI-compatible iPhone models. Here’s why. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-health-app-ios-27-3-heart.jpg?quality=82&strip=all&resize=1200,628",
@@ -435,52 +483,28 @@
       "summary_th": "iOS 27.3 launched this week with an all-new Apple Health experience , but it’s only available on AI-compatible iPhone models. Here’s why. more…"
     },
     {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
-      "category": "gadget",
-      "title_en": "Apple now owes just $2 rather than $110.7 million in patent dispute",
-      "summary_en": "More than a year after a jury found that Apple owed a Spanish company $110.7 million in patent infringement damages, a federal judge has effectively wiped out the damages award, while upholding the infringement finding. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Apple-generates-2.4-million-per-employee-but-is-only-third-in-the-ranking.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/",
-      "published": "Fri, 18 Dec 2026 20:30:50 +0000",
-      "title_th": "Apple now owes just $2 rather than $110.7 million in patent dispute",
-      "summary_th": "More than a year after a jury found that Apple owed a Spanish company $110.7 million in patent infringement damages, a federal judge has effectively wiped out the damages award, while upholding the infringement finding. Here are the details. more…"
+      "category": "review",
+      "title_en": "How to enable the Gemini app’s deeper Google Messages integration on Android",
+      "summary_en": "As previewed with the Gemini agent announcement earlier this week, Google is rolling out a deeper integration for Google Messages on Android. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/",
+      "published": "Fri, 18 Dec 2026 23:41:00 +0000",
+      "title_th": "How to enable the Gemini app’s deeper Google Messages integration on Android",
+      "summary_th": "As previewed with the Gemini agent announcement earlier this week, Google is rolling out a deeper integration for Google Messages on Android. more…"
     },
     {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
       "category": "gadget",
-      "title_en": "Apple TV has five hit shows named TV’s best of the year",
-      "summary_en": "This week the Television Critics Association named its 20 best TV shows of the year, and Apple TV topped all other streamers and studios with five series making the list. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/10/apple-tv-tvos26-screensaver-01.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/18/apple-tv-has-five-hit-shows-named-tvs-best-of-the-year/",
-      "published": "Fri, 18 Dec 2026 19:58:53 +0000",
-      "title_th": "Apple TV has five hit shows named TV’s best of the year",
-      "summary_th": "This week the Television Critics Association named its 20 best TV shows of the year, and Apple TV topped all other streamers and studios with five series making the list. more…"
-    },
-    {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Channels cord-cutting app adds iPhone Duo support, much more",
-      "summary_en": "Channels is a powerful cord-cutting app that lets you watch, record, and organize your TV shows and movies. The Channels team recently announced several updates to the platform, including iPhone Duo optimization and more. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/channels-7-5-og.webp?resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/18/channels-7-5-dvr-iphone-duo-new-features/",
-      "published": "Fri, 18 Dec 2026 19:45:46 +0000",
-      "title_th": "Channels cord-cutting app adds iPhone Duo support, much more",
-      "summary_th": "Channels is a powerful cord-cutting app that lets you watch, record, and organize your TV shows and movies. The Channels team recently announced several updates to the platform, including iPhone Duo optimization and more. more…"
-    },
-    {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "HomeKit Weekly: Kick off your smart home in 2027 with the Onvis Matter smart plug",
-      "summary_en": "If you’re looking to kick off your smart home in 2027, don’t start with a smart lock or a thermostat that requires a more complicated installation. Start with an easy-to-install smart plug. The Onvis S4AM is a new Matter over Thread smart plug that turns a lamp, fan, coffee pot, humidifier, etc., into something you can control from Apple Home, and it tracks how much power everything plugged into it is using. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bradley-1.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/18/onvis-matter-thread-smart-plug-apple-home/",
-      "published": "Fri, 18 Dec 2026 19:36:00 +0000",
-      "title_th": "HomeKit Weekly: Kick off your smart home in 2027 with the Onvis Matter smart plug",
-      "summary_th": "If you’re looking to kick off your smart home in 2027, don’t start with a smart lock or a thermostat that requires a more complicated installation. Start with an easy-to-install smart plug. The Onvis S4AM is a new Matter over Thread smart plug that turns a lamp, fan, coffee pot, humidifier, etc., into something you can control from Apple Home, and it tracks how much power everything plugged into it is using. more…"
+      "title_en": "Pixelated 129: Gemini, now for your face",
+      "summary_en": "Welcome to Pixelated episode 128. This week, Abner discusses his time with Google’s new Intelligent Eyewear platform after two weeks with a pair of audio-only glasses. Enjoy the show? You can listen to our weekly members-only Pixelated Pro bonus episode by signing up for 9to5Google Pro for just $5 per month, or about $1 per episode. Sponsored by Proton Unlimited : Pixelated listeners can save 30% on an annual subscription to the company’s suite of privacy-friendly services by signing up using our link . Thanks to Proton Unlimited for sponsoring the podcast. Subscribe YouTube Podcasts Pocket Casts Spotify Amazon Music Apple Podcasts Overcast more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/03/Pixelated-cover.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face/",
+      "published": "Fri, 18 Dec 2026 21:45:31 +0000",
+      "title_th": "Pixelated 129: Gemini, now for your face",
+      "summary_th": "Welcome to Pixelated episode 128. This week, Abner discusses his time with Google’s new Intelligent Eyewear platform after two weeks with a pair of audio-only glasses. Enjoy the show? You can listen to our weekly members-only Pixelated Pro bonus episode by signing up for 9to5Google Pro for just $5 per month, or about $1 per episode. Sponsored by Proton Unlimited : Pixelated listeners can save 30% on an annual subscription to the company’s suite of privacy-friendly services by signing up using our link . Thanks to Proton Unlimited for sponsoring the podcast. Subscribe YouTube Podcasts Pocket Casts Spotify Amazon Music Apple Podcasts Overcast more…"
     },
     {
       "source": "9to5Google",
@@ -519,28 +543,52 @@
       "summary_th": "Joining the ongoing all-time lows on Fitbit Air and Fitbit Edge and the up to $450 price drops on Google Pixel 11 Pro XL , we have now collected Friday’s best Android game and app deals. Starting off with a rare discount on Rockstar’s Red Dead Redemption, there are also some notable discounts live on House of Da Vinci 3, Thronefall, Project Neon, Undead Slayer: Offline Premium, DRAGON QUEST BUILDERS, CHRONO TRIGGER, and more. On your way down, scope out the deals on Amazon’s brand new Alexa Tablets at up to $160 off and today’s massive Best Buy Last-Minute Doorbuster Savings sale . more…"
     },
     {
-      "source": "9to5Google",
+      "source": "Electrek",
       "flag": "",
-      "category": "gadget",
-      "title_en": "The Sideload 054: The open-source future of reading",
-      "summary_en": "Welcome to episode 54 of The Sideload, a 9to5Google podcast. This week, Daniel is joined by Justin Mitchell, core maintainer of CrossPoint, an open-source operating system for a growing number of pocket-sized e-readers. The two discuss what it takes to break free from Amazon’s Kindle ecosystem, the surprisingly complicated world of ebook DRM, and how CrossPoint could become the Android of e-readers. Sponsored by NordVPN : Listeners to The Sideload can save up to 76% on a two-year subscription alongside four extra months for absolutely free by signing up for NordVPN using this link . Thanks to NordVPN for sponsoring this week’s episode. Subscribe YouTube Podcasts Pocket Casts Spotify Apple Podcasts Amazon Music Subscribe to 9to5Google Pro for exclusive bonus content, podcast episodes, and m",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/08/sideload-podcast-wider-copy-1.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/18/the-sideload-054-the-open-source-future-of-reading/",
-      "published": "Fri, 18 Dec 2026 17:32:32 +0000",
-      "title_th": "The Sideload 054: The open-source future of reading",
-      "summary_th": "Welcome to episode 54 of The Sideload, a 9to5Google podcast. This week, Daniel is joined by Justin Mitchell, core maintainer of CrossPoint, an open-source operating system for a growing number of pocket-sized e-readers. The two discuss what it takes to break free from Amazon’s Kindle ecosystem, the surprisingly complicated world of ebook DRM, and how CrossPoint could become the Android of e-readers. Sponsored by NordVPN : Listeners to The Sideload can save up to 76% on a two-year subscription alongside four extra months for absolutely free by signing up for NordVPN using this link . Thanks to NordVPN for sponsoring this week’s episode. Subscribe YouTube Podcasts Pocket Casts Spotify Apple Podcasts Amazon Music Subscribe to 9to5Google Pro for exclusive bonus content, podcast episodes, and m"
+      "category": "ev",
+      "title_en": "EVs could cost $2,900 less than gas cars – without tax credits",
+      "summary_en": "EVs could cost up to $2,900 less to buy than comparable gas-powered cars in a decade – and that’s without tax credits or rebates, according to a new study. That’s even before you factor in what you’d save on gas and maintenance. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Kia-EV3-Chevy-Equinox-EV-range-price-comparison.jpeg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/",
+      "published": "Fri, 18 Dec 2026 22:56:40 +0000",
+      "title_th": "EVs could cost $2,900 less than gas cars – without tax credits",
+      "summary_th": "EVs could cost up to $2,900 less to buy than comparable gas-powered cars in a decade – and that’s without tax credits or rebates, according to a new study. That’s even before you factor in what you’d save on gas and maintenance. more…"
     },
     {
-      "source": "9to5Google",
+      "source": "Electrek",
       "flag": "",
-      "category": "gadget",
-      "title_en": "Google Pixel Tablet 2’s stylus and keyboard were clearly almost finished when they were killed [Gallery]",
-      "summary_en": "Google scrapped plans to release a Pixel Tablet 2, but it’s abundantly clear that at least its keyboard and stylus accessories were nearly ready for release based on new software elements obtained by 9to5Google . more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/09/Pixel-Tablet-Orange-background-homescreen.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/18/google-pixel-tablet-2-pen-keyboard-leak/",
-      "published": "Fri, 18 Dec 2026 17:05:00 +0000",
-      "title_th": "Google Pixel Tablet 2’s stylus and keyboard were clearly almost finished when they were killed [Gallery]",
-      "summary_th": "Google scrapped plans to release a Pixel Tablet 2, but it’s abundantly clear that at least its keyboard and stylus accessories were nearly ready for release based on new software elements obtained by 9to5Google . more…"
+      "category": "ev",
+      "title_en": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
+      "summary_en": "On today’s snow-capped episode of Quick Charge , we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to charge them with Greenlane CEO Patrick MacDonald-King. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/image_fdee60e6.jpeg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/",
+      "published": "Fri, 18 Dec 2026 22:37:35 +0000",
+      "title_th": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
+      "summary_th": "On today’s snow-capped episode of Quick Charge , we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to charge them with Greenlane CEO Patrick MacDonald-King. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
+      "title_en": "BMW drops another gas car as its Neue Klasse EVs roll out",
+      "summary_en": "BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered model now being phased out. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-230i-discontinued.jpeg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/",
+      "published": "Fri, 18 Dec 2026 21:41:20 +0000",
+      "title_th": "BMW drops another gas car as its Neue Klasse EVs roll out",
+      "summary_th": "BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered model now being phased out. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
+      "title_en": "Connecticut just turned its lampposts into EV chargers",
+      "summary_en": "Voltpost has turned lampposts into Level 2 EV chargers in nine Connecticut communities. Here's where EV drivers can plug in today.",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Voltpost-Avon-CT.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/",
+      "published": "Fri, 18 Dec 2026 21:34:49 +0000",
+      "title_th": "Connecticut just turned its lampposts into EV chargers",
+      "summary_th": "Voltpost has turned lampposts into Level 2 EV chargers in nine Connecticut communities. Here's where EV drivers can plug in today."
     },
     {
       "source": "Electrek",
@@ -553,54 +601,6 @@
       "published": "Fri, 18 Dec 2026 20:45:07 +0000",
       "title_th": "Podcast: Tesla’s strange week, Rivian expands R2, EV tax credit making comeback, and more",
       "summary_th": "On the Electrek Podcast , we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss Tesla’s strange week, Rivian expanding R2, EV tax credit making a comeback, and more. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Rivian says R2 is coming to Canada in mid-2027, still without a price",
-      "summary_en": "Rivian has put a rough date on the R2’s Canadian launch: mid-2027. Chief Software Officer Wassym Bensaid shared the timing on X today. What he didn’t share is a price. And with Canada charging a 25% tariff on US-built cars, that’s the number that matters most. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/10/rivian-r2-exterior.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/18/rivian-r2-canada-mid-2027-price-tariff/",
-      "published": "Fri, 18 Dec 2026 19:28:59 +0000",
-      "title_th": "Rivian says R2 is coming to Canada in mid-2027, still without a price",
-      "summary_th": "Rivian has put a rough date on the R2’s Canadian launch: mid-2027. Chief Software Officer Wassym Bensaid shared the timing on X today. What he didn’t share is a price. And with Canada charging a 25% tariff on US-built cars, that’s the number that matters most. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more",
-      "summary_en": "We’ve got Velotric e-bikes and EGO Power+ tools leading our Friday Green Deals this week, starting with the all-time lowest price on Velotric’s Summit 2 Mixed-Terrain Smart e-bike at $1,999 , as well as the Discover 3 Comfort Commuter Smart e-bike at $1,949 . Behind those are EGO’s 2026 21-inch Cordless Single-Stage Peak Power Snow Blower kit at a new $650 low , while the brand’s 8-inch Cordless Auger Kit is keeping to its $449 2026 low . There’s also a 2026 Mammotion robot lawn mower deal, some Anker projector deals that pair nicely with power stations, and more waiting for you below. That includes the deals from all of this week at the bottom of the page, like yesterday’s exclusive Yozma IN 11 Pro e-dirt bike launch savings , the latest EcoFlow flash sale that ends tonight, and others. H",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Velotric-EGO-Mammotion-GDs-FI.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/18/velotric-summit-2-smart-e-bike/",
-      "published": "Fri, 18 Dec 2026 19:00:00 +0000",
-      "title_th": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more",
-      "summary_th": "We’ve got Velotric e-bikes and EGO Power+ tools leading our Friday Green Deals this week, starting with the all-time lowest price on Velotric’s Summit 2 Mixed-Terrain Smart e-bike at $1,999 , as well as the Discover 3 Comfort Commuter Smart e-bike at $1,949 . Behind those are EGO’s 2026 21-inch Cordless Single-Stage Peak Power Snow Blower kit at a new $650 low , while the brand’s 8-inch Cordless Auger Kit is keeping to its $449 2026 low . There’s also a 2026 Mammotion robot lawn mower deal, some Anker projector deals that pair nicely with power stations, and more waiting for you below. That includes the deals from all of this week at the bottom of the page, like yesterday’s exclusive Yozma IN 11 Pro e-dirt bike launch savings , the latest EcoFlow flash sale that ends tonight, and others. H"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Subaru’s next electric SUV looks ready to get dirty",
-      "summary_en": "Subaru is preparing to unveil a new electric SUV, and it looks like the brand isn’t leaving its outdoorsy roots behind. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Subaru-Wilderness-electric-SUV.jpeg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/18/subarus-next-electric-suv-looks-ready-to-get-dirty/",
-      "published": "Fri, 18 Dec 2026 18:42:19 +0000",
-      "title_th": "Subaru’s next electric SUV looks ready to get dirty",
-      "summary_th": "Subaru is preparing to unveil a new electric SUV, and it looks like the brand isn’t leaving its outdoorsy roots behind. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Hyundai’s new Santa Fe Hybrid paves the way for something even more electric",
-      "summary_en": "Hyundai is making the Santa Fe more efficient with its latest hybrid system, but that’s just the beginning. A new extended-range EV Santa Fe is on the way with a targeted combined range of more than 600 miles. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Hyundai-new-Santa-Fe-Hybrid.jpeg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/18/hyundais-new-santa-fe-hybrid-more-electric/",
-      "published": "Fri, 18 Dec 2026 17:10:56 +0000",
-      "title_th": "Hyundai’s new Santa Fe Hybrid paves the way for something even more electric",
-      "summary_th": "Hyundai is making the Santa Fe more efficient with its latest hybrid system, but that’s just the beginning. A new extended-range EV Santa Fe is on the way with a targeted combined range of more than 600 miles. more…"
     }
   ],
   "indices": [
@@ -664,12 +664,22 @@
       "symbol": "DELTA.BK",
       "name": "Delta Electronics",
       "market": "TH",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "price": 173.5,
+      "change": -3.5,
+      "change_pct": -1.98
     }
   ],
   "reviews": [
+    {
+      "channel": "MKBHD",
+      "country": "US",
+      "title_en": "I'm Sorry for Starting This",
+      "video_id": "565uU9YEP18",
+      "link": "https://www.youtube.com/watch?v=565uU9YEP18",
+      "thumbnail": "https://i2.ytimg.com/vi/565uU9YEP18/hqdefault.jpg",
+      "published": "2026-12-19T02:11:29+00:00",
+      "title_th": "I'm Sorry for Starting This"
+    },
     {
       "channel": "MKBHD",
       "country": "US",
@@ -689,16 +699,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/E-LHnS-93Do/hqdefault.jpg",
       "published": "2026-12-09T19:40:07+00:00",
       "title_th": "10Gbps!"
-    },
-    {
-      "channel": "MKBHD",
-      "country": "US",
-      "title_en": "Is Motorola... Back?",
-      "video_id": "m4sSThxGQL4",
-      "link": "https://www.youtube.com/watch?v=m4sSThxGQL4",
-      "thumbnail": "https://i2.ytimg.com/vi/m4sSThxGQL4/hqdefault.jpg",
-      "published": "2026-12-06T20:48:09+00:00",
-      "title_th": "Is Motorola... Back?"
     },
     {
       "channel": "Unbox Therapy",
@@ -733,32 +733,32 @@
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "ทำไมคนรวยชอบลงทุนที่ดินทำเลทอง",
-      "video_id": "TDuPcoJWwIs",
-      "link": "https://www.youtube.com/shorts/TDuPcoJWwIs",
-      "thumbnail": "https://i1.ytimg.com/vi/TDuPcoJWwIs/hqdefault.jpg",
-      "published": "2026-12-18T14:00:00+00:00",
-      "title_th": "ทำไมคนรวยชอบลงทุนที่ดินทำเลทอง"
+      "title_en": "Sony เปลี่ยนไป แต่ทำไมรวยขึ้น?",
+      "video_id": "tsZ1T5-74AQ",
+      "link": "https://www.youtube.com/watch?v=tsZ1T5-74AQ",
+      "thumbnail": "https://i1.ytimg.com/vi/tsZ1T5-74AQ/hqdefault.jpg",
+      "published": "2026-12-19T02:00:26+00:00",
+      "title_th": "Sony เปลี่ยนไป แต่ทำไมรวยขึ้น?"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "‘ทอง’ สินทรัพย์ศาสนา เป็นมายังไง ? | Go with The Four",
-      "video_id": "JeCBu1Di_K4",
-      "link": "https://www.youtube.com/watch?v=JeCBu1Di_K4",
-      "thumbnail": "https://i3.ytimg.com/vi/JeCBu1Di_K4/hqdefault.jpg",
-      "published": "2026-12-18T11:46:18+00:00",
-      "title_th": "‘ทอง’ สินทรัพย์ศาสนา เป็นมายังไง ? | Go with The Four"
+      "title_en": "แก้สายตายุคแรก กรีดกระจกตา เป็น 8 แฉก",
+      "video_id": "rawmIYyhzQs",
+      "link": "https://www.youtube.com/shorts/rawmIYyhzQs",
+      "thumbnail": "https://i3.ytimg.com/vi/rawmIYyhzQs/hqdefault.jpg",
+      "published": "2026-12-19T00:00:06+00:00",
+      "title_th": "แก้สายตายุคแรก กรีดกระจกตา เป็น 8 แฉก"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "Amity ปั้น AI ไทยยังไงให้ฟาดกำไร EBITDA เกือบ 80%!",
-      "video_id": "FlllMHgXStc",
-      "link": "https://www.youtube.com/watch?v=FlllMHgXStc",
-      "thumbnail": "https://i3.ytimg.com/vi/FlllMHgXStc/hqdefault.jpg",
-      "published": "2026-12-18T10:00:04+00:00",
-      "title_th": "Amity ปั้น AI ไทยยังไงให้ฟาดกำไร EBITDA เกือบ 80%!"
+      "title_en": "กาแฟลดน้ำหนัก อันตราย",
+      "video_id": "VBgM4zdfwmg",
+      "link": "https://www.youtube.com/shorts/VBgM4zdfwmg",
+      "thumbnail": "https://i3.ytimg.com/vi/VBgM4zdfwmg/hqdefault.jpg",
+      "published": "2026-12-18T23:00:24+00:00",
+      "title_th": "กาแฟลดน้ำหนัก อันตราย"
     },
     {
       "channel": "Droidsans",
