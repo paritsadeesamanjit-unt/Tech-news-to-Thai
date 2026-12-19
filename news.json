@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-19T15:05:57.937732+00:00",
+  "generated_at": "2026-12-19T19:16:32.076516+00:00",
   "count": 50,
   "articles": [
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "startup",
+      "title_en": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "summary_en": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/x4-classic-doggy-wallpaper.jpeg?resize=1200,675",
+      "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "published": "Sat, 19 Dec 2026 18:00:00 +0000",
+      "title_th": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "summary_th": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store."
+    },
     {
       "source": "TechCrunch",
       "flag": "US",
@@ -51,16 +63,28 @@
       "summary_th": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
     },
     {
-      "source": "TechCrunch",
+      "source": "The Verge",
       "flag": "US",
-      "category": "startup",
-      "title_en": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "summary_en": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800",
-      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "published": "Fri, 18 Dec 2026 19:29:10 +0000",
-      "title_th": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "summary_th": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years."
+      "category": "software",
+      "title_en": "The Verge’s 2026 holiday gift guide for kids",
+      "summary_en": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "published": "2026-12-19T10:00:00-05:00",
+      "title_th": "The Verge’s 2026 holiday gift guide for kids",
+      "summary_th": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "review",
+      "title_en": "The year AI got better, and the backlash got worse",
+      "summary_en": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published": "2026-12-19T10:00:00-05:00",
+      "title_th": "The year AI got better, and the backlash got worse",
+      "summary_th": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]"
     },
     {
       "source": "The Verge",
@@ -97,30 +121,6 @@
       "published": "2026-12-19T08:00:00-05:00",
       "title_th": "Our favorite Installer things of 2026",
       "summary_th": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "review",
-      "title_en": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "summary_en": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
-      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "published": "2026-12-18T18:47:42-05:00",
-      "title_th": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "summary_th": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "gadget",
-      "title_en": "ChatGPT’s Skydive voice control is now on Windows",
-      "summary_en": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "published": "2026-12-18T18:04:08-05:00",
-      "title_th": "ChatGPT’s Skydive voice control is now on Windows",
-      "summary_th": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]"
     },
     {
       "source": "Ars Technica",
@@ -305,62 +305,62 @@
     {
       "source": "Engadget",
       "flag": "US",
-      "category": "gadget",
-      "title_en": "How to record your screen (with audio) on your iPad",
-      "summary_en": "Your iPad has a built-in screen recorder that works on its own. See how to use it and what to do when the sound or the button won't cooperate.",
-      "image": "https://www.engadget.com/img/gallery/how-to-record-your-screen-with-audio-on-your-ipad/l-intro-1797025739.jpg",
-      "link": "https://www.engadget.com/2345209/how-to-record-screen-with-audio-ipad/",
-      "published": "Sat, 19 Dec 2026 14:30:00 +0000",
-      "title_th": "How to record your screen (with audio) on your iPad",
-      "summary_th": "Your iPad has a built-in screen recorder that works on its own. See how to use it and what to do when the sound or the button won't cooperate."
+      "category": "chip",
+      "title_en": "Why your smartwatch battery dies so fast in cold weather (and how to prevent it)",
+      "summary_en": "Frozen commutes, snowy trails and Canadian winter mornings all test a smartwatch. A few small habits decide whether it lasts until dinner or quits by lunch.",
+      "image": "https://www.engadget.com/img/gallery/why-your-smartwatch-battery-dies-so-fast-in-cold-weather-and-how-to-prevent-it/l-intro-1797265952.jpg",
+      "link": "https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/",
+      "published": "Sat, 19 Dec 2026 18:30:00 +0000",
+      "title_th": "Why your smartwatch battery dies so fast in cold weather (and how to prevent it)",
+      "summary_th": "Frozen commutes, snowy trails and Canadian winter mornings all test a smartwatch. A few small habits decide whether it lasts until dinner or quits by lunch."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "5 family-friendly Apple TV features you should know about",
-      "summary_en": "Make video calls from your sofa, have a karaoke session, play games and more.",
-      "image": "https://www.engadget.com/img/gallery/5-family-friendly-apple-tv-features-you-should-know-about/l-intro-1797263446.jpg",
-      "link": "https://www.engadget.com/2345124/family-friendly-apple-tv-features-should-know-about/",
-      "published": "Sat, 19 Dec 2026 14:00:00 +0000",
-      "title_th": "5 family-friendly Apple TV features you should know about",
-      "summary_th": "Make video calls from your sofa, have a karaoke session, play games and more."
+      "title_en": "How your phone's photos reveal your location through metadata",
+      "summary_en": "Your coordinates are embedded into your photos, but you can wipe them clean.",
+      "image": "https://www.engadget.com/img/gallery/how-your-phones-photos-reveal-your-location-through-metadata/l-intro-1796750756.jpg",
+      "link": "https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/",
+      "published": "Sat, 19 Dec 2026 18:15:00 +0000",
+      "title_th": "How your phone's photos reveal your location through metadata",
+      "summary_th": "Your coordinates are embedded into your photos, but you can wipe them clean."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "4 things to try when your Windows 11 search bar isn't working",
-      "summary_en": "It's frustrating when the Windows search bar is broken and won't let you find your files and apps. A few tricks will get the search bar back functioning again.",
-      "image": "https://www.engadget.com/img/gallery/4-things-to-try-when-your-windows-11-search-bar-isnt-working/l-intro-1797258511.jpg",
-      "link": "https://www.engadget.com/2345680/windows-11-search-bar-not-working-fixes/",
-      "published": "Sat, 19 Dec 2026 13:45:00 +0000",
-      "title_th": "4 things to try when your Windows 11 search bar isn't working",
-      "summary_th": "It's frustrating when the Windows search bar is broken and won't let you find your files and apps. A few tricks will get the search bar back functioning again."
+      "title_en": "6 Subaru Trailseeker features we wish every car had",
+      "summary_en": "Subaru's 2026 Trailseeker has a lot of technical features we demand to see in other cars.",
+      "image": "https://www.engadget.com/img/gallery/6-subaru-trailseeker-features-we-wish-every-car-had/l-intro-1796984020.jpg",
+      "link": "https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had/",
+      "published": "Sat, 19 Dec 2026 18:00:00 +0000",
+      "title_th": "6 Subaru Trailseeker features we wish every car had",
+      "summary_th": "Subaru's 2026 Trailseeker has a lot of technical features we demand to see in other cars."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "How long do LTO batteries last?",
-      "summary_en": "The longevity difference between LTO batteries and their LifePO4 counterparts are dramatic, but purchasing one comes with drawbacks to be aware of, too.",
-      "image": "https://www.engadget.com/img/gallery/how-long-do-lto-batteries-last/l-intro-1797026216.jpg",
-      "link": "https://www.engadget.com/2345037/lto-battery-how-long-last/",
-      "published": "Sat, 19 Dec 2026 13:30:00 +0000",
-      "title_th": "How long do LTO batteries last?",
-      "summary_th": "The longevity difference between LTO batteries and their LifePO4 counterparts are dramatic, but purchasing one comes with drawbacks to be aware of, too."
+      "title_en": "Extended warranties aren't always the best bang for the buck – do this instead",
+      "summary_en": "Extended warranties are a profitable upsell for retailers, but they rarely pay off for shoppers. Here's what to know before you say yes at checkout.",
+      "image": "https://www.engadget.com/img/gallery/extended-warranties-arent-always-the-best-bang-for-the-buck-do-this-instead/l-intro-1796838564.jpg",
+      "link": "https://www.engadget.com/2345257/extended-warranty-alternatives-best-value/",
+      "published": "Sat, 19 Dec 2026 17:45:00 +0000",
+      "title_th": "Extended warranties aren't always the best bang for the buck – do this instead",
+      "summary_th": "Extended warranties are a profitable upsell for retailers, but they rarely pay off for shoppers. Here's what to know before you say yes at checkout."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "10 cloud security tips you'll want to follow to protect your data",
-      "summary_en": "Cloud storage is convenient, but you must make sure your data (and the accounts that log into them) are secured against invasion.",
-      "image": "https://www.engadget.com/img/gallery/10-cloud-security-tips-youll-want-to-follow-to-protect-your-data/l-intro-1795808437.jpg",
-      "link": "https://www.engadget.com/2337713/cloud-security-tips-to-protect-data/",
-      "published": "Sat, 19 Dec 2026 13:15:00 +0000",
-      "title_th": "10 cloud security tips you'll want to follow to protect your data",
-      "summary_th": "Cloud storage is convenient, but you must make sure your data (and the accounts that log into them) are secured against invasion."
+      "title_en": "10 fun gadgets under $50 that are actually useful",
+      "summary_en": "These fun gadgets can improve your life, or make great gifts for a friend, all at a respectable price.",
+      "image": "https://www.engadget.com/img/gallery/10-fun-gadgets-under-50-that-are-actually-useful/l-intro-1796417102.jpg",
+      "link": "https://www.engadget.com/2345018/gadgets-under-50-actually-useful/",
+      "published": "Sat, 19 Dec 2026 17:15:00 +0000",
+      "title_th": "10 fun gadgets under $50 that are actually useful",
+      "summary_th": "These fun gadgets can improve your life, or make great gifts for a friend, all at a respectable price."
     },
     {
       "source": "IEEE Spectrum",
@@ -426,6 +426,42 @@
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
+      "title_en": "Perplexity for Mac can now import your Codex and Claude Code setup",
+      "summary_en": "Perplexity launched its own AI coding agent this week. If you already use OpenAI’s Codex or Anthropic’s Claude Code, Perplexity for Mac also now offers to import your projects, skills, and connectors. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
+      "published": "Sat, 19 Dec 2026 17:55:45 +0000",
+      "title_th": "Perplexity for Mac can now import your Codex and Claude Code setup",
+      "summary_th": "Perplexity launched its own AI coding agent this week. If you already use OpenAI’s Codex or Anthropic’s Claude Code, Perplexity for Mac also now offers to import your projects, skills, and connectors. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Grok Build can now run Xcode on a virtual Mac",
+      "summary_en": "Grok Build now gives its AI coding agents their own virtual Macs to build and test iPhone apps. You can even take over the Mac and try the app yourself. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-build-virtual-mac.png?resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/",
+      "published": "Sat, 19 Dec 2026 17:00:55 +0000",
+      "title_th": "Grok Build can now run Xcode on a virtual Mac",
+      "summary_th": "Grok Build now gives its AI coding agents their own virtual Macs to build and test iPhone apps. You can even take over the Mac and try the app yourself. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Here’s how I’m keeping the new macOS 27.3 menu bar indicator hidden",
+      "summary_en": "During the macOS 27.3 beta cycle, I shared two Terminal workarounds for hiding the new menu bar indicator. Unfortunately, neither survived Monday’s macOS 27.3 release . The good news is that a free Mac app called Disbar has proved reliable. So far, the indicator has stayed hidden, and the latest update addresses my biggest reservation about using Disbar. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/disbar.webp?resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/19/hide-macos-27-3-menu-bar-indicator-disbar/",
+      "published": "Sat, 19 Dec 2026 16:30:57 +0000",
+      "title_th": "Here’s how I’m keeping the new macOS 27.3 menu bar indicator hidden",
+      "summary_th": "During the macOS 27.3 beta cycle, I shared two Terminal workarounds for hiding the new menu bar indicator. Unfortunately, neither survived Monday’s macOS 27.3 release . The good news is that a free Mac app called Disbar has proved reliable. So far, the indicator has stayed hidden, and the latest update addresses my biggest reservation about using Disbar. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
       "title_en": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac",
       "summary_en": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organizations trust Mosyle to make millions of Apple devices work ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple . iMessage is awesome, and it’s become somewhat of a business tool, almost accidentally, because it works so well with macOS, iOS, etc. It works worldwide, syncs really fast, and lets people communicate back and forth. That makes it great for business discussions, but it also means those ",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&resize=1200,628",
@@ -445,42 +481,6 @@
       "published": "Sat, 19 Dec 2026 12:59:57 +0000",
       "title_th": "Christmas Apple deals: AirPods, MacBook Air, PROLED MacBook Pro, Apple Watch, more",
       "summary_th": "While shipping times are starting to slip beyond the big day now, that’s not the case for everything and there are, either way, still some seriously notable Apple deals at the ready this weekend with Amazon’s Super Saturday Sale in full swing. It’s almost hard to believe you can still score AirPods Pro 3 at $100 off and the new AirPods 5 at the $89 all-time low , but we are getting an even deeper deal on AirPods Max 2 this weekend at $150 off . On the Mac side of things, the Apple Watch at the $179 low, and there are also still some great deals flying on the official Apple Watch band lineup as well. Check it out below. more…"
-    },
-    {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
-      "summary_en": "If you’ve seen Avengers: Doomsday and want to get into the comics, Marvel’s 2015 Secret Wars series is a good place to start. You can read all nine issues on iPhone and iPad, and your library card may let you read them for free. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/marvel-comics-doctor-doom-ipad.webp?resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad/",
-      "published": "Sat, 19 Dec 2026 04:00:00 +0000",
-      "title_th": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
-      "summary_th": "If you’ve seen Avengers: Doomsday and want to get into the comics, Marvel’s 2015 Secret Wars series is a good place to start. You can read all nine issues on iPhone and iPad, and your library card may let you read them for free. more…"
-    },
-    {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit",
-      "summary_en": "Apple has filed a motion to dismiss OpenAI’s counterclaims of trade secret theft and unfair competition in the lawsuit it brought against the ChatGPT maker earlier this year. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-02.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/",
-      "published": "Sat, 19 Dec 2026 01:54:37 +0000",
-      "title_th": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit",
-      "summary_th": "Apple has filed a motion to dismiss OpenAI’s counterclaims of trade secret theft and unfair competition in the lawsuit it brought against the ChatGPT maker earlier this year. Here are the details. more…"
-    },
-    {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update",
-      "summary_en": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Lexar : Meet Lexar Muse, the world’s thinnest portable SSD, featuring a sleek, MagSafe-compatible design, blazing-fast transfer speeds, and support for Apple ProRes 4K at 120fps, making it the perfect storage companion for iPhone creators on the go. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/18/daily-december-18-2026/",
-      "published": "Fri, 18 Dec 2026 23:46:40 +0000",
-      "title_th": "9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update",
-      "summary_th": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Lexar : Meet Lexar Muse, the world’s thinnest portable SSD, featuring a sleek, MagSafe-compatible design, blazing-fast transfer speeds, and support for Apple ProRes 4K at 120fps, making it the perfect storage companion for iPhone creators on the go. more…"
     },
     {
       "source": "9to5Google",
@@ -546,6 +546,30 @@
       "source": "Electrek",
       "flag": "",
       "category": "ev",
+      "title_en": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
+      "summary_en": "The Cincinnati Metro area is entering a new era of public transportation with the deployment of its first battery-electric transit bus. The new buses will be bringing quieter, cleaner transit options to a bus network that serves up millions of passenger trips each year. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/cinci-ev_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/",
+      "published": "Sat, 19 Dec 2026 18:28:08 +0000",
+      "title_th": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
+      "summary_th": "The Cincinnati Metro area is entering a new era of public transportation with the deployment of its first battery-electric transit bus. The new buses will be bringing quieter, cleaner transit options to a bus network that serves up millions of passenger trips each year. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
+      "title_en": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
+      "summary_en": "Physical AI experts Oxa made a bit of history this week, by becoming the first company in the world to have a Physical AI certified to perform a safety function under the EU’s new TÜV SÜD Machinery Regulation. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/oxa_ai_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/",
+      "published": "Sat, 19 Dec 2026 17:10:19 +0000",
+      "title_th": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
+      "summary_th": "Physical AI experts Oxa made a bit of history this week, by becoming the first company in the world to have a Physical AI certified to perform a safety function under the EU’s new TÜV SÜD Machinery Regulation. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
       "title_en": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
       "summary_en": "Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet is full of creative examples. But what if you want to run electricity to a shipping container in a remote location to power appliances or charge batteries? It’s a project I’ve done several times, and my latest effort was probably my simplest off-grid solar-powered container yet! more…",
       "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/ecoflow-solar-panel-install-header.jpg?quality=82&strip=all&resize=1200,628",
@@ -577,30 +601,6 @@
       "published": "Fri, 18 Dec 2026 22:37:35 +0000",
       "title_th": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
       "summary_th": "On today’s snow-capped episode of Quick Charge , we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to charge them with Greenlane CEO Patrick MacDonald-King. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "BMW drops another gas car as its Neue Klasse EVs roll out",
-      "summary_en": "BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered model now being phased out. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-230i-discontinued.jpeg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/",
-      "published": "Fri, 18 Dec 2026 21:41:20 +0000",
-      "title_th": "BMW drops another gas car as its Neue Klasse EVs roll out",
-      "summary_th": "BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered model now being phased out. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Connecticut just turned its lampposts into EV chargers",
-      "summary_en": "Voltpost has turned lampposts into Level 2 EV chargers in nine Connecticut communities. Here's where EV drivers can plug in today.",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Voltpost-Avon-CT.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/",
-      "published": "Fri, 18 Dec 2026 21:34:49 +0000",
-      "title_th": "Connecticut just turned its lampposts into EV chargers",
-      "summary_th": "Voltpost has turned lampposts into Level 2 EV chargers in nine Connecticut communities. Here's where EV drivers can plug in today."
     }
   ],
   "indices": [
@@ -733,22 +733,22 @@
     {
       "channel": "Beartai",
       "country": "TH",
+      "title_en": "เด็กทุกคนควรไปต่อได้ ไม่ใช่ไปได้เท่าที่ต้นทุนมี | ทุนมนุษย์",
+      "video_id": "8HxEAUDEQKs",
+      "link": "https://www.youtube.com/watch?v=8HxEAUDEQKs",
+      "thumbnail": "https://i1.ytimg.com/vi/8HxEAUDEQKs/hqdefault.jpg",
+      "published": "2026-12-19T16:51:04+00:00",
+      "title_th": "เด็กทุกคนควรไปต่อได้ ไม่ใช่ไปได้เท่าที่ต้นทุนมี | ทุนมนุษย์"
+    },
+    {
+      "channel": "Beartai",
+      "country": "TH",
       "title_en": "ทุกคนอยากรวย แต่ทำไมต้องเป็นคุณ?",
       "video_id": "jbqJvI18XZg",
       "link": "https://www.youtube.com/shorts/jbqJvI18XZg",
       "thumbnail": "https://i3.ytimg.com/vi/jbqJvI18XZg/hqdefault.jpg",
       "published": "2026-12-19T14:30:15+00:00",
       "title_th": "ทุกคนอยากรวย แต่ทำไมต้องเป็นคุณ?"
-    },
-    {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "เด็กทุกคนควรไปต่อได้ ไม่ใช่ไปได้เท่าที่ต้นทุนมี | ทุนมนุษย์",
-      "video_id": "8clM_LUa_rc",
-      "link": "https://www.youtube.com/watch?v=8clM_LUa_rc",
-      "thumbnail": "https://i1.ytimg.com/vi/8clM_LUa_rc/hqdefault.jpg",
-      "published": "2026-12-19T13:00:37+00:00",
-      "title_th": "เด็กทุกคนควรไปต่อได้ ไม่ใช่ไปได้เท่าที่ต้นทุนมี | ทุนมนุษย์"
     },
     {
       "channel": "Beartai",
