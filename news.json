@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:03:45.749663+00:00",
+  "generated_at": "2026-12-19T15:05:57.937732+00:00",
   "count": 50,
   "articles": [
     {
@@ -65,6 +65,42 @@
     {
       "source": "The Verge",
       "flag": "US",
+      "category": "gadget",
+      "title_en": "Of course AI can’t make GTA VI",
+      "summary_en": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "published": "2026-12-19T09:00:00-05:00",
+      "title_th": "Of course AI can’t make GTA VI",
+      "summary_th": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "software",
+      "title_en": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "summary_en": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "published": "2026-12-19T09:00:00-05:00",
+      "title_th": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "summary_th": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "software",
+      "title_en": "Our favorite Installer things of 2026",
+      "summary_en": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0%2C3.4314055370866%2C100%2C93.137188925827&w=1200",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "published": "2026-12-19T08:00:00-05:00",
+      "title_th": "Our favorite Installer things of 2026",
+      "summary_th": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
       "category": "review",
       "title_en": "Linux app support fixes one of the Googlebooks’ biggest problems",
       "summary_en": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
@@ -85,42 +121,6 @@
       "published": "2026-12-18T18:04:08-05:00",
       "title_th": "ChatGPT’s Skydive voice control is now on Windows",
       "summary_th": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "review",
-      "title_en": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "summary_en": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "published": "2026-12-18T17:37:33-05:00",
-      "title_th": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "summary_th": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "software",
-      "title_en": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "summary_en": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "published": "2026-12-18T14:01:12-05:00",
-      "title_th": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "summary_th": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "software",
-      "title_en": "007 First Light is getting a sequel",
-      "summary_en": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-      "published": "2026-12-18T10:18:04-05:00",
-      "title_th": "007 First Light is getting a sequel",
-      "summary_th": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or […]"
     },
     {
       "source": "Ars Technica",
@@ -186,61 +186,61 @@
       "source": "Wired",
       "flag": "US",
       "category": "ai",
-      "title_en": "Vevor Coupon Codes & Discounts for January 2027",
-      "summary_en": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
-      "image": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png",
-      "link": "https://www.wired.com/story/vevor-promo-code/",
-      "published": "Sat, 19 Dec 2026 06:00:00 +0000",
-      "title_th": "Vevor Coupon Codes & Discounts for January 2027",
-      "summary_th": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies."
+      "title_en": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "summary_en": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
+      "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "published": "Sat, 19 Dec 2026 13:00:00 +0000",
+      "title_th": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "summary_th": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks."
+    },
+    {
+      "source": "Wired",
+      "flag": "US",
+      "category": "review",
+      "title_en": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
+      "summary_en": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
+      "image": "https://media.wired.com/photos/6b1849b7aa20b95254e31062/master/pass/Dune-Review-Culture.jpg",
+      "link": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
+      "published": "Sat, 19 Dec 2026 12:30:00 +0000",
+      "title_th": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
+      "summary_th": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic."
     },
     {
       "source": "Wired",
       "flag": "US",
       "category": "ai",
-      "title_en": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
-      "summary_en": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
-      "image": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png",
-      "link": "https://www.wired.com/story/dazn-promo-code/",
-      "published": "Sat, 19 Dec 2026 06:00:00 +0000",
-      "title_th": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
-      "summary_th": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers."
+      "title_en": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
+      "summary_en": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS.",
+      "image": "https://media.wired.com/photos/6b25a9f9079c7c4cdf93d47a/master/pass/Gear_Your%20Phone%20Now%20Comes%20With%20a%20Feature%20to%20Cure%20Your%20Car%20Sickness-v1.jpg",
+      "link": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
+      "published": "Sat, 19 Dec 2026 12:00:00 +0000",
+      "title_th": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
+      "summary_th": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS."
     },
     {
       "source": "Wired",
       "flag": "US",
       "category": "ai",
-      "title_en": "Verizon Is Offering Bundles on Our Favorite Android Phones",
-      "summary_en": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
-      "image": "https://media.wired.com/photos/6b1c31915b1e55c0e02358a6/master/pass/Switch-to-Verizon-and-Get-Two-Free-Gadgets,-Plus-Powerful-AI.jpg",
-      "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
-      "published": "Fri, 18 Dec 2026 22:30:00 +0000",
-      "title_th": "Verizon Is Offering Bundles on Our Favorite Android Phones",
-      "summary_th": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch."
+      "title_en": "Best AT&T Plan (2026): From Value to Elite",
+      "summary_en": "We explain all the options and highlight the best AT&T plans for different folks.",
+      "image": "https://media.wired.com/photos/6b249a3f85b5e18be1b74094/master/pass/The-Best-AT&T-Plans-Explained.jpg",
+      "link": "https://www.wired.com/story/best-atandt-plan/",
+      "published": "Sat, 19 Dec 2026 11:30:00 +0000",
+      "title_th": "Best AT&T Plan (2026): From Value to Elite",
+      "summary_th": "We explain all the options and highlight the best AT&T plans for different folks."
     },
     {
       "source": "Wired",
       "flag": "US",
       "category": "ai",
-      "title_en": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "summary_en": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-      "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
-      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "title_th": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "summary_th": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea."
-    },
-    {
-      "source": "Wired",
-      "flag": "US",
-      "category": "ai",
-      "title_en": "My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off",
-      "summary_en": "My least favorite chore is no longer a dreaded albatross thanks to this little machine.",
-      "image": "https://media.wired.com/photos/6b247c097c8bdb3b5dfb137c/master/pass/The-Stick-Vacuum-I-Can't-Stop-Using-Is-On-Sale.jpg",
-      "link": "https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/",
-      "published": "Fri, 18 Dec 2026 14:34:03 +0000",
-      "title_th": "My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off",
-      "summary_th": "My least favorite chore is no longer a dreaded albatross thanks to this little machine."
+      "title_en": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "summary_en": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
+      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "published": "Sat, 19 Dec 2026 11:00:00 +0000",
+      "title_th": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "summary_th": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention."
     },
     {
       "source": "MIT Technology Review",
@@ -306,61 +306,61 @@
       "source": "Engadget",
       "flag": "US",
       "category": "gadget",
-      "title_en": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
-      "summary_en": "Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps.",
-      "image": "https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg",
-      "link": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
-      "published": "Sat, 19 Dec 2026 02:24:49 +0000",
-      "title_th": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
-      "summary_th": "Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps."
+      "title_en": "How to record your screen (with audio) on your iPad",
+      "summary_en": "Your iPad has a built-in screen recorder that works on its own. See how to use it and what to do when the sound or the button won't cooperate.",
+      "image": "https://www.engadget.com/img/gallery/how-to-record-your-screen-with-audio-on-your-ipad/l-intro-1797025739.jpg",
+      "link": "https://www.engadget.com/2345209/how-to-record-screen-with-audio-ipad/",
+      "published": "Sat, 19 Dec 2026 14:30:00 +0000",
+      "title_th": "How to record your screen (with audio) on your iPad",
+      "summary_th": "Your iPad has a built-in screen recorder that works on its own. See how to use it and what to do when the sound or the button won't cooperate."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "6 tech gifts for the dad who has everything",
-      "summary_en": "If you can't get Dad something new, at least give him an upgrade.",
-      "image": "https://www.engadget.com/img/gallery/6-tech-gifts-for-the-dad-who-has-everything/l-intro-1797449293.jpg",
-      "link": "https://www.engadget.com/2351202/tech-gifts-for-dad-who-has-everything/",
-      "published": "Fri, 18 Dec 2026 23:36:58 +0000",
-      "title_th": "6 tech gifts for the dad who has everything",
-      "summary_th": "If you can't get Dad something new, at least give him an upgrade."
+      "title_en": "5 family-friendly Apple TV features you should know about",
+      "summary_en": "Make video calls from your sofa, have a karaoke session, play games and more.",
+      "image": "https://www.engadget.com/img/gallery/5-family-friendly-apple-tv-features-you-should-know-about/l-intro-1797263446.jpg",
+      "link": "https://www.engadget.com/2345124/family-friendly-apple-tv-features-should-know-about/",
+      "published": "Sat, 19 Dec 2026 14:00:00 +0000",
+      "title_th": "5 family-friendly Apple TV features you should know about",
+      "summary_th": "Make video calls from your sofa, have a karaoke session, play games and more."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
-      "summary_en": "There's no evidence any shopping assistant was fooled by the instructions, which told agents to avoid buying from dealer or marketplace listings.",
-      "image": "https://www.engadget.com/img/gallery/fender-changes-its-online-stores-instructions-for-ai-agents-after-accusations-of-prompt-injection/l-intro-1797633667.jpg",
-      "link": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
-      "published": "Fri, 18 Dec 2026 22:49:55 +0000",
-      "title_th": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
-      "summary_th": "There's no evidence any shopping assistant was fooled by the instructions, which told agents to avoid buying from dealer or marketplace listings."
+      "title_en": "4 things to try when your Windows 11 search bar isn't working",
+      "summary_en": "It's frustrating when the Windows search bar is broken and won't let you find your files and apps. A few tricks will get the search bar back functioning again.",
+      "image": "https://www.engadget.com/img/gallery/4-things-to-try-when-your-windows-11-search-bar-isnt-working/l-intro-1797258511.jpg",
+      "link": "https://www.engadget.com/2345680/windows-11-search-bar-not-working-fixes/",
+      "published": "Sat, 19 Dec 2026 13:45:00 +0000",
+      "title_th": "4 things to try when your Windows 11 search bar isn't working",
+      "summary_th": "It's frustrating when the Windows search bar is broken and won't let you find your files and apps. A few tricks will get the search bar back functioning again."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "Why you shouldn't trust every CAPTCHA you see",
-      "summary_en": "It can be easy to fall into some CAPTCHA scams. Here's how to spot them.",
-      "image": "https://www.engadget.com/img/gallery/why-you-shouldnt-trust-every-captcha-you-see/l-intro-1797248994.jpg",
-      "link": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/",
-      "published": "Fri, 18 Dec 2026 21:00:00 +0000",
-      "title_th": "Why you shouldn't trust every CAPTCHA you see",
-      "summary_th": "It can be easy to fall into some CAPTCHA scams. Here's how to spot them."
+      "title_en": "How long do LTO batteries last?",
+      "summary_en": "The longevity difference between LTO batteries and their LifePO4 counterparts are dramatic, but purchasing one comes with drawbacks to be aware of, too.",
+      "image": "https://www.engadget.com/img/gallery/how-long-do-lto-batteries-last/l-intro-1797026216.jpg",
+      "link": "https://www.engadget.com/2345037/lto-battery-how-long-last/",
+      "published": "Sat, 19 Dec 2026 13:30:00 +0000",
+      "title_th": "How long do LTO batteries last?",
+      "summary_th": "The longevity difference between LTO batteries and their LifePO4 counterparts are dramatic, but purchasing one comes with drawbacks to be aware of, too."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "7 tech gifts for mom that are anything but boring",
-      "summary_en": "She really doesn't need another candle.",
-      "image": "https://www.engadget.com/img/gallery/6-tech-gifts-for-mom-that-are-anything-but-boring/l-intro-1797279024.jpg",
-      "link": "https://www.engadget.com/2347334/tech-gifts-for-mom-anything-but-boring/",
-      "published": "Fri, 18 Dec 2026 20:45:02 +0000",
-      "title_th": "7 tech gifts for mom that are anything but boring",
-      "summary_th": "She really doesn't need another candle."
+      "title_en": "10 cloud security tips you'll want to follow to protect your data",
+      "summary_en": "Cloud storage is convenient, but you must make sure your data (and the accounts that log into them) are secured against invasion.",
+      "image": "https://www.engadget.com/img/gallery/10-cloud-security-tips-youll-want-to-follow-to-protect-your-data/l-intro-1795808437.jpg",
+      "link": "https://www.engadget.com/2337713/cloud-security-tips-to-protect-data/",
+      "published": "Sat, 19 Dec 2026 13:15:00 +0000",
+      "title_th": "10 cloud security tips you'll want to follow to protect your data",
+      "summary_th": "Cloud storage is convenient, but you must make sure your data (and the accounts that log into them) are secured against invasion."
     },
     {
       "source": "IEEE Spectrum",
@@ -426,6 +426,30 @@
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
+      "title_en": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac",
+      "summary_en": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organizations trust Mosyle to make millions of Apple devices work ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple . iMessage is awesome, and it’s become somewhat of a business tool, almost accidentally, because it works so well with macOS, iOS, etc. It works worldwide, syncs really fast, and lets people communicate back and forth. That makes it great for business discussions, but it also means those ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac/",
+      "published": "Sat, 19 Dec 2026 14:25:00 +0000",
+      "title_th": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac",
+      "summary_th": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organizations trust Mosyle to make millions of Apple devices work ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple . iMessage is awesome, and it’s become somewhat of a business tool, almost accidentally, because it works so well with macOS, iOS, etc. It works worldwide, syncs really fast, and lets people communicate back and forth. That makes it great for business discussions, but it also means those "
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Christmas Apple deals: AirPods, MacBook Air, PROLED MacBook Pro, Apple Watch, more",
+      "summary_en": "While shipping times are starting to slip beyond the big day now, that’s not the case for everything and there are, either way, still some seriously notable Apple deals at the ready this weekend with Amazon’s Super Saturday Sale in full swing. It’s almost hard to believe you can still score AirPods Pro 3 at $100 off and the new AirPods 5 at the $89 all-time low , but we are getting an even deeper deal on AirPods Max 2 this weekend at $150 off . On the Mac side of things, the Apple Watch at the $179 low, and there are also still some great deals flying on the official Apple Watch band lineup as well. Check it out below. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Christmas-Apple-deals.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/19/christmas-apple-deals-airpods-macbook/",
+      "published": "Sat, 19 Dec 2026 12:59:57 +0000",
+      "title_th": "Christmas Apple deals: AirPods, MacBook Air, PROLED MacBook Pro, Apple Watch, more",
+      "summary_th": "While shipping times are starting to slip beyond the big day now, that’s not the case for everything and there are, either way, still some seriously notable Apple deals at the ready this weekend with Amazon’s Super Saturday Sale in full swing. It’s almost hard to believe you can still score AirPods Pro 3 at $100 off and the new AirPods 5 at the $89 all-time low , but we are getting an even deeper deal on AirPods Max 2 this weekend at $150 off . On the Mac side of things, the Apple Watch at the $179 low, and there are also still some great deals flying on the official Apple Watch band lineup as well. Check it out below. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
       "title_en": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
       "summary_en": "If you’ve seen Avengers: Doomsday and want to get into the comics, Marvel’s 2015 Secret Wars series is a good place to start. You can read all nine issues on iPhone and iPad, and your library card may let you read them for free. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/marvel-comics-doctor-doom-ipad.webp?resize=1200,628",
@@ -457,30 +481,6 @@
       "published": "Fri, 18 Dec 2026 23:46:40 +0000",
       "title_th": "9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update",
       "summary_th": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Lexar : Meet Lexar Muse, the world’s thinnest portable SSD, featuring a sleek, MagSafe-compatible design, blazing-fast transfer speeds, and support for Apple ProRes 4K at 120fps, making it the perfect storage companion for iPhone creators on the go. more…"
-    },
-    {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Apple News+ puzzles are now available in more countries",
-      "summary_en": "Among the many new features Apple introduced with this Monday’s release of iOS 27.3 and its counterparts is an expansion of its Apple News+ puzzle collection, which had previously been limited to the US and English-speaking Canada. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/05/crossword-quartiles-games.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries/",
-      "published": "Fri, 18 Dec 2026 22:42:00 +0000",
-      "title_th": "Apple News+ puzzles are now available in more countries",
-      "summary_th": "Among the many new features Apple introduced with this Monday’s release of iOS 27.3 and its counterparts is an expansion of its Apple News+ puzzle collection, which had previously been limited to the US and English-speaking Canada. Here are the details. more…"
-    },
-    {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
-      "summary_en": "Following WhatsApp’s gradual adoption of Liquid Glass across several elements of its interface, the app is now working on a revamped message composer. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-01.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios/",
-      "published": "Fri, 18 Dec 2026 21:34:12 +0000",
-      "title_th": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
-      "summary_th": "Following WhatsApp’s gradual adoption of Liquid Glass across several elements of its interface, the app is now working on a revamped message composer. Here are the details. more…"
     },
     {
       "source": "9to5Google",
@@ -546,6 +546,18 @@
       "source": "Electrek",
       "flag": "",
       "category": "ev",
+      "title_en": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
+      "summary_en": "Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet is full of creative examples. But what if you want to run electricity to a shipping container in a remote location to power appliances or charge batteries? It’s a project I’ve done several times, and my latest effort was probably my simplest off-grid solar-powered container yet! more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/ecoflow-solar-panel-install-header.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was/",
+      "published": "Sat, 19 Dec 2026 14:40:00 +0000",
+      "title_th": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
+      "summary_th": "Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet is full of creative examples. But what if you want to run electricity to a shipping container in a remote location to power appliances or charge batteries? It’s a project I’ve done several times, and my latest effort was probably my simplest off-grid solar-powered container yet! more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
       "title_en": "EVs could cost $2,900 less than gas cars – without tax credits",
       "summary_en": "EVs could cost up to $2,900 less to buy than comparable gas-powered cars in a decade – and that’s without tax credits or rebates, according to a new study. That’s even before you factor in what you’d save on gas and maintenance. more…",
       "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Kia-EV3-Chevy-Equinox-EV-range-price-comparison.jpeg?quality=82&strip=all&resize=1200,628",
@@ -589,18 +601,6 @@
       "published": "Fri, 18 Dec 2026 21:34:49 +0000",
       "title_th": "Connecticut just turned its lampposts into EV chargers",
       "summary_th": "Voltpost has turned lampposts into Level 2 EV chargers in nine Connecticut communities. Here's where EV drivers can plug in today."
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Podcast: Tesla’s strange week, Rivian expands R2, EV tax credit making comeback, and more",
-      "summary_en": "On the Electrek Podcast , we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss Tesla’s strange week, Rivian expanding R2, EV tax credit making a comeback, and more. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2017/12/business_card-1.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/18/podcast-teslas-strange-week-rivian-expands-r2-ev-tax-credit-making-comeback-and-more/",
-      "published": "Fri, 18 Dec 2026 20:45:07 +0000",
-      "title_th": "Podcast: Tesla’s strange week, Rivian expands R2, EV tax credit making comeback, and more",
-      "summary_th": "On the Electrek Podcast , we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss Tesla’s strange week, Rivian expanding R2, EV tax credit making a comeback, and more. more…"
     }
   ],
   "indices": [
@@ -733,32 +733,52 @@
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "จุดเด่น หรือจุดตาย ของ Apple",
-      "video_id": "_Ldu4gKX3vI",
-      "link": "https://www.youtube.com/shorts/_Ldu4gKX3vI",
-      "thumbnail": "https://i4.ytimg.com/vi/_Ldu4gKX3vI/hqdefault.jpg",
-      "published": "2026-12-19T08:00:23+00:00",
-      "title_th": "จุดเด่น หรือจุดตาย ของ Apple"
+      "title_en": "ทุกคนอยากรวย แต่ทำไมต้องเป็นคุณ?",
+      "video_id": "jbqJvI18XZg",
+      "link": "https://www.youtube.com/shorts/jbqJvI18XZg",
+      "thumbnail": "https://i3.ytimg.com/vi/jbqJvI18XZg/hqdefault.jpg",
+      "published": "2026-12-19T14:30:15+00:00",
+      "title_th": "ทุกคนอยากรวย แต่ทำไมต้องเป็นคุณ?"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "5 เมืองและประเทศแก้ฝุ่น PM2.5 ยังไง แล้วไทยถึงไหน #PM25 #อากาศสะอาด",
-      "video_id": "8mgsh9HKLsE",
-      "link": "https://www.youtube.com/shorts/8mgsh9HKLsE",
-      "thumbnail": "https://i1.ytimg.com/vi/8mgsh9HKLsE/hqdefault.jpg",
-      "published": "2026-12-19T06:00:26+00:00",
-      "title_th": "5 เมืองและประเทศแก้ฝุ่น PM2.5 ยังไง แล้วไทยถึงไหน #PM25 #อากาศสะอาด"
+      "title_en": "เด็กทุกคนควรไปต่อได้ ไม่ใช่ไปได้เท่าที่ต้นทุนมี | ทุนมนุษย์",
+      "video_id": "8clM_LUa_rc",
+      "link": "https://www.youtube.com/watch?v=8clM_LUa_rc",
+      "thumbnail": "https://i1.ytimg.com/vi/8clM_LUa_rc/hqdefault.jpg",
+      "published": "2026-12-19T13:00:37+00:00",
+      "title_th": "เด็กทุกคนควรไปต่อได้ ไม่ใช่ไปได้เท่าที่ต้นทุนมี | ทุนมนุษย์"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "ไปช่วยน้ำท่วม แต่ขอไม่ขึ้นเวที",
-      "video_id": "cbEY_If_MxM",
-      "link": "https://www.youtube.com/shorts/cbEY_If_MxM",
-      "thumbnail": "https://i4.ytimg.com/vi/cbEY_If_MxM/hqdefault.jpg",
-      "published": "2026-12-19T04:00:38+00:00",
-      "title_th": "ไปช่วยน้ำท่วม แต่ขอไม่ขึ้นเวที"
+      "title_en": "เบอร์แคดดี้ = เบอร์รถ รถกอล์ฟ 180 คัน จัดยังไงไม่วุ่น",
+      "video_id": "WRwxhDs6VVM",
+      "link": "https://www.youtube.com/shorts/WRwxhDs6VVM",
+      "thumbnail": "https://i4.ytimg.com/vi/WRwxhDs6VVM/hqdefault.jpg",
+      "published": "2026-12-19T13:00:16+00:00",
+      "title_th": "เบอร์แคดดี้ = เบอร์รถ รถกอล์ฟ 180 คัน จัดยังไงไม่วุ่น"
+    },
+    {
+      "channel": "Droidsans",
+      "country": "TH",
+      "title_en": "Apple Intelligence ภาษาไทย เจอแน่ iOS 27.4/ ชิปฝีมือคนไทย Organoid 65nm/ Xiaomi 18 มาแล้ว",
+      "video_id": "Du9vEOzdWgs",
+      "link": "https://www.youtube.com/watch?v=Du9vEOzdWgs",
+      "thumbnail": "https://i1.ytimg.com/vi/Du9vEOzdWgs/hqdefault.jpg",
+      "published": "2026-12-19T13:00:16+00:00",
+      "title_th": "Apple Intelligence ภาษาไทย เจอแน่ iOS 27.4/ ชิปฝีมือคนไทย Organoid 65nm/ Xiaomi 18 มาแล้ว"
+    },
+    {
+      "channel": "Droidsans",
+      "country": "TH",
+      "title_en": "แท็บเล็ตเกมมิ่งตัวจริง ดูที่ตรงไหน? Lenovo Legion Tab Gen 5 #Snapdragon #8EliteGen5 #แท็บเล็ตเกมมิ่ง",
+      "video_id": "jEOwo3N6h2A",
+      "link": "https://www.youtube.com/shorts/jEOwo3N6h2A",
+      "thumbnail": "https://i3.ytimg.com/vi/jEOwo3N6h2A/hqdefault.jpg",
+      "published": "2026-12-19T11:00:04+00:00",
+      "title_th": "แท็บเล็ตเกมมิ่งตัวจริง ดูที่ตรงไหน? Lenovo Legion Tab Gen 5 #Snapdragon #8EliteGen5 #แท็บเล็ตเกมมิ่ง"
     },
     {
       "channel": "Droidsans",
@@ -769,26 +789,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/ic5aZN38mGQ/hqdefault.jpg",
       "published": "2026-12-18T12:30:10+00:00",
       "title_th": "รีวิว TECNO SPARK 50S 5G จอใหญ่ 120Hz ชิป Dimensity 6400+ แบตอึด 6,500mAh รองรับ eSIM"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "รีวิว HUAWEI Pura X Max จอพับกล้องเทพ เลนส์ครบ 3 ระยะ จับชน iPhone Duo งานนี้ใครกั๊ก ใครสุด ?",
-      "video_id": "fuOEYKhiUmQ",
-      "link": "https://www.youtube.com/watch?v=fuOEYKhiUmQ",
-      "thumbnail": "https://i3.ytimg.com/vi/fuOEYKhiUmQ/hqdefault.jpg",
-      "published": "2026-12-17T10:31:00+00:00",
-      "title_th": "รีวิว HUAWEI Pura X Max จอพับกล้องเทพ เลนส์ครบ 3 ระยะ จับชน iPhone Duo งานนี้ใครกั๊ก ใครสุด ?"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "เที่ยวที่ไหนก็ฟิน เก็บทุกโมเมนต์ได้แบบ POV ไม่ต้องคอยดูผ่านจอมือถือ กับ OakleyMeta และ MetaRayban",
-      "video_id": "9_wvVSj6H-4",
-      "link": "https://www.youtube.com/shorts/9_wvVSj6H-4",
-      "thumbnail": "https://i2.ytimg.com/vi/9_wvVSj6H-4/hqdefault.jpg",
-      "published": "2026-12-14T10:30:43+00:00",
-      "title_th": "เที่ยวที่ไหนก็ฟิน เก็บทุกโมเมนต์ได้แบบ POV ไม่ต้องคอยดูผ่านจอมือถือ กับ OakleyMeta และ MetaRayban"
     }
   ]
 }
