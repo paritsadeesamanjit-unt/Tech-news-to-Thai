@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:49:34.426978+00:00",
+  "generated_at": "2026-12-20T09:07:07.716339+00:00",
   "count": 50,
   "articles": [
     {
@@ -546,6 +546,30 @@
       "source": "Electrek",
       "flag": "",
       "category": "ev",
+      "title_en": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
+      "summary_en": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, 27 new dual-mode hybrid Stadler Eurodual locomotives ordered through Alpha Trains will be challenging short-haul flights out of Paris by 2030. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/stadler_electric-train.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/",
+      "published": "Sun, 20 Dec 2026 04:52:19 +0000",
+      "title_th": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
+      "summary_th": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, 27 new dual-mode hybrid Stadler Eurodual locomotives ordered through Alpha Trains will be challenging short-haul flights out of Paris by 2030. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
+      "title_en": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+      "summary_en": "Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to its Chinese partner, Geely, in a pair of restructuring deals valued at a combined $580 million. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/chengdu.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
+      "published": "Sun, 20 Dec 2026 03:47:11 +0000",
+      "title_th": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+      "summary_th": "Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to its Chinese partner, Geely, in a pair of restructuring deals valued at a combined $580 million. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
       "title_en": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
       "summary_en": "The Cincinnati Metro area is entering a new era of public transportation with the deployment of its first battery-electric transit bus. The new buses will be bringing quieter, cleaner transit options to a bus network that serves up millions of passenger trips each year. more…",
       "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/cinci-ev_MAIN.jpg?quality=82&strip=all&resize=1200,628",
@@ -577,30 +601,6 @@
       "published": "Sat, 19 Dec 2026 14:40:00 +0000",
       "title_th": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
       "summary_th": "Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet is full of creative examples. But what if you want to run electricity to a shipping container in a remote location to power appliances or charge batteries? It’s a project I’ve done several times, and my latest effort was probably my simplest off-grid solar-powered container yet! more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "EVs could cost $2,900 less than gas cars – without tax credits",
-      "summary_en": "EVs could cost up to $2,900 less to buy than comparable gas-powered cars in a decade – and that’s without tax credits or rebates, according to a new study. That’s even before you factor in what you’d save on gas and maintenance. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Kia-EV3-Chevy-Equinox-EV-range-price-comparison.jpeg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/",
-      "published": "Fri, 18 Dec 2026 22:56:40 +0000",
-      "title_th": "EVs could cost $2,900 less than gas cars – without tax credits",
-      "summary_th": "EVs could cost up to $2,900 less to buy than comparable gas-powered cars in a decade – and that’s without tax credits or rebates, according to a new study. That’s even before you factor in what you’d save on gas and maintenance. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
-      "summary_en": "On today’s snow-capped episode of Quick Charge , we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to charge them with Greenlane CEO Patrick MacDonald-King. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/image_fdee60e6.jpeg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/",
-      "published": "Fri, 18 Dec 2026 22:37:35 +0000",
-      "title_th": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
-      "summary_th": "On today’s snow-capped episode of Quick Charge , we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to charge them with Greenlane CEO Patrick MacDonald-King. more…"
     }
   ],
   "indices": [
@@ -733,32 +733,32 @@
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "EU ปรับ TikTok 7 หมื่นล้าน",
-      "video_id": "ZyNjCSwyWJI",
-      "link": "https://www.youtube.com/shorts/ZyNjCSwyWJI",
-      "thumbnail": "https://i3.ytimg.com/vi/ZyNjCSwyWJI/hqdefault.jpg",
-      "published": "2026-12-20T02:00:04+00:00",
-      "title_th": "EU ปรับ TikTok 7 หมื่นล้าน"
+      "title_en": "รวยจริง ไม่ต้องโชว์",
+      "video_id": "9PsZCem5b30",
+      "link": "https://www.youtube.com/shorts/9PsZCem5b30",
+      "thumbnail": "https://i2.ytimg.com/vi/9PsZCem5b30/hqdefault.jpg",
+      "published": "2026-12-20T08:00:19+00:00",
+      "title_th": "รวยจริง ไม่ต้องโชว์"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "ยาฆ่าพยาธิรักษามะเร็งจริงไหม ?",
-      "video_id": "YhQdZl1ujDg",
-      "link": "https://www.youtube.com/shorts/YhQdZl1ujDg",
-      "thumbnail": "https://i2.ytimg.com/vi/YhQdZl1ujDg/hqdefault.jpg",
-      "published": "2026-12-19T23:00:18+00:00",
-      "title_th": "ยาฆ่าพยาธิรักษามะเร็งจริงไหม ?"
+      "title_en": "จากงานพัง สู่ 30,000 คน",
+      "video_id": "VcUcUfL68Tg",
+      "link": "https://www.youtube.com/shorts/VcUcUfL68Tg",
+      "thumbnail": "https://i3.ytimg.com/vi/VcUcUfL68Tg/hqdefault.jpg",
+      "published": "2026-12-20T05:00:11+00:00",
+      "title_th": "จากงานพัง สู่ 30,000 คน"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "เด็กทุกคนควรไปต่อได้ ไม่ใช่ไปได้เท่าที่ต้นทุนมี | ทุนมนุษย์",
-      "video_id": "8HxEAUDEQKs",
-      "link": "https://www.youtube.com/watch?v=8HxEAUDEQKs",
-      "thumbnail": "https://i1.ytimg.com/vi/8HxEAUDEQKs/hqdefault.jpg",
-      "published": "2026-12-19T16:51:04+00:00",
-      "title_th": "เด็กทุกคนควรไปต่อได้ ไม่ใช่ไปได้เท่าที่ต้นทุนมี | ทุนมนุษย์"
+      "title_en": "ญี่ปุ่นเปลี่ยน CO2 ตัวการโลกร้อน ให้กลายเป็นพลาสติกในไม่กี่วินาที #พลาสติก #riken",
+      "video_id": "qwvZi6MYX5s",
+      "link": "https://www.youtube.com/shorts/qwvZi6MYX5s",
+      "thumbnail": "https://i2.ytimg.com/vi/qwvZi6MYX5s/hqdefault.jpg",
+      "published": "2026-12-20T04:00:28+00:00",
+      "title_th": "ญี่ปุ่นเปลี่ยน CO2 ตัวการโลกร้อน ให้กลายเป็นพลาสติกในไม่กี่วินาที #พลาสติก #riken"
     },
     {
       "channel": "Droidsans",
