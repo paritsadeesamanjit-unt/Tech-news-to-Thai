@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:57:03.533624+00:00",
+  "generated_at": "2026-12-20T02:49:34.426978+00:00",
   "count": 50,
   "articles": [
     {
@@ -306,6 +306,30 @@
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
+      "title_en": "9 things you should never do with lithium-ion batteries",
+      "summary_en": "Modern batteries usually work without much thought, but you can cause problems if you put them into extreme conditions.",
+      "image": "https://www.engadget.com/img/gallery/10-things-you-should-never-do-with-lithium-ion-batteries/l-intro-1796838265.jpg",
+      "link": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
+      "published": "Sun, 20 Dec 2026 00:15:00 +0000",
+      "title_th": "9 things you should never do with lithium-ion batteries",
+      "summary_th": "Modern batteries usually work without much thought, but you can cause problems if you put them into extreme conditions."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "ev",
+      "title_en": "How big is Tesla's Supercharger network (and can any EV use it)?",
+      "summary_en": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated.",
+      "image": "https://www.engadget.com/img/gallery/how-big-is-teslas-supercharger-network-and-can-any-ev-use-it/l-intro-1796916459.jpg",
+      "link": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
+      "published": "Sat, 19 Dec 2026 23:30:00 +0000",
+      "title_th": "How big is Tesla's Supercharger network (and can any EV use it)?",
+      "summary_th": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
       "title_en": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
       "summary_en": "Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about.",
       "image": "https://www.engadget.com/img/gallery/the-keyboard-settings-you-should-be-using-on-your-apple-tv-4k-for-faster-typing/l-intro-1796919305.jpg",
@@ -337,30 +361,6 @@
       "published": "Sat, 19 Dec 2026 21:30:00 +0000",
       "title_th": "Everything on your PS5 you can (and can't) store on a USB external drive",
       "summary_th": "Games are bigger than ever, which means extra space for your PS5 is almost an inevitability. There's a limitation as to what you can play externally, though."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "gadget",
-      "title_en": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
-      "summary_en": "Change what the Galaxy Watch quick button does, from the stopwatch or flashlight to your favorite workout, using the watch or the Galaxy Wearable app.",
-      "image": "https://www.engadget.com/img/gallery/4-useful-tricks-to-get-the-most-out-of-your-samsung-galaxy-watchs-quick-button/l-intro-1796921709.jpg",
-      "link": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/",
-      "published": "Sat, 19 Dec 2026 21:00:00 +0000",
-      "title_th": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
-      "summary_th": "Change what the Galaxy Watch quick button does, from the stopwatch or flashlight to your favorite workout, using the watch or the Galaxy Wearable app."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "gadget",
-      "title_en": "You can mass-delete all of your iCloud emails in only a few clicks",
-      "summary_en": "A cluttered inbox can eat into your iCloud storage fast. Here's how the Mail app on your iPhone or iPad can help you clean house in a few taps.",
-      "image": "https://www.engadget.com/img/gallery/you-can-mass-delete-all-of-your-icloud-emails-in-only-a-few-clicks/l-intro-1796852551.jpg",
-      "link": "https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/",
-      "published": "Sat, 19 Dec 2026 20:30:00 +0000",
-      "title_th": "You can mass-delete all of your iCloud emails in only a few clicks",
-      "summary_th": "A cluttered inbox can eat into your iCloud storage fast. Here's how the Mail app on your iPhone or iPad can help you clean house in a few taps."
     },
     {
       "source": "IEEE Spectrum",
@@ -733,6 +733,16 @@
     {
       "channel": "Beartai",
       "country": "TH",
+      "title_en": "EU ปรับ TikTok 7 หมื่นล้าน",
+      "video_id": "ZyNjCSwyWJI",
+      "link": "https://www.youtube.com/shorts/ZyNjCSwyWJI",
+      "thumbnail": "https://i3.ytimg.com/vi/ZyNjCSwyWJI/hqdefault.jpg",
+      "published": "2026-12-20T02:00:04+00:00",
+      "title_th": "EU ปรับ TikTok 7 หมื่นล้าน"
+    },
+    {
+      "channel": "Beartai",
+      "country": "TH",
       "title_en": "ยาฆ่าพยาธิรักษามะเร็งจริงไหม ?",
       "video_id": "YhQdZl1ujDg",
       "link": "https://www.youtube.com/shorts/YhQdZl1ujDg",
@@ -749,16 +759,6 @@
       "thumbnail": "https://i1.ytimg.com/vi/8HxEAUDEQKs/hqdefault.jpg",
       "published": "2026-12-19T16:51:04+00:00",
       "title_th": "เด็กทุกคนควรไปต่อได้ ไม่ใช่ไปได้เท่าที่ต้นทุนมี | ทุนมนุษย์"
-    },
-    {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "ทุกคนอยากรวย แต่ทำไมต้องเป็นคุณ?",
-      "video_id": "jbqJvI18XZg",
-      "link": "https://www.youtube.com/shorts/jbqJvI18XZg",
-      "thumbnail": "https://i3.ytimg.com/vi/jbqJvI18XZg/hqdefault.jpg",
-      "published": "2026-12-19T14:30:15+00:00",
-      "title_th": "ทุกคนอยากรวย แต่ทำไมต้องเป็นคุณ?"
     },
     {
       "channel": "Droidsans",
