@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-21T00:18:31.409988+00:00",
+  "generated_at": "2026-12-21T04:04:51.275125+00:00",
   "count": 50,
   "articles": [
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "startup",
+      "title_en": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary_en": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "published": "Mon, 21 Dec 2026 01:00:00 +0000",
+      "title_th": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary_th": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+    },
     {
       "source": "TechCrunch",
       "flag": "US",
@@ -51,16 +63,16 @@
       "summary_th": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
     },
     {
-      "source": "TechCrunch",
+      "source": "The Verge",
       "flag": "US",
-      "category": "startup",
-      "title_en": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "summary_en": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "published": "Sun, 20 Dec 2026 16:10:00 +0000",
-      "title_th": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "summary_th": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+      "category": "software",
+      "title_en": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary_en": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "published": "2026-12-20T21:03:04-05:00",
+      "title_th": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary_th": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]"
     },
     {
       "source": "The Verge",
@@ -109,18 +121,6 @@
       "published": "2026-12-19T10:00:00-05:00",
       "title_th": "The year AI got better, and the backlash got worse",
       "summary_th": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "gadget",
-      "title_en": "Of course AI can’t make GTA VI",
-      "summary_en": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "published": "2026-12-19T09:00:00-05:00",
-      "title_th": "Of course AI can’t make GTA VI",
-      "summary_th": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]"
     },
     {
       "source": "Ars Technica",
@@ -306,61 +306,61 @@
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "Which automakers are planning to use CarPlay Ultra?",
-      "summary_en": "Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster.",
-      "image": "https://www.engadget.com/img/gallery/which-automakers-are-planning-to-use-carplay-ultra/l-intro-1797015025.jpg",
-      "link": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/",
-      "published": "Sun, 20 Dec 2026 23:30:00 +0000",
-      "title_th": "Which automakers are planning to use CarPlay Ultra?",
-      "summary_th": "Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "ev",
-      "title_en": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
-      "summary_en": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.",
-      "image": "https://www.engadget.com/img/gallery/teslas-cybertruck-is-winding-down-in-production-but-gearing-up-in-the-used-market/l-intro-1796919906.jpg",
-      "link": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
-      "published": "Sun, 20 Dec 2026 22:30:00 +0000",
-      "title_th": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
-      "summary_th": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market."
+      "title_en": "5 important Microsoft 365 security settings you should set up",
+      "summary_en": "Protect your cloud data from AI-powered phishing. Learn which five Microsoft 365 security settings you must configure now to stay secure online.",
+      "image": "https://www.engadget.com/img/gallery/5-important-microsoft-365-security-settings-you-should-set-up/l-intro-1797253399.jpg",
+      "link": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
+      "published": "Mon, 21 Dec 2026 01:30:00 +0000",
+      "title_th": "5 important Microsoft 365 security settings you should set up",
+      "summary_th": "Protect your cloud data from AI-powered phishing. Learn which five Microsoft 365 security settings you must configure now to stay secure online."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "Why iOS is hiding an invisible watermark in your AI-edited photos",
-      "summary_en": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.",
-      "image": "https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg",
-      "link": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
-      "published": "Sun, 20 Dec 2026 22:00:00 +0000",
-      "title_th": "Why iOS is hiding an invisible watermark in your AI-edited photos",
-      "summary_th": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it."
+      "title_en": "This website sells Apple products you can't buy from Apple itself",
+      "summary_en": "AppleUnsold resells the stands, chargers and displays you've probably seen at an Apple Store.",
+      "image": "https://www.engadget.com/img/gallery/this-website-sells-apple-products-you-cant-buy-from-apple-itself/l-intro-1797000690.jpg",
+      "link": "https://www.engadget.com/2345214/apple-unsold-products/",
+      "published": "Mon, 21 Dec 2026 01:00:00 +0000",
+      "title_th": "This website sells Apple products you can't buy from Apple itself",
+      "summary_th": "AppleUnsold resells the stands, chargers and displays you've probably seen at an Apple Store."
     },
     {
       "source": "Engadget",
       "flag": "US",
-      "category": "gadget",
-      "title_en": "5 Apple CarPlay workarounds to try when your iPhone loses service",
-      "summary_en": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.",
-      "image": "https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg",
-      "link": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
-      "published": "Sun, 20 Dec 2026 21:00:00 +0000",
-      "title_th": "5 Apple CarPlay workarounds to try when your iPhone loses service",
-      "summary_th": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause."
+      "category": "chip",
+      "title_en": "How you can give your old Apple Watch a new purpose around your home",
+      "summary_en": "Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first.",
+      "image": "https://www.engadget.com/img/gallery/how-you-can-give-your-old-apple-watch-a-new-purpose-around-your-home/l-intro-1796841349.jpg",
+      "link": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/",
+      "published": "Mon, 21 Dec 2026 00:30:00 +0000",
+      "title_th": "How you can give your old Apple Watch a new purpose around your home",
+      "summary_th": "Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first."
     },
     {
       "source": "Engadget",
       "flag": "US",
-      "category": "gadget",
-      "title_en": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
-      "summary_en": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.",
-      "image": "https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg",
-      "link": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
-      "published": "Sun, 20 Dec 2026 20:30:00 +0000",
-      "title_th": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
-      "summary_th": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far."
+      "category": "chip",
+      "title_en": "8 popular '90s gadgets you can still experience today",
+      "summary_en": "There's a lot of nostalgia for '90s tech, but it's not just sentimentality - it can offer a break and some much-needed simplicity.",
+      "image": "https://www.engadget.com/img/gallery/8-popular-90s-gadgets-you-can-still-experience-today/l-intro-1797271722.jpg",
+      "link": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/",
+      "published": "Mon, 21 Dec 2026 00:15:00 +0000",
+      "title_th": "8 popular '90s gadgets you can still experience today",
+      "summary_th": "There's a lot of nostalgia for '90s tech, but it's not just sentimentality - it can offer a break and some much-needed simplicity."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "How to back up your Android phone files to a USB flash drive",
+      "summary_en": "Here's where to find your photos, videos and downloads.",
+      "image": "https://www.engadget.com/img/gallery/how-to-back-up-your-android-phone-files-to-a-usb-flash-drive/l-intro-1796826571.jpg",
+      "link": "https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/",
+      "published": "Mon, 21 Dec 2026 00:00:00 +0000",
+      "title_th": "How to back up your Android phone files to a USB flash drive",
+      "summary_th": "Here's where to find your photos, videos and downloads."
     },
     {
       "source": "IEEE Spectrum",
@@ -546,11 +546,23 @@
       "source": "Electrek",
       "flag": "",
       "category": "ev",
+      "title_en": "EV sales are SURGING in Canada, up nearly 50% through Q3",
+      "summary_en": "The latest numbers from Statistics Canada are in, and they’re showing a massive increase in year-over-year EV registrations through Q3 with EVs making up nearly one in seven new cars registered with some provinces setting zero emission sales records. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/canada_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/",
+      "published": "Mon, 21 Dec 2026 01:42:29 +0000",
+      "title_th": "EV sales are SURGING in Canada, up nearly 50% through Q3",
+      "summary_th": "The latest numbers from Statistics Canada are in, and they’re showing a massive increase in year-over-year EV registrations through Q3 with EVs making up nearly one in seven new cars registered with some provinces setting zero emission sales records. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
       "title_en": "Survey Sunday: what are YOU hoping to unwrap this holiday season?",
       "summary_en": "Originally posted to coincide with November’s Black Friday and Cyber Monday shopping insanity, the latest Electrek survey asked readers what kind of holiday goodies they were hoping to unwrap. Hundreds of you responded – and here’s what you said. more…",
       "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/christmasfrog.png?resize=1200,628",
       "link": "https://electrek.co/2026/12/20/survey-sunday-what-are-you-hoping-to-unwrap-this-holiday-season/",
-      "published": "Sun, 20 Dec 2026 23:30:52 +0000",
+      "published": "Sun, 20 Dec 2026 22:30:00 +0000",
       "title_th": "Survey Sunday: what are YOU hoping to unwrap this holiday season?",
       "summary_th": "Originally posted to coincide with November’s Black Friday and Cyber Monday shopping insanity, the latest Electrek survey asked readers what kind of holiday goodies they were hoping to unwrap. Hundreds of you responded – and here’s what you said. more…"
     },
@@ -589,18 +601,6 @@
       "published": "Sun, 20 Dec 2026 04:52:19 +0000",
       "title_th": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
       "summary_th": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, 27 new dual-mode hybrid Stadler Eurodual locomotives ordered through Alpha Trains will be challenging short-haul flights out of Paris by 2030. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
-      "summary_en": "Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to its Chinese partner, Geely, in a pair of restructuring deals valued at a combined $580 million. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/chengdu.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
-      "published": "Sun, 20 Dec 2026 03:47:11 +0000",
-      "title_th": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
-      "summary_th": "Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to its Chinese partner, Geely, in a pair of restructuring deals valued at a combined $580 million. more…"
     }
   ],
   "indices": [
@@ -664,9 +664,9 @@
       "symbol": "DELTA.BK",
       "name": "Delta Electronics",
       "market": "TH",
-      "price": 173.5,
-      "change": -3.5,
-      "change_pct": -1.98
+      "price": 179.5,
+      "change": 6.0,
+      "change_pct": 3.46
     }
   ],
   "reviews": [
@@ -699,96 +699,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/E-LHnS-93Do/hqdefault.jpg",
       "published": "2026-12-09T19:40:07+00:00",
       "title_th": "10Gbps!"
-    },
-    {
-      "channel": "Unbox Therapy",
-      "country": "US",
-      "title_en": "How much can Meta Muse do?",
-      "video_id": "5um211saCjk",
-      "link": "https://www.youtube.com/shorts/5um211saCjk",
-      "thumbnail": "https://i2.ytimg.com/vi/5um211saCjk/hqdefault.jpg",
-      "published": "2026-12-17T19:17:41+00:00",
-      "title_th": "How much can Meta Muse do?"
-    },
-    {
-      "channel": "Unbox Therapy",
-      "country": "US",
-      "title_en": "These Headphones Cost WHAT?",
-      "video_id": "rZKmI639usU",
-      "link": "https://www.youtube.com/shorts/rZKmI639usU",
-      "thumbnail": "https://i3.ytimg.com/vi/rZKmI639usU/hqdefault.jpg",
-      "published": "2026-12-15T20:27:07+00:00",
-      "title_th": "These Headphones Cost WHAT?"
-    },
-    {
-      "channel": "Unbox Therapy",
-      "country": "US",
-      "title_en": "How Much Can Meta Muse Do?",
-      "video_id": "zjmjdE7r5So",
-      "link": "https://www.youtube.com/watch?v=zjmjdE7r5So",
-      "thumbnail": "https://i3.ytimg.com/vi/zjmjdE7r5So/hqdefault.jpg",
-      "published": "2026-12-14T17:14:13+00:00",
-      "title_th": "How Much Can Meta Muse Do?"
-    },
-    {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "แค่เจาะเลือด ทำไมทรมาน ?",
-      "video_id": "OThW4gGCFKY",
-      "link": "https://www.youtube.com/shorts/OThW4gGCFKY",
-      "thumbnail": "https://i4.ytimg.com/vi/OThW4gGCFKY/hqdefault.jpg",
-      "published": "2026-12-20T23:00:07+00:00",
-      "title_th": "แค่เจาะเลือด ทำไมทรมาน ?"
-    },
-    {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "ทุนมนุษย์ | รวิศ หาญอุตสาหะ",
-      "video_id": "CuovCqgxzEQ",
-      "link": "https://www.youtube.com/watch?v=CuovCqgxzEQ",
-      "thumbnail": "https://i4.ytimg.com/vi/CuovCqgxzEQ/hqdefault.jpg",
-      "published": "2026-12-20T13:00:30+00:00",
-      "title_th": "ทุนมนุษย์ | รวิศ หาญอุตสาหะ"
-    },
-    {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "เข้าโค้ง 200 ห้ามยกคันเร่ง! ด่านสอบ Level 2",
-      "video_id": "-RIuoDJnbqo",
-      "link": "https://www.youtube.com/shorts/-RIuoDJnbqo",
-      "thumbnail": "https://i2.ytimg.com/vi/-RIuoDJnbqo/hqdefault.jpg",
-      "published": "2026-12-20T13:00:24+00:00",
-      "title_th": "เข้าโค้ง 200 ห้ามยกคันเร่ง! ด่านสอบ Level 2"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "Apple Intelligence ภาษาไทย เจอแน่ iOS 27.4/ ชิปฝีมือคนไทย Organoid 65nm/ Xiaomi 18 มาแล้ว",
-      "video_id": "Du9vEOzdWgs",
-      "link": "https://www.youtube.com/watch?v=Du9vEOzdWgs",
-      "thumbnail": "https://i1.ytimg.com/vi/Du9vEOzdWgs/hqdefault.jpg",
-      "published": "2026-12-19T13:00:16+00:00",
-      "title_th": "Apple Intelligence ภาษาไทย เจอแน่ iOS 27.4/ ชิปฝีมือคนไทย Organoid 65nm/ Xiaomi 18 มาแล้ว"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "แท็บเล็ตเกมมิ่งตัวจริง ดูที่ตรงไหน? Lenovo Legion Tab Gen 5 #Snapdragon #8EliteGen5 #แท็บเล็ตเกมมิ่ง",
-      "video_id": "jEOwo3N6h2A",
-      "link": "https://www.youtube.com/shorts/jEOwo3N6h2A",
-      "thumbnail": "https://i3.ytimg.com/vi/jEOwo3N6h2A/hqdefault.jpg",
-      "published": "2026-12-19T11:00:04+00:00",
-      "title_th": "แท็บเล็ตเกมมิ่งตัวจริง ดูที่ตรงไหน? Lenovo Legion Tab Gen 5 #Snapdragon #8EliteGen5 #แท็บเล็ตเกมมิ่ง"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "รีวิว TECNO SPARK 50S 5G จอใหญ่ 120Hz ชิป Dimensity 6400+ แบตอึด 6,500mAh รองรับ eSIM",
-      "video_id": "ic5aZN38mGQ",
-      "link": "https://www.youtube.com/watch?v=ic5aZN38mGQ",
-      "thumbnail": "https://i2.ytimg.com/vi/ic5aZN38mGQ/hqdefault.jpg",
-      "published": "2026-12-18T12:30:10+00:00",
-      "title_th": "รีวิว TECNO SPARK 50S 5G จอใหญ่ 120Hz ชิป Dimensity 6400+ แบตอึด 6,500mAh รองรับ eSIM"
     }
   ]
 }
