@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-20T19:17:08.130966+00:00",
+  "generated_at": "2026-12-21T00:18:31.409988+00:00",
   "count": 50,
   "articles": [
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "startup",
+      "title_en": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary_en": "\"If it replaces human creativity, then there's a problem.\"",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "published": "Sun, 20 Dec 2026 21:48:42 +0000",
+      "title_th": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary_th": "\"If it replaces human creativity, then there's a problem.\""
+    },
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "startup",
+      "title_en": "US Senate passes new chip export controls",
+      "summary_en": "The House could take up the bill on Monday.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "published": "Sun, 20 Dec 2026 21:05:06 +0000",
+      "title_th": "US Senate passes new chip export controls",
+      "summary_th": "The House could take up the bill on Monday."
+    },
     {
       "source": "TechCrunch",
       "flag": "US",
@@ -37,30 +61,6 @@
       "published": "Sun, 20 Dec 2026 16:10:00 +0000",
       "title_th": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
       "summary_th": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
-    },
-    {
-      "source": "TechCrunch",
-      "flag": "US",
-      "category": "startup",
-      "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "summary_en": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "published": "Sat, 19 Dec 2026 20:43:28 +0000",
-      "title_th": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "summary_th": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
-    },
-    {
-      "source": "TechCrunch",
-      "flag": "US",
-      "category": "startup",
-      "title_en": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "summary_en": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "published": "Sat, 19 Dec 2026 20:05:57 +0000",
-      "title_th": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "summary_th": "Anthropic said, \"We expect this approach to be unpopular.\""
     },
     {
       "source": "The Verge",
@@ -305,62 +305,62 @@
     {
       "source": "Engadget",
       "flag": "US",
+      "category": "chip",
+      "title_en": "Which automakers are planning to use CarPlay Ultra?",
+      "summary_en": "Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster.",
+      "image": "https://www.engadget.com/img/gallery/which-automakers-are-planning-to-use-carplay-ultra/l-intro-1797015025.jpg",
+      "link": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/",
+      "published": "Sun, 20 Dec 2026 23:30:00 +0000",
+      "title_th": "Which automakers are planning to use CarPlay Ultra?",
+      "summary_th": "Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "ev",
+      "title_en": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+      "summary_en": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.",
+      "image": "https://www.engadget.com/img/gallery/teslas-cybertruck-is-winding-down-in-production-but-gearing-up-in-the-used-market/l-intro-1796919906.jpg",
+      "link": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
+      "published": "Sun, 20 Dec 2026 22:30:00 +0000",
+      "title_th": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+      "summary_th": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "Why iOS is hiding an invisible watermark in your AI-edited photos",
+      "summary_en": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.",
+      "image": "https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg",
+      "link": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
+      "published": "Sun, 20 Dec 2026 22:00:00 +0000",
+      "title_th": "Why iOS is hiding an invisible watermark in your AI-edited photos",
+      "summary_th": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
       "category": "gadget",
-      "title_en": "This common mistake could be eating gigabytes of your MacBook's storage",
-      "summary_en": "Clear up some space by checking a storage category you might've overlooked.",
-      "image": "https://www.engadget.com/img/gallery/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/l-intro-1796914542.jpg",
-      "link": "https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/",
-      "published": "Sun, 20 Dec 2026 18:45:00 +0000",
-      "title_th": "This common mistake could be eating gigabytes of your MacBook's storage",
-      "summary_th": "Clear up some space by checking a storage category you might've overlooked."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "Those black boxes mounted near traffic lights serve a little-known purpose",
-      "summary_en": "Not every black box near a traffic signal is the same. Get the explanation of how they work, what they detect, where they struggle and how to tell them apart.",
-      "image": "https://www.engadget.com/img/gallery/those-black-boxes-mounted-near-traffic-lights-serve-a-little-known-purpose/l-intro-1796922735.jpg",
-      "link": "https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose/",
-      "published": "Sun, 20 Dec 2026 18:00:00 +0000",
-      "title_th": "Those black boxes mounted near traffic lights serve a little-known purpose",
-      "summary_th": "Not every black box near a traffic signal is the same. Get the explanation of how they work, what they detect, where they struggle and how to tell them apart."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "Change these settings on your Blink security cameras right away",
-      "summary_en": "Ensure your footage is secure, and stop your camera from draining its battery.",
-      "image": "https://www.engadget.com/img/gallery/change-these-settings-on-your-blink-security-cameras-right-away/l-intro-1796843986.jpg",
-      "link": "https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/",
-      "published": "Sun, 20 Dec 2026 17:45:00 +0000",
-      "title_th": "Change these settings on your Blink security cameras right away",
-      "summary_th": "Ensure your footage is secure, and stop your camera from draining its battery."
+      "title_en": "5 Apple CarPlay workarounds to try when your iPhone loses service",
+      "summary_en": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.",
+      "image": "https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg",
+      "link": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
+      "published": "Sun, 20 Dec 2026 21:00:00 +0000",
+      "title_th": "5 Apple CarPlay workarounds to try when your iPhone loses service",
+      "summary_th": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "gadget",
-      "title_en": "How to turn off the MacBook Pro glowing LED logo",
-      "summary_en": "After a decade of non-glowing Apple logos, the back of the new MacBook Pro lights up again. But if you find that a bit flashy, there's a solution.",
-      "image": "https://www.engadget.com/img/gallery/how-to-turn-off-the-macbook-pro-glowing-led-logo/l-intro-1796749476.jpg",
-      "link": "https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/",
-      "published": "Sun, 20 Dec 2026 17:30:00 +0000",
-      "title_th": "How to turn off the MacBook Pro glowing LED logo",
-      "summary_th": "After a decade of non-glowing Apple logos, the back of the new MacBook Pro lights up again. But if you find that a bit flashy, there's a solution."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "11 Gmail alternatives with better privacy protections",
-      "summary_en": "It's no secret that Gmail uses your data in exchange for its free price tag. These alternative email services offer better privacy.",
-      "image": "https://www.engadget.com/img/gallery/11-gmail-alternatives-with-better-privacy-protections/l-intro-1797262168.jpg",
-      "link": "https://www.engadget.com/2345102/gmail-alternatives-better-privacy-protections/",
-      "published": "Sun, 20 Dec 2026 17:15:00 +0000",
-      "title_th": "11 Gmail alternatives with better privacy protections",
-      "summary_th": "It's no secret that Gmail uses your data in exchange for its free price tag. These alternative email services offer better privacy."
+      "title_en": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+      "summary_en": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.",
+      "image": "https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg",
+      "link": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+      "published": "Sun, 20 Dec 2026 20:30:00 +0000",
+      "title_th": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+      "summary_th": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far."
     },
     {
       "source": "IEEE Spectrum",
@@ -425,6 +425,54 @@
     {
       "source": "9to5Mac",
       "flag": "",
+      "category": "review",
+      "title_en": "Hands-on: Belkin’s leather iPhone Duo MagSafe wallet has a kickstand, fits 4 cards",
+      "summary_en": "iPhone Duo, because of its shorter form factor, doesn’t work with most MagSafe accessories on the market. Belkin, along with many other accessory makers, have started producing accessories made for the iPhone Duo, and today we’ll be looking at their MagSafe wallet . more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04470-2048x1024.jpg.jpeg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/20/belkin-magsafe-wallet-made-for-iphone-duo-hands-on/",
+      "published": "Sun, 20 Dec 2026 23:40:00 +0000",
+      "title_th": "Hands-on: Belkin’s leather iPhone Duo MagSafe wallet has a kickstand, fits 4 cards",
+      "summary_th": "iPhone Duo, because of its shorter form factor, doesn’t work with most MagSafe accessories on the market. Belkin, along with many other accessory makers, have started producing accessories made for the iPhone Duo, and today we’ll be looking at their MagSafe wallet . more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "These are the best MacBook deals right now: December 2026 Buyer’s Guide",
+      "summary_en": "In recent years, Macs had been getting more and more affordable. Cheaper starting points, more memory and storage per dollar, and the introduction of MacBook Neo. For the first time, Apple had started to become one of the best values on the market. While Apple did drastically increase its prices earlier this year as a result of the ongoing memory shortage, we’re starting to finally see some pricing improvements, down from the initial sting. For the holiday season, we’re seeing some of the best discounts in quite some time. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/macbook-pro-proled-xdr-top-down.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/20/best-macbook-deals-for-holidays-december-2026/",
+      "published": "Sun, 20 Dec 2026 22:21:43 +0000",
+      "title_th": "These are the best MacBook deals right now: December 2026 Buyer’s Guide",
+      "summary_th": "In recent years, Macs had been getting more and more affordable. Cheaper starting points, more memory and storage per dollar, and the introduction of MacBook Neo. For the first time, Apple had started to become one of the best values on the market. While Apple did drastically increase its prices earlier this year as a result of the ongoing memory shortage, we’re starting to finally see some pricing improvements, down from the initial sting. For the holiday season, we’re seeing some of the best discounts in quite some time. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
+      "summary_en": "Monday, December 21, is the deadline to submit a claim in Apple’s $250 million settlement over delayed Siri and Apple Intelligence features. If you purchased one of seven eligible iPhone models, you could be entitled to a payment. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/09/siri-glow-activation-iphone-16-pro.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/",
+      "published": "Sun, 20 Dec 2026 21:40:12 +0000",
+      "title_th": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
+      "summary_th": "Monday, December 21, is the deadline to submit a claim in Apple’s $250 million settlement over delayed Siri and Apple Intelligence features. If you purchased one of seven eligible iPhone models, you could be entitled to a payment. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
+      "summary_en": "Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/motorola-razr-flex-wf-leak-1.webp?resize=1200,628",
+      "link": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
+      "published": "Sun, 20 Dec 2026 21:24:16 +0000",
+      "title_th": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
+      "summary_th": "Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
       "category": "gadget",
       "title_en": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
       "summary_en": "Apple is working to let iPhone users in Japan reply to message notifications directly on third-party smartwatches in 2027. That’s according to the Japan Fair Trade Commission . more…",
@@ -435,52 +483,40 @@
       "summary_th": "Apple is working to let iPhone users in Japan reply to message notifications directly on third-party smartwatches in 2027. That’s according to the Japan Fair Trade Commission . more…"
     },
     {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
       "category": "gadget",
-      "title_en": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
-      "summary_en": "iPhone Duo has been a wonderful phone to use , but that doesn’t mean it’s perfect. Hardware wise, I’m actually quite happy with it – except for a lack of face unlock on the inner display. On the software side of things, though, there’s a handful of things I’d like to see Apple improve on. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04556-2048x1024.jpg.jpeg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad/",
-      "published": "Sun, 20 Dec 2026 17:17:42 +0000",
-      "title_th": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
-      "summary_th": "iPhone Duo has been a wonderful phone to use , but that doesn’t mean it’s perfect. Hardware wise, I’m actually quite happy with it – except for a lack of face unlock on the inner display. On the software side of things, though, there’s a handful of things I’d like to see Apple improve on. more…"
+      "title_en": "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
+      "summary_en": "According to a new report, Samsung is aiming for an October 2027 release date for its first pair of Android XR glasses with a display. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/android-xr-intelligent-eyewear-warby-parker-1.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/",
+      "published": "Sun, 20 Dec 2026 23:45:00 +0000",
+      "title_th": "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
+      "summary_th": "According to a new report, Samsung is aiming for an October 2027 release date for its first pair of Android XR glasses with a display. more…"
     },
     {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
       "category": "gadget",
-      "title_en": "Apple says its Siri team is building the ‘next generation of agents’",
-      "summary_en": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone. In a new job listing, Apple says it is “building the next generation of agents and deploying them at the largest customer scale in the world.” more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/Seeing-Siri-AI-in-action-has-me-excited-for-the-future.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
-      "published": "Sat, 19 Dec 2026 22:11:01 +0000",
-      "title_th": "Apple says its Siri team is building the ‘next generation of agents’",
-      "summary_th": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone. In a new job listing, Apple says it is “building the next generation of agents and deploying them at the largest customer scale in the world.” more…"
+      "title_en": "Googlebook ‘Apps Lab’ adds Linux app support that’s even better than Chromebook",
+      "summary_en": "In its latest update, Googlebook is adding back support for Linux GUI apps via a new “Apps Lab” feature that supports this added library of utilities in a way that’s even better than what ChromeOS offered. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Googlebook-Multiple-Apps-.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/20/googlebook-linux-apps-lab-feature/",
+      "published": "Sun, 20 Dec 2026 21:55:00 +0000",
+      "title_th": "Googlebook ‘Apps Lab’ adds Linux app support that’s even better than Chromebook",
+      "summary_th": "In its latest update, Googlebook is adding back support for Linux GUI apps via a new “Apps Lab” feature that supports this added library of utilities in a way that’s even better than what ChromeOS offered. more…"
     },
     {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "review",
-      "title_en": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My",
-      "summary_en": "Ever since the opening of the Find My network to third-party accessory makers, there’s been a boatload of options to choose from on the market. Many of the options have been going for unique form factors, such as one that can fit into your wallet. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04573-2-2048x1024.jpg.jpeg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/",
-      "published": "Sat, 19 Dec 2026 20:55:20 +0000",
-      "title_th": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My",
-      "summary_th": "Ever since the opening of the Find My network to third-party accessory makers, there’s been a boatload of options to choose from on the market. Many of the options have been going for unique form factors, such as one that can fit into your wallet. more…"
-    },
-    {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
       "category": "gadget",
-      "title_en": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
-      "summary_en": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . At the end of the year, Spotify Wrapped-style data recap features are all the rave. Health Stats gives you that, but for your activity data in Apple Health. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/health-stats.png?resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data/",
-      "published": "Sat, 19 Dec 2026 20:30:00 +0000",
-      "title_th": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
-      "summary_th": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . At the end of the year, Spotify Wrapped-style data recap features are all the rave. Health Stats gives you that, but for your activity data in Apple Health. more…"
+      "title_en": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
+      "summary_en": "Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/motorola-razr-flex-wf-leak-1.webp?resize=1200,628",
+      "link": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
+      "published": "Sun, 20 Dec 2026 21:10:00 +0000",
+      "title_th": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
+      "summary_th": "Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price. more…"
     },
     {
       "source": "9to5Google",
@@ -507,40 +543,16 @@
       "summary_th": "Ben is offline this week (he walked you through how he set up his Pixel to unplug last Sunday), so I’m borrowing his chair. Given the craziness of this year, I figured it would be fun to recount some of the biggest stories, both from 9to5Google as well as the wider world of technology. more…"
     },
     {
-      "source": "9to5Google",
+      "source": "Electrek",
       "flag": "",
-      "category": "review",
-      "title_en": "How to enable the Gemini app’s deeper Google Messages integration on Android",
-      "summary_en": "As previewed with the Gemini agent announcement earlier this week, Google is rolling out a deeper integration for Google Messages on Android. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/",
-      "published": "Fri, 18 Dec 2026 23:41:00 +0000",
-      "title_th": "How to enable the Gemini app’s deeper Google Messages integration on Android",
-      "summary_th": "As previewed with the Gemini agent announcement earlier this week, Google is rolling out a deeper integration for Google Messages on Android. more…"
-    },
-    {
-      "source": "9to5Google",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Pixelated 129: Gemini, now for your face",
-      "summary_en": "Welcome to Pixelated episode 128. This week, Abner discusses his time with Google’s new Intelligent Eyewear platform after two weeks with a pair of audio-only glasses. Enjoy the show? You can listen to our weekly members-only Pixelated Pro bonus episode by signing up for 9to5Google Pro for just $5 per month, or about $1 per episode. Sponsored by Proton Unlimited : Pixelated listeners can save 30% on an annual subscription to the company’s suite of privacy-friendly services by signing up using our link . Thanks to Proton Unlimited for sponsoring the podcast. Subscribe YouTube Podcasts Pocket Casts Spotify Amazon Music Apple Podcasts Overcast more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/03/Pixelated-cover.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face/",
-      "published": "Fri, 18 Dec 2026 21:45:31 +0000",
-      "title_th": "Pixelated 129: Gemini, now for your face",
-      "summary_th": "Welcome to Pixelated episode 128. This week, Abner discusses his time with Google’s new Intelligent Eyewear platform after two weeks with a pair of audio-only glasses. Enjoy the show? You can listen to our weekly members-only Pixelated Pro bonus episode by signing up for 9to5Google Pro for just $5 per month, or about $1 per episode. Sponsored by Proton Unlimited : Pixelated listeners can save 30% on an annual subscription to the company’s suite of privacy-friendly services by signing up using our link . Thanks to Proton Unlimited for sponsoring the podcast. Subscribe YouTube Podcasts Pocket Casts Spotify Amazon Music Apple Podcasts Overcast more…"
-    },
-    {
-      "source": "9to5Google",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait",
-      "summary_en": "If you’ve spent any time around iPhone accessories, you know Nomad. It has made some of the best leather cases around for years, but Android owners mostly had to admire them from a distance. The last Nomad cases for an Android phone were for the Pixel 4 in 2019. That changes with the Galaxy S26 Ultra. Nomad now makes three Horween leather cases for Samsung’s biggest phone, and the company says this is only the beginning for its Galaxy lineup. After using them for a few days, all I can say is that I’m so happy Nomad is back in the Android space. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Nomad-Galaxy-S26-Ultra-cases-2.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait/",
-      "published": "Fri, 18 Dec 2026 20:12:40 +0000",
-      "title_th": "Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait",
-      "summary_th": "If you’ve spent any time around iPhone accessories, you know Nomad. It has made some of the best leather cases around for years, but Android owners mostly had to admire them from a distance. The last Nomad cases for an Android phone were for the Pixel 4 in 2019. That changes with the Galaxy S26 Ultra. Nomad now makes three Horween leather cases for Samsung’s biggest phone, and the company says this is only the beginning for its Galaxy lineup. After using them for a few days, all I can say is that I’m so happy Nomad is back in the Android space. more…"
+      "category": "ev",
+      "title_en": "Survey Sunday: what are YOU hoping to unwrap this holiday season?",
+      "summary_en": "Originally posted to coincide with November’s Black Friday and Cyber Monday shopping insanity, the latest Electrek survey asked readers what kind of holiday goodies they were hoping to unwrap. Hundreds of you responded – and here’s what you said. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/christmasfrog.png?resize=1200,628",
+      "link": "https://electrek.co/2026/12/20/survey-sunday-what-are-you-hoping-to-unwrap-this-holiday-season/",
+      "published": "Sun, 20 Dec 2026 23:30:52 +0000",
+      "title_th": "Survey Sunday: what are YOU hoping to unwrap this holiday season?",
+      "summary_th": "Originally posted to coincide with November’s Black Friday and Cyber Monday shopping insanity, the latest Electrek survey asked readers what kind of holiday goodies they were hoping to unwrap. Hundreds of you responded – and here’s what you said. more…"
     },
     {
       "source": "Electrek",
@@ -589,18 +601,6 @@
       "published": "Sun, 20 Dec 2026 03:47:11 +0000",
       "title_th": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
       "summary_th": "Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to its Chinese partner, Geely, in a pair of restructuring deals valued at a combined $580 million. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
-      "summary_en": "The Cincinnati Metro area is entering a new era of public transportation with the deployment of its first battery-electric transit bus. The new buses will be bringing quieter, cleaner transit options to a bus network that serves up millions of passenger trips each year. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/cinci-ev_MAIN.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/",
-      "published": "Sat, 19 Dec 2026 18:28:08 +0000",
-      "title_th": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
-      "summary_th": "The Cincinnati Metro area is entering a new era of public transportation with the deployment of its first battery-electric transit bus. The new buses will be bringing quieter, cleaner transit options to a bus network that serves up millions of passenger trips each year. more…"
     }
   ],
   "indices": [
@@ -733,6 +733,16 @@
     {
       "channel": "Beartai",
       "country": "TH",
+      "title_en": "แค่เจาะเลือด ทำไมทรมาน ?",
+      "video_id": "OThW4gGCFKY",
+      "link": "https://www.youtube.com/shorts/OThW4gGCFKY",
+      "thumbnail": "https://i4.ytimg.com/vi/OThW4gGCFKY/hqdefault.jpg",
+      "published": "2026-12-20T23:00:07+00:00",
+      "title_th": "แค่เจาะเลือด ทำไมทรมาน ?"
+    },
+    {
+      "channel": "Beartai",
+      "country": "TH",
       "title_en": "ทุนมนุษย์ | รวิศ หาญอุตสาหะ",
       "video_id": "CuovCqgxzEQ",
       "link": "https://www.youtube.com/watch?v=CuovCqgxzEQ",
@@ -749,16 +759,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/-RIuoDJnbqo/hqdefault.jpg",
       "published": "2026-12-20T13:00:24+00:00",
       "title_th": "เข้าโค้ง 200 ห้ามยกคันเร่ง! ด่านสอบ Level 2"
-    },
-    {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "ออฟฟิศ Adidas สร้างชั้นบนก่อนชั้นล่าง | ผ่าออฟฟิศ EP13 #adidas  #ผ่าออฟฟิศ",
-      "video_id": "aYy2Aoi98Jk",
-      "link": "https://www.youtube.com/shorts/aYy2Aoi98Jk",
-      "thumbnail": "https://i2.ytimg.com/vi/aYy2Aoi98Jk/hqdefault.jpg",
-      "published": "2026-12-20T10:00:36+00:00",
-      "title_th": "ออฟฟิศ Adidas สร้างชั้นบนก่อนชั้นล่าง | ผ่าออฟฟิศ EP13 #adidas  #ผ่าออฟฟิศ"
     },
     {
       "channel": "Droidsans",
