@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:47:52.864841+00:00",
+  "generated_at": "2026-12-22T13:21:01.899145+00:00",
   "count": 50,
   "articles": [
     {
@@ -66,6 +66,30 @@
       "source": "The Verge",
       "flag": "US",
       "category": "software",
+      "title_en": "The Arc browser is dead. It’s also everywhere",
+      "summary_en": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "published": "2026-12-22T08:00:00-05:00",
+      "title_th": "The Arc browser is dead. It’s also everywhere",
+      "summary_th": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "software",
+      "title_en": "The smart home in 2026 was all talk",
+      "summary_en": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+      "published": "2026-12-22T07:00:00-05:00",
+      "title_th": "The smart home in 2026 was all talk",
+      "summary_th": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "software",
       "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
       "summary_en": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
@@ -97,30 +121,6 @@
       "published": "2026-12-21T16:42:20-05:00",
       "title_th": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
       "summary_th": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "gadget",
-      "title_en": "Anthropic debuts new models with controversial restrictions on AI research",
-      "summary_en": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "published": "2026-12-21T14:00:00-05:00",
-      "title_th": "Anthropic debuts new models with controversial restrictions on AI research",
-      "summary_th": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "software",
-      "title_en": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "summary_en": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-      "published": "2026-12-21T12:22:16-05:00",
-      "title_th": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "summary_th": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]"
     },
     {
       "source": "Ars Technica",
@@ -185,62 +185,86 @@
     {
       "source": "Wired",
       "flag": "US",
-      "category": "ai",
-      "title_en": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "summary_en": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-      "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
-      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "published": "Mon, 21 Dec 2026 21:52:38 +0000",
-      "title_th": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "summary_th": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI."
+      "category": "gadget",
+      "title_en": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+      "summary_en": "Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets.",
+      "image": "https://media.wired.com/photos/6a7ca94984d83aba841afc00/master/pass/The-Best-Android-Tablets.jpg",
+      "link": "https://www.wired.com/story/the-best-android-tablets/",
+      "published": "Tue, 22 Dec 2026 12:30:00 +0000",
+      "title_th": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+      "summary_th": "Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets."
+    },
+    {
+      "source": "Wired",
+      "flag": "US",
+      "category": "ev",
+      "title_en": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
+      "summary_en": "Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.",
+      "image": "https://media.wired.com/photos/6b28725e84db291840823ab1/master/pass/GettyImages-2159481801.jpg",
+      "link": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
+      "published": "Tue, 22 Dec 2026 11:30:00 +0000",
+      "title_th": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
+      "summary_th": "Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers."
     },
     {
       "source": "Wired",
       "flag": "US",
       "category": "ai",
-      "title_en": "The 13 Best Gifts for the Techie in Your Life (2026)",
-      "summary_en": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
-      "image": "https://media.wired.com/photos/6ac974ffd996135719f573b5/master/pass/9%20WIRED-Approved%20Gifts%20for%20the%20Techie%20in%20Your%20Life%20102026%20top%20art%20source%20Amazon.jpg",
-      "link": "https://www.wired.com/story/best-tech-gifts-2026/",
-      "published": "Mon, 21 Dec 2026 20:15:00 +0000",
-      "title_th": "The 13 Best Gifts for the Techie in Your Life (2026)",
-      "summary_th": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year."
+      "title_en": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
+      "summary_en": "A judge has temporarily blocked the government from dumping more internal USAID records online—but lawyers in related cases say what’s already been released undermines government claims.",
+      "image": "https://media.wired.com/photos/6b2078e2ed53b98c1d9d242c/master/pass/politics_usaid_lawsuits_files.jpg",
+      "link": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/",
+      "published": "Tue, 22 Dec 2026 11:15:00 +0000",
+      "title_th": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
+      "summary_th": "A judge has temporarily blocked the government from dumping more internal USAID records online—but lawyers in related cases say what’s already been released undermines government claims."
     },
     {
       "source": "Wired",
       "flag": "US",
       "category": "ai",
-      "title_en": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
-      "summary_en": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
-      "image": "https://media.wired.com/photos/6b2934e6d2b3ff66d6b4a52a/master/pass/2026-12-19T011444Z_1613251283_RC2PAPADXHLZ_RTRMADP_3_USA-TURNING-POINT.jpg",
-      "link": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
-      "published": "Mon, 21 Dec 2026 18:11:26 +0000",
-      "title_th": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
-      "summary_th": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028."
+      "title_en": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "summary_en": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+      "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
+      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "published": "Tue, 22 Dec 2026 11:00:00 +0000",
+      "title_th": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "summary_th": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note."
     },
     {
       "source": "Wired",
       "flag": "US",
-      "category": "ai",
-      "title_en": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-      "summary_en": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
-      "image": "https://media.wired.com/photos/6b2951c335de1bf6a27a2c11/master/pass/Security_Suspected%20ShinyHunters%20Hacker%20Accused%20of%20Hiring%20a%20Hitman%20to%20Kill%20a%20Top%20Security%20Researcher_v1.png.jpg",
-      "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-      "published": "Mon, 21 Dec 2026 16:23:31 +0000",
-      "title_th": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-      "summary_th": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers."
+      "category": "review",
+      "title_en": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
+      "summary_en": "The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price.",
+      "image": "https://media.wired.com/photos/6b2990fe15d0309a57baf0e1/master/pass/Review--Amflow-TL-Carbon-Electric-Mountain-Bike.jpg",
+      "link": "https://www.wired.com/review/amflow-tl-carbon/",
+      "published": "Tue, 22 Dec 2026 10:45:00 +0000",
+      "title_th": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
+      "summary_th": "The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price."
     },
     {
-      "source": "Wired",
+      "source": "MIT Technology Review",
       "flag": "US",
       "category": "ai",
-      "title_en": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-      "summary_en": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-      "image": "https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg",
-      "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-      "published": "Mon, 21 Dec 2026 12:00:00 +0000",
-      "title_th": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-      "summary_th": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness."
+      "title_en": "AI in science: 5 existential questions, answered",
+      "summary_en": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Full-1a.jpg?resize=1200,600",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "published": "Tue, 22 Dec 2026 10:00:00 +0000",
+      "title_th": "AI in science: 5 existential questions, answered",
+      "summary_th": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…"
+    },
+    {
+      "source": "MIT Technology Review",
+      "flag": "US",
+      "category": "review",
+      "title_en": "MIT Technology Review’s most popular stories of 2026",
+      "summary_en": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus. Before we dive into whatever 2027 may hold,…",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_MostRead.jpg?resize=1200,600",
+      "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "published": "Tue, 22 Dec 2026 10:00:00 +0000",
+      "title_th": "MIT Technology Review’s most popular stories of 2026",
+      "summary_th": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus. Before we dive into whatever 2027 may hold,…"
     },
     {
       "source": "MIT Technology Review",
@@ -279,28 +303,28 @@
       "summary_th": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…"
     },
     {
-      "source": "MIT Technology Review",
+      "source": "Engadget",
       "flag": "US",
-      "category": "ai",
-      "title_en": "The Download: Changing Hollywood’s longevity narrative",
-      "summary_en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_LongevityHollywood.jpg?resize=1200,600",
-      "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-      "published": "Fri, 18 Dec 2026 13:10:00 +0000",
-      "title_th": "The Download: Changing Hollywood’s longevity narrative",
-      "summary_th": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…"
+      "category": "chip",
+      "title_en": "An Xbox outage is stopping users from playing 'most games'",
+      "summary_en": "Xbox's account and profile service is suffering from a major outage, preventing players from accessing most games and apps as well as social features.",
+      "image": "https://www.engadget.com/img/gallery/an-xbox-outage-is-stopping-users-from-playing-most-games/l-intro-1797942004.jpg",
+      "link": "https://www.engadget.com/2353777/xbox-outage-december-2026/",
+      "published": "Tue, 22 Dec 2026 12:21:29 +0000",
+      "title_th": "An Xbox outage is stopping users from playing 'most games'",
+      "summary_th": "Xbox's account and profile service is suffering from a major outage, preventing players from accessing most games and apps as well as social features."
     },
     {
-      "source": "MIT Technology Review",
+      "source": "Engadget",
       "flag": "US",
-      "category": "ai",
-      "title_en": "Why people aren’t always on board with longevity research",
-      "summary_en": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_CheckUp.jpg?resize=1200,600",
-      "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-      "published": "Fri, 18 Dec 2026 10:00:00 +0000",
-      "title_th": "Why people aren’t always on board with longevity research",
-      "summary_th": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…"
+      "category": "chip",
+      "title_en": "House votes in favor of bill banning prediction market bets on deaths and wars",
+      "summary_en": "The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths.",
+      "image": "https://www.engadget.com/img/gallery/house-votes-in-favor-of-bill-banning-prediction-market-bets-on-deaths-and-wars/l-intro-1797915198.jpg",
+      "link": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
+      "published": "Tue, 22 Dec 2026 05:00:39 +0000",
+      "title_th": "House votes in favor of bill banning prediction market bets on deaths and wars",
+      "summary_th": "The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths."
     },
     {
       "source": "Engadget",
@@ -337,30 +361,6 @@
       "published": "Tue, 22 Dec 2026 00:30:00 +0000",
       "title_th": "Improve your Apple TV 4K experience by doing these simple things",
       "summary_th": "Apple TV works well out of the box, but its menus hide plenty of tricks. None of them take more than a minute or two, so you can start tonight on the couch."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "gadget",
-      "title_en": "Meta launches Muse Network, letting users' personal AI agents work together",
-      "summary_en": "For making plans via AI assistants, rather than actually talking to people you know.",
-      "image": "https://www.engadget.com/img/gallery/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/l-intro-1797896913.jpg",
-      "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
-      "published": "Mon, 21 Dec 2026 23:50:55 +0000",
-      "title_th": "Meta launches Muse Network, letting users' personal AI agents work together",
-      "summary_th": "For making plans via AI assistants, rather than actually talking to people you know."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
-      "summary_en": "The issue \"may have been exploited in an extremely sophisticated attack against specific targeted individuals.\"",
-      "image": "https://www.engadget.com/img/gallery/apple-fixes-possible-security-flaws-in-the-latest-os-updates/l-intro-1797894469.jpg",
-      "link": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
-      "published": "Mon, 21 Dec 2026 23:14:35 +0000",
-      "title_th": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
-      "summary_th": "The issue \"may have been exploited in an extremely sophisticated attack against specific targeted individuals.\""
     },
     {
       "source": "IEEE Spectrum",
@@ -426,61 +426,85 @@
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
-      "title_en": "WhatsApp is testing a new way to alert you about incoming messages and calls",
-      "summary_en": "WhatsApp is testing a new feature that will let users receive email notifications about messages and calls that couldn’t be delivered to their devices. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-05.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls/",
-      "published": "Mon, 21 Dec 2026 23:27:55 +0000",
-      "title_th": "WhatsApp is testing a new way to alert you about incoming messages and calls",
-      "summary_th": "WhatsApp is testing a new feature that will let users receive email notifications about messages and calls that couldn’t be delivered to their devices. Here are the details. more…"
+      "title_en": "In a year of Apple price hikes, AirPods 5 surprised by offering more for less",
+      "summary_en": "This was the year when the RAMpocalypse was truly felt by the Apple customer base, with multiple price rises across iPhone, Mac, iPad and even the Apple TV and HomePod lineup saw major price hikes. However, the launch of AirPods 5 bucked the trend and are one of 2026’s biggest Apple surprises … and holiday sales are making that even more true, AirPods 5 are just $89 on Amazon right now . more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/airpods-5-better-than-ever.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/22/in-a-year-of-apple-price-hikes-airpods-5-surprised-by-offering-more-for-less/",
+      "published": "Tue, 22 Dec 2026 12:59:00 +0000",
+      "title_th": "In a year of Apple price hikes, AirPods 5 surprised by offering more for less",
+      "summary_th": "This was the year when the RAMpocalypse was truly felt by the Apple customer base, with multiple price rises across iPhone, Mac, iPad and even the Apple TV and HomePod lineup saw major price hikes. However, the launch of AirPods 5 bucked the trend and are one of 2026’s biggest Apple surprises … and holiday sales are making that even more true, AirPods 5 are just $89 on Amazon right now . more…"
     },
     {
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
-      "title_en": "This hidden Safari setting is a must for anyone who uses profiles",
-      "summary_en": "If you use Safari profiles to keep your personal and work browsing history and sessions separate, there’s a little-known setting that lets you automatically open links from other apps in the Safari profile of your choice. Here’s how it works. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/safari-27.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/21/this-hidden-safari-setting-is-a-must-for-anyone-who-uses-profiles/",
-      "published": "Mon, 21 Dec 2026 22:08:13 +0000",
-      "title_th": "This hidden Safari setting is a must for anyone who uses profiles",
-      "summary_th": "If you use Safari profiles to keep your personal and work browsing history and sessions separate, there’s a little-known setting that lets you automatically open links from other apps in the Safari profile of your choice. Here’s how it works. more…"
+      "title_en": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
+      "summary_en": "AI-assisted coding work is producing some impressive and sometimes surprising results – among them, managing to get iOS 27 running on an Android phone. To be clear, this isn’t an emulator, it’s the real thing: iOS 27 running on a Samsung Galaxy S26, albeit with some limitations … more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27-running-on-a-Samsung-Galaxy-S26-without-an-emulator.webp?resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator/",
+      "published": "Tue, 22 Dec 2026 12:44:16 +0000",
+      "title_th": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
+      "summary_th": "AI-assisted coding work is producing some impressive and sometimes surprising results – among them, managing to get iOS 27 running on an Android phone. To be clear, this isn’t an emulator, it’s the real thing: iOS 27 running on a Samsung Galaxy S26, albeit with some limitations … more…"
     },
     {
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
-      "title_en": "iOS 27’s Find My app adds convenient feature I’ve long wished for",
-      "summary_en": "iOS 27 is packed with new features, including several for the Find My app . One upgrade to Find My—custom sharing durations—grants a feature request I’ve had for years. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/find-my-27.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for/",
-      "published": "Mon, 21 Dec 2026 21:22:23 +0000",
-      "title_th": "iOS 27’s Find My app adds convenient feature I’ve long wished for",
-      "summary_th": "iOS 27 is packed with new features, including several for the Find My app . One upgrade to Find My—custom sharing durations—grants a feature request I’ve had for years. more…"
+      "title_en": "iPhone 18 camera changes intended to cut costs, says leaker",
+      "summary_en": "Last week gave us a look at some iPhone 18 dummy models with a notable change: the camera bump is completely missing, with the two lenses protruding directly from the back of the case. We now have a plausible explanation for this … more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HZxySAqagAA_oBl.webp?resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/",
+      "published": "Tue, 22 Dec 2026 12:15:11 +0000",
+      "title_th": "iPhone 18 camera changes intended to cut costs, says leaker",
+      "summary_th": "Last week gave us a look at some iPhone 18 dummy models with a notable change: the camera bump is completely missing, with the two lenses protruding directly from the back of the case. We now have a plausible explanation for this … more…"
     },
     {
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
-      "title_en": "X for iPhone gets its long-overdue Liquid Glass redesign",
-      "summary_en": "After a lengthy limited test, X is finally rolling out its long-overdue Liquid Glass update to everyone on iPhone. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/07/Twitter-X-App-Store.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/21/x-liquid-glass-iphone/",
-      "published": "Mon, 21 Dec 2026 21:11:27 +0000",
-      "title_th": "X for iPhone gets its long-overdue Liquid Glass redesign",
-      "summary_th": "After a lengthy limited test, X is finally rolling out its long-overdue Liquid Glass update to everyone on iPhone. more…"
+      "title_en": "Massive AT&T data breach to cost carrier $371M, customers get $177M of it",
+      "summary_en": "A massive AT&T data breach back in 2024 saw hackers obtain the personal data of almost all the carrier’s customers. That data included not only customer phone numbers, but also records of who contacted whom. That security and privacy failure is set to cost the carrier a total of $371 million, including a $177M settlement for compensation to customers … more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Massive-ATT-data-breach-to-cost-carrier-371M.webp?resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/",
+      "published": "Tue, 22 Dec 2026 11:57:17 +0000",
+      "title_th": "Massive AT&T data breach to cost carrier $371M, customers get $177M of it",
+      "summary_th": "A massive AT&T data breach back in 2024 saw hackers obtain the personal data of almost all the carrier’s customers. That data included not only customer phone numbers, but also records of who contacted whom. That security and privacy failure is set to cost the carrier a total of $371 million, including a $177M settlement for compensation to customers … more…"
     },
     {
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
-      "title_en": "This interactive 3D recreation lets you walk through Apple’s first two offices",
-      "summary_en": "If you’ve got a few minutes to spare today, make sure to check out this independent project that lets you walk through Apple’s first two offices as they looked nearly 50 years ago. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-offices-recreation.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/21/this-interactive-3d-recreation-lets-you-walk-through-apples-first-two-offices/",
-      "published": "Mon, 21 Dec 2026 21:05:40 +0000",
-      "title_th": "This interactive 3D recreation lets you walk through Apple’s first two offices",
-      "summary_th": "If you’ve got a few minutes to spare today, make sure to check out this independent project that lets you walk through Apple’s first two offices as they looked nearly 50 years ago. Here are the details. more…"
+      "title_en": "Apple @ Work Podcast: What 23 years of Mac consulting teaches you about vendors, device management, and AI support",
+      "summary_en": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage & protect Apple devices at work. Over 45,000 organizations trust Mosyle to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple . In this episode of Apple @ Work, Rob Calvert from Second Son Consulting joins the show to talk about 23 years of managing Macs for businesses. We talk about how COVID turned a two-hour LA client radius into a national remote workforce overnight, and why an MSP needs multi-tenant device man",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/22/apple-work-podcast-what-23-years-of-mac-consulting-teaches-you-about-vendors-device-management-and-ai-support/",
+      "published": "Tue, 22 Dec 2026 11:00:00 +0000",
+      "title_th": "Apple @ Work Podcast: What 23 years of Mac consulting teaches you about vendors, device management, and AI support",
+      "summary_th": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage & protect Apple devices at work. Over 45,000 organizations trust Mosyle to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple . In this episode of Apple @ Work, Rob Calvert from Second Son Consulting joins the show to talk about 23 years of managing Macs for businesses. We talk about how COVID turned a two-hour LA client radius into a national remote workforce overnight, and why an MSP needs multi-tenant device man"
+    },
+    {
+      "source": "9to5Google",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Google finally says the quiet part out loud",
+      "summary_en": "Good morning. Today I’m feeling nostalgic about NASA’s Mars Odyssey orbiter , watching Apple TV’s new Justin Timberlake documentary , and listening to all the great albums I missed in 2026 . more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Circle-to-Search.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud/",
+      "published": "Tue, 22 Dec 2026 12:00:00 +0000",
+      "title_th": "Google finally says the quiet part out loud",
+      "summary_th": "Good morning. Today I’m feeling nostalgic about NASA’s Mars Odyssey orbiter , watching Apple TV’s new Justin Timberlake documentary , and listening to all the great albums I missed in 2026 . more…"
+    },
+    {
+      "source": "9to5Google",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
+      "summary_en": "In a now-deleted blog post, Google admits that “the contract is breaking” for websites as Google Search focuses on AI. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/google-ai-mode-2.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/",
+      "published": "Tue, 22 Dec 2026 07:45:00 +0000",
+      "title_th": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
+      "summary_th": "In a now-deleted blog post, Google admits that “the contract is breaking” for websites as Google Search focuses on AI. more…"
     },
     {
       "source": "9to5Google",
@@ -517,30 +541,6 @@
       "published": "Mon, 21 Dec 2026 19:15:00 +0000",
       "title_th": "Google Home update brings big Automations upgrade, Nest Cam video improvements",
       "summary_th": "Just a few days after its last update, Google Home is rolling out another update with a big upgrade for Automations, Nest fixes, and more. more…"
-    },
-    {
-      "source": "9to5Google",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Google confirms cars that support Android Auto video apps and how to check",
-      "summary_en": "Following the start of video apps on Android Auto with YouTube, Google has confirmed additional details including when to expect support on select vehicles, and why you might not be able to use it yet. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/YouTube-for-Android-Auto-3.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/21/google-confirms-what-vehicles-support-android-auto-video-apps-and-how-to-check/",
-      "published": "Mon, 21 Dec 2026 18:30:00 +0000",
-      "title_th": "Google confirms cars that support Android Auto video apps and how to check",
-      "summary_th": "Following the start of video apps on Android Auto with YouTube, Google has confirmed additional details including when to expect support on select vehicles, and why you might not be able to use it yet. more…"
-    },
-    {
-      "source": "9to5Google",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Samsung’s new mobile chief wants to focus on existing Galaxy owners first",
-      "summary_en": "Samsung has a new man in charge of its mobile division and, in a new letter, Won-Joon Choi outlines a vision for the future that primarily focuses on existing Galaxy owners. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/samsung-won-joon-choi-3.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/21/samsung-galaxy-owners-first-letter/",
-      "published": "Mon, 21 Dec 2026 18:05:00 +0000",
-      "title_th": "Samsung’s new mobile chief wants to focus on existing Galaxy owners first",
-      "summary_th": "Samsung has a new man in charge of its mobile division and, in a new letter, Won-Joon Choi outlines a vision for the future that primarily focuses on existing Galaxy owners. more…"
     },
     {
       "source": "Electrek",
@@ -664,9 +664,9 @@
       "symbol": "DELTA.BK",
       "name": "Delta Electronics",
       "market": "TH",
-      "price": 179.0,
-      "change": -1.5,
-      "change_pct": -0.83
+      "price": 177.0,
+      "change": -3.5,
+      "change_pct": -1.94
     }
   ],
   "reviews": [
@@ -701,34 +701,94 @@
       "title_th": "Smartphone Awards 2026!"
     },
     {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "โทร LINE แล้วปลายสายไม่ได้ยิน เกิดจากอะไร ?",
-      "video_id": "XflXc27s3YM",
-      "link": "https://www.youtube.com/shorts/XflXc27s3YM",
-      "thumbnail": "https://i1.ytimg.com/vi/XflXc27s3YM/hqdefault.jpg",
-      "published": "2026-12-22T04:00:09+00:00",
-      "title_th": "โทร LINE แล้วปลายสายไม่ได้ยิน เกิดจากอะไร ?"
+      "channel": "Unbox Therapy",
+      "country": "US",
+      "title_en": "How much can Meta Muse do?",
+      "video_id": "5um211saCjk",
+      "link": "https://www.youtube.com/shorts/5um211saCjk",
+      "thumbnail": "https://i2.ytimg.com/vi/5um211saCjk/hqdefault.jpg",
+      "published": "2026-12-17T19:17:41+00:00",
+      "title_th": "How much can Meta Muse do?"
+    },
+    {
+      "channel": "Unbox Therapy",
+      "country": "US",
+      "title_en": "These Headphones Cost WHAT?",
+      "video_id": "rZKmI639usU",
+      "link": "https://www.youtube.com/shorts/rZKmI639usU",
+      "thumbnail": "https://i3.ytimg.com/vi/rZKmI639usU/hqdefault.jpg",
+      "published": "2026-12-15T20:27:07+00:00",
+      "title_th": "These Headphones Cost WHAT?"
+    },
+    {
+      "channel": "Unbox Therapy",
+      "country": "US",
+      "title_en": "How Much Can Meta Muse Do?",
+      "video_id": "zjmjdE7r5So",
+      "link": "https://www.youtube.com/watch?v=zjmjdE7r5So",
+      "thumbnail": "https://i3.ytimg.com/vi/zjmjdE7r5So/hqdefault.jpg",
+      "published": "2026-12-14T17:14:13+00:00",
+      "title_th": "How Much Can Meta Muse Do?"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "เราต้องเสียอะไรไป เพื่อให้ AI เติบโต ?",
-      "video_id": "gEuNA-tIUr0",
-      "link": "https://www.youtube.com/watch?v=gEuNA-tIUr0",
-      "thumbnail": "https://i4.ytimg.com/vi/gEuNA-tIUr0/hqdefault.jpg",
-      "published": "2026-12-22T02:00:25+00:00",
-      "title_th": "เราต้องเสียอะไรไป เพื่อให้ AI เติบโต ?"
+      "title_en": "ทุนมนุษย์ | ดร. วิทย์ สิทธิเวคิน",
+      "video_id": "2ztKw2QNges",
+      "link": "https://www.youtube.com/watch?v=2ztKw2QNges",
+      "thumbnail": "https://i3.ytimg.com/vi/2ztKw2QNges/hqdefault.jpg",
+      "published": "2026-12-22T13:00:00+00:00",
+      "title_th": "ทุนมนุษย์ | ดร. วิทย์ สิทธิเวคิน"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "ตึกที่ Honda อยากให้ปลอดภัยที่สุดในโลก กำลังโดนทุบ | ผ่าออฟฟิศ EP14 #Honda #ผ่าออฟฟิศ",
-      "video_id": "0-m4AHLVefk",
-      "link": "https://www.youtube.com/shorts/0-m4AHLVefk",
-      "thumbnail": "https://i1.ytimg.com/vi/0-m4AHLVefk/hqdefault.jpg",
-      "published": "2026-12-22T01:45:06+00:00",
-      "title_th": "ตึกที่ Honda อยากให้ปลอดภัยที่สุดในโลก กำลังโดนทุบ | ผ่าออฟฟิศ EP14 #Honda #ผ่าออฟฟิศ"
+      "title_en": "อยากเงินเดือนขึ้น อย่าเพิ่งหางานใหม่",
+      "video_id": "mupgu-61gBs",
+      "link": "https://www.youtube.com/shorts/mupgu-61gBs",
+      "thumbnail": "https://i2.ytimg.com/vi/mupgu-61gBs/hqdefault.jpg",
+      "published": "2026-12-22T10:00:22+00:00",
+      "title_th": "อยากเงินเดือนขึ้น อย่าเพิ่งหางานใหม่"
+    },
+    {
+      "channel": "Beartai",
+      "country": "TH",
+      "title_en": "โบนัส กทม. ปีนี้ คนกวาดถนนได้เกณฑ์ 1 เดือน แต่ผู้บริหารได้ 5% #โบนัส #คนกวาดถนน",
+      "video_id": "LoVWXbx2w1A",
+      "link": "https://www.youtube.com/shorts/LoVWXbx2w1A",
+      "thumbnail": "https://i1.ytimg.com/vi/LoVWXbx2w1A/hqdefault.jpg",
+      "published": "2026-12-22T10:00:18+00:00",
+      "title_th": "โบนัส กทม. ปีนี้ คนกวาดถนนได้เกณฑ์ 1 เดือน แต่ผู้บริหารได้ 5% #โบนัส #คนกวาดถนน"
+    },
+    {
+      "channel": "Droidsans",
+      "country": "TH",
+      "title_en": "รีวิว HP OmniBook 3 โน้ตบุ๊ก Snapdragon C งบไม่ถึง 2 หมื่น แบตอึด มี Office ให้ คุ้มไหม ?",
+      "video_id": "75KnZWI7uWo",
+      "link": "https://www.youtube.com/watch?v=75KnZWI7uWo",
+      "thumbnail": "https://i4.ytimg.com/vi/75KnZWI7uWo/hqdefault.jpg",
+      "published": "2026-12-22T12:30:33+00:00",
+      "title_th": "รีวิว HP OmniBook 3 โน้ตบุ๊ก Snapdragon C งบไม่ถึง 2 หมื่น แบตอึด มี Office ให้ คุ้มไหม ?"
+    },
+    {
+      "channel": "Droidsans",
+      "country": "TH",
+      "title_en": "มือถือ 3000 บาทที่เหมือนคุ้ม.. รีวิว MEIZU Mblue 22 Pro #MEIZU #mBlue",
+      "video_id": "Jz-u03JHXwc",
+      "link": "https://www.youtube.com/shorts/Jz-u03JHXwc",
+      "thumbnail": "https://i3.ytimg.com/vi/Jz-u03JHXwc/hqdefault.jpg",
+      "published": "2026-12-21T12:39:39+00:00",
+      "title_th": "มือถือ 3000 บาทที่เหมือนคุ้ม.. รีวิว MEIZU Mblue 22 Pro #MEIZU #mBlue"
+    },
+    {
+      "channel": "Droidsans",
+      "country": "TH",
+      "title_en": "Apple Intelligence ภาษาไทย เจอแน่ iOS 27.4/ ชิปฝีมือคนไทย Organoid 65nm/ Xiaomi 18 มาแล้ว",
+      "video_id": "Du9vEOzdWgs",
+      "link": "https://www.youtube.com/watch?v=Du9vEOzdWgs",
+      "thumbnail": "https://i1.ytimg.com/vi/Du9vEOzdWgs/hqdefault.jpg",
+      "published": "2026-12-19T13:00:16+00:00",
+      "title_th": "Apple Intelligence ภาษาไทย เจอแน่ iOS 27.4/ ชิปฝีมือคนไทย Organoid 65nm/ Xiaomi 18 มาแล้ว"
     }
   ]
 }
