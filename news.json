@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-21T22:36:14.280135+00:00",
+  "generated_at": "2026-12-22T04:47:52.864841+00:00",
   "count": 50,
   "articles": [
     {
       "source": "TechCrunch",
       "flag": "US",
       "category": "startup",
-      "title_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+      "title_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "summary_en": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
       "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
       "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "published": "Mon, 21 Dec 2026 21:55:48 +0000",
-      "title_th": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+      "title_th": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "summary_th": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
     },
     {
@@ -43,12 +43,12 @@
       "flag": "US",
       "category": "ev",
       "title_en": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "summary_en": "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message “Production is rolling. Next up: your turn to […]",
+      "summary_en": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
       "image": "https://techcrunch.com/wp-content/uploads/2026/05/slate-auto-suv.jpg?resize=1200,800",
       "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
       "published": "Mon, 21 Dec 2026 21:31:09 +0000",
       "title_th": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "summary_th": "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message “Production is rolling. Next up: your turn to […]"
+      "summary_th": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles."
     },
     {
       "source": "TechCrunch",
@@ -61,6 +61,30 @@
       "published": "Mon, 21 Dec 2026 20:14:47 +0000",
       "title_th": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "summary_th": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "software",
+      "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary_en": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "published": "2026-12-21T18:05:26-05:00",
+      "title_th": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary_th": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "software",
+      "title_en": "Congress approves warrantless surveillance — but swears change is coming",
+      "summary_en": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "published": "2026-12-21T17:37:01-05:00",
+      "title_th": "Congress approves warrantless surveillance — but swears change is coming",
+      "summary_th": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to […]"
     },
     {
       "source": "The Verge",
@@ -97,30 +121,6 @@
       "published": "2026-12-21T12:22:16-05:00",
       "title_th": "Coinbase customers’ identity verification data was exposed in a data breach",
       "summary_th": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "software",
-      "title_en": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "summary_en": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&strip=all&crop=0,10.752375412061,100,78.495249175877",
-      "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-      "published": "2026-12-21T10:45:26-05:00",
-      "title_th": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "summary_th": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "software",
-      "title_en": "The AirPods Max 2 are still down to their lowest price",
-      "summary_en": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-      "published": "2026-12-21T10:42:24-05:00",
-      "title_th": "The AirPods Max 2 are still down to their lowest price",
-      "summary_th": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling […]"
     },
     {
       "source": "Ars Technica",
@@ -306,61 +306,61 @@
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "Epic Games bans the use of its game code and content for AI training",
-      "summary_en": "But the company's still using AI to make its own stuff.",
-      "image": "https://www.engadget.com/img/gallery/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/l-intro-1797888001.jpg",
-      "link": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
-      "published": "Mon, 21 Dec 2026 21:33:20 +0000",
-      "title_th": "Epic Games bans the use of its game code and content for AI training",
-      "summary_th": "But the company's still using AI to make its own stuff."
+      "title_en": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+      "summary_en": "The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty promises.'",
+      "image": "https://www.engadget.com/img/gallery/ftc-accuses-roblox-of-making-misleading-safety-claims-to-appeal-to-kids-and-their-parents/l-intro-1797908955.jpg",
+      "link": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+      "published": "Tue, 22 Dec 2026 03:11:41 +0000",
+      "title_th": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+      "summary_th": "The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty promises.'"
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "5 reasons you should start using a VPN",
+      "summary_en": "Easily keep your data secure and view region-locked content with a VPN.",
+      "image": "https://www.engadget.com/img/gallery/5-reasons-you-should-start-using-a-vpn/l-intro-1797271542.jpg",
+      "link": "https://www.engadget.com/2347320/reasons-start-using-vpn/",
+      "published": "Tue, 22 Dec 2026 01:30:00 +0000",
+      "title_th": "5 reasons you should start using a VPN",
+      "summary_th": "Easily keep your data secure and view region-locked content with a VPN."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "Improve your Apple TV 4K experience by doing these simple things",
+      "summary_en": "Apple TV works well out of the box, but its menus hide plenty of tricks. None of them take more than a minute or two, so you can start tonight on the couch.",
+      "image": "https://www.engadget.com/img/gallery/improve-your-apple-tv-4k-experience-by-doing-these-simple-things/l-intro-1797346433.jpg",
+      "link": "https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things/",
+      "published": "Tue, 22 Dec 2026 00:30:00 +0000",
+      "title_th": "Improve your Apple TV 4K experience by doing these simple things",
+      "summary_th": "Apple TV works well out of the box, but its menus hide plenty of tricks. None of them take more than a minute or two, so you can start tonight on the couch."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "gadget",
-      "title_en": "How the RAM crisis is destroying budget-friendly tech",
-      "summary_en": "The days of the cheap Android smartphone are coming to an end.",
-      "image": "https://www.engadget.com/img/gallery/how-the-ram-crisis-is-destroying-budget-friendly-tech/l-intro-1797282527.jpg",
-      "link": "https://www.engadget.com/2347126/how-ram-crisis-destroying-budget-friendly-tech/",
-      "published": "Mon, 21 Dec 2026 21:00:00 +0000",
-      "title_th": "How the RAM crisis is destroying budget-friendly tech",
-      "summary_th": "The days of the cheap Android smartphone are coming to an end."
+      "title_en": "Meta launches Muse Network, letting users' personal AI agents work together",
+      "summary_en": "For making plans via AI assistants, rather than actually talking to people you know.",
+      "image": "https://www.engadget.com/img/gallery/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/l-intro-1797896913.jpg",
+      "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+      "published": "Mon, 21 Dec 2026 23:50:55 +0000",
+      "title_th": "Meta launches Muse Network, letting users' personal AI agents work together",
+      "summary_th": "For making plans via AI assistants, rather than actually talking to people you know."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "AT&T will pay out millions of dollars following two massive data breaches",
-      "summary_en": "This is to settle allegations that the company failed to protect customer data.",
-      "image": "https://www.engadget.com/img/gallery/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/l-intro-1797879944.jpg",
-      "link": "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
-      "published": "Mon, 21 Dec 2026 19:22:04 +0000",
-      "title_th": "AT&T will pay out millions of dollars following two massive data breaches",
-      "summary_th": "This is to settle allegations that the company failed to protect customer data."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "5 ways your AirPods changed with iOS 27",
-      "summary_en": "What new features does iOS 27 bring to your AirPods?",
-      "image": "https://www.engadget.com/img/gallery/5-ways-your-airpods-changed-with-ios-27/l-intro-1797326617.jpg",
-      "link": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/",
-      "published": "Mon, 21 Dec 2026 17:45:00 +0000",
-      "title_th": "5 ways your AirPods changed with iOS 27",
-      "summary_th": "What new features does iOS 27 bring to your AirPods?"
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "OpenAI just announced a program that will give select companies access to its most advanced models",
-      "summary_en": "It's called Voyager and starts with a limited rollout of the brand-new GPT-Ada.",
-      "image": "https://www.engadget.com/img/gallery/openai-just-announced-a-program-that-will-give-select-companies-access-to-its-most-advanced-models/l-intro-1797873396.jpg",
-      "link": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
-      "published": "Mon, 21 Dec 2026 17:17:57 +0000",
-      "title_th": "OpenAI just announced a program that will give select companies access to its most advanced models",
-      "summary_th": "It's called Voyager and starts with a limited rollout of the brand-new GPT-Ada."
+      "title_en": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+      "summary_en": "The issue \"may have been exploited in an extremely sophisticated attack against specific targeted individuals.\"",
+      "image": "https://www.engadget.com/img/gallery/apple-fixes-possible-security-flaws-in-the-latest-os-updates/l-intro-1797894469.jpg",
+      "link": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+      "published": "Mon, 21 Dec 2026 23:14:35 +0000",
+      "title_th": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+      "summary_th": "The issue \"may have been exploited in an extremely sophisticated attack against specific targeted individuals.\""
     },
     {
       "source": "IEEE Spectrum",
@@ -426,6 +426,18 @@
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
+      "title_en": "WhatsApp is testing a new way to alert you about incoming messages and calls",
+      "summary_en": "WhatsApp is testing a new feature that will let users receive email notifications about messages and calls that couldn’t be delivered to their devices. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-05.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls/",
+      "published": "Mon, 21 Dec 2026 23:27:55 +0000",
+      "title_th": "WhatsApp is testing a new way to alert you about incoming messages and calls",
+      "summary_th": "WhatsApp is testing a new feature that will let users receive email notifications about messages and calls that couldn’t be delivered to their devices. Here are the details. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
       "title_en": "This hidden Safari setting is a must for anyone who uses profiles",
       "summary_en": "If you use Safari profiles to keep your personal and work browsing history and sessions separate, there’s a little-known setting that lets you automatically open links from other apps in the Safari profile of your choice. Here’s how it works. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/safari-27.jpg?quality=82&strip=all&resize=1200,628",
@@ -471,16 +483,16 @@
       "summary_th": "If you’ve got a few minutes to spare today, make sure to check out this independent project that lets you walk through Apple’s first two offices as they looked nearly 50 years ago. Here are the details. more…"
     },
     {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
       "category": "gadget",
-      "title_en": "Apple TV just broke viewership records with two new premieres",
-      "summary_en": "Apple TV has confirmed that two recent premieres have set new all-time viewership records in their respective categories of Unscripted and Kids & Family content. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-fi-field-trees.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/21/apple-tv-just-broke-viewership-records-with-two-new-premieres/",
-      "published": "Mon, 21 Dec 2026 20:50:16 +0000",
-      "title_th": "Apple TV just broke viewership records with two new premieres",
-      "summary_th": "Apple TV has confirmed that two recent premieres have set new all-time viewership records in their respective categories of Unscripted and Kids & Family content. more…"
+      "title_en": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
+      "summary_en": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at developers. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/01/google-play-services-2.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/21/december-2026-google-system-updates/",
+      "published": "Mon, 21 Dec 2026 23:45:00 +0000",
+      "title_th": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
+      "summary_th": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC. Some features apply to end users, while others are aimed at developers. more…"
     },
     {
       "source": "9to5Google",
@@ -531,16 +543,40 @@
       "summary_th": "Samsung has a new man in charge of its mobile division and, in a new letter, Won-Joon Choi outlines a vision for the future that primarily focuses on existing Galaxy owners. more…"
     },
     {
-      "source": "9to5Google",
+      "source": "Electrek",
       "flag": "",
-      "category": "gadget",
-      "title_en": "Google releases Antigravity app on Android and iPhone",
-      "summary_en": "Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-antigravity-mobile-cover-a.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
-      "published": "Mon, 21 Dec 2026 16:52:53 +0000",
-      "title_th": "Google releases Antigravity app on Android and iPhone",
-      "summary_th": "Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS. more…"
+      "category": "ev",
+      "title_en": "Maybe robots SHOULD steal some jobs: mining’s most explosive gigs go electric",
+      "summary_en": "Jevons Robotics is building a fleet of electric machines designed to automate some of the mining industry’s most hazardous explosive work – but these aren’t futuristic concepts. Jevons’ ARTEV robots are already operating at a number of global mining sites, making the case that there are some jobs robots really should steal from humans! more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/JEVONS-ROBOTICS_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/21/maybe-robots-should-steal-some-jobs-minings-most-explosive-gigs-go-electric/",
+      "published": "Tue, 22 Dec 2026 01:00:34 +0000",
+      "title_th": "Maybe robots SHOULD steal some jobs: mining’s most explosive gigs go electric",
+      "summary_th": "Jevons Robotics is building a fleet of electric machines designed to automate some of the mining industry’s most hazardous explosive work – but these aren’t futuristic concepts. Jevons’ ARTEV robots are already operating at a number of global mining sites, making the case that there are some jobs robots really should steal from humans! more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
+      "title_en": "10 states have adopted plug-in solar – New York just said no",
+      "summary_en": "New York Governor Kathy Hochul (D) has vetoed a bill that would have made it a whole lot easier for New Yorkers – including renters – to generate their own solar power and lower their electricity bills. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/09/Balcony-solar-EnergySage.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/21/10-states-have-adopted-plug-in-solar-new-york-just-said-no/",
+      "published": "Mon, 21 Dec 2026 23:13:22 +0000",
+      "title_th": "10 states have adopted plug-in solar – New York just said no",
+      "summary_th": "New York Governor Kathy Hochul (D) has vetoed a bill that would have made it a whole lot easier for New Yorkers – including renters – to generate their own solar power and lower their electricity bills. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
+      "title_en": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+      "summary_en": "Tesla (TSLA) is facing a new wrongful-death lawsuit over a fatal “Autopilot” crash. The widow of Dr. Syed Imam, an Illinois physician, says his 2025 Model 3 didn’t stop for a semi truck crossing a rural highway and hit its trailer. It’s the same type of crash that killed Tesla drivers in 2016 and 2019. Federal investigators warned about it after the first one. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Syed-Imam-fatal-Tesla-Autopilot-crash.jpeg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
+      "published": "Mon, 21 Dec 2026 23:02:44 +0000",
+      "title_th": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+      "summary_th": "Tesla (TSLA) is facing a new wrongful-death lawsuit over a fatal “Autopilot” crash. The widow of Dr. Syed Imam, an Illinois physician, says his 2025 Model 3 didn’t stop for a semi truck crossing a rural highway and hit its trailer. It’s the same type of crash that killed Tesla drivers in 2016 and 2019. Federal investigators warned about it after the first one. more…"
     },
     {
       "source": "Electrek",
@@ -565,42 +601,6 @@
       "published": "Mon, 21 Dec 2026 20:15:02 +0000",
       "title_th": "The 2027 Chevy Silverado EV starts at $65,000, unless you want 300+ miles of range",
       "summary_th": "With the Ford F-150 Lightning gone, Chevy now has America’s most affordable full-size electric pickup. But you’ll have to pay more to get over 300 miles of range in the 2027 Silverado EV . more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Denmark is the second country where *nobody* buys gas cars anymore",
-      "summary_en": "Denmark has met the goal it set in 2020 for EV sales, now having 777,000 battery electric vehicles on its roads, and has become the second country with virtually no new gasoline-powered private car sales (though there’s an asterisk on that, stay tuned). The goal was originally set for 2030 and was even strengthened since then, setting an example of how strong targets can be met if they are held to, and if fossil fuel lobbying is ignored. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/ezgi-deliklitas-6izOzSrFhVA-unsplash-e1797881221364.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
-      "published": "Mon, 21 Dec 2026 19:29:40 +0000",
-      "title_th": "Denmark is the second country where *nobody* buys gas cars anymore",
-      "summary_th": "Denmark has met the goal it set in 2020 for EV sales, now having 777,000 battery electric vehicles on its roads, and has become the second country with virtually no new gasoline-powered private car sales (though there’s an asterisk on that, stay tuned). The goal was originally set for 2030 and was even strengthened since then, setting an example of how strong targets can be met if they are held to, and if fossil fuel lobbying is ignored. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "EcoFlow DELTA 3 Max power station + 2x modular solar panels $1,229, Greenworks snow shovels/blowers 25% off, more",
-      "summary_en": "EcoFlow is leading this week’s kickstart of Green Deals with a new 48-hour flash sale lineup that is seeing up to $1,834 savings on four units, including the 2,048Wh DELTA 3 Max Power Station with 2x 125W modular solar panels at $1,229 , and others from $209. We also collected a number of Greenworks 24V to 80V snow shovel and blower kits at 25% off , while GoTrax’s MK2 Retro Electric Motorcycle for kids hit a new $199 low , and the DEWALT 15A 8-1/4-inch Compact Portable Jobsite Table Saw saw a $100 price cut, with even more waiting down below. We’ve also got all of last week’s sales and deals rounded up together in our latest Electrified Weekly edition at the bottom of the page. Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing de",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/EcoFlow-Greenworks-GoTrax-DEWALT-GDs-FI.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/21/ecoflow-delta-3-max-power-station/",
-      "published": "Mon, 21 Dec 2026 19:00:00 +0000",
-      "title_th": "EcoFlow DELTA 3 Max power station + 2x modular solar panels $1,229, Greenworks snow shovels/blowers 25% off, more",
-      "summary_th": "EcoFlow is leading this week’s kickstart of Green Deals with a new 48-hour flash sale lineup that is seeing up to $1,834 savings on four units, including the 2,048Wh DELTA 3 Max Power Station with 2x 125W modular solar panels at $1,229 , and others from $209. We also collected a number of Greenworks 24V to 80V snow shovel and blower kits at 25% off , while GoTrax’s MK2 Retro Electric Motorcycle for kids hit a new $199 low , and the DEWALT 15A 8-1/4-inch Compact Portable Jobsite Table Saw saw a $100 price cut, with even more waiting down below. We’ve also got all of last week’s sales and deals rounded up together in our latest Electrified Weekly edition at the bottom of the page. Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing de"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "BMW’s cheapest electric SUV is getting an overhaul with more range and a high-tech interior",
-      "summary_en": "BMW is preparing to rework its smallest electric SUV from the ground up, bringing new batteries for more range, 800V charging, and a redesigned interior packed with its latest tech. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/10/BMW-new-iX1-spotted.jpeg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/21/bmws-cheapest-electric-suv-overhaul-more-range-high-tech-interior/",
-      "published": "Mon, 21 Dec 2026 18:14:50 +0000",
-      "title_th": "BMW’s cheapest electric SUV is getting an overhaul with more range and a high-tech interior",
-      "summary_th": "BMW is preparing to rework its smallest electric SUV from the ground up, bringing new batteries for more range, 800V charging, and a redesigned interior packed with its latest tech. more…"
     }
   ],
   "indices": [
@@ -664,12 +664,22 @@
       "symbol": "DELTA.BK",
       "name": "Delta Electronics",
       "market": "TH",
-      "price": 180.5,
-      "change": 7.0,
-      "change_pct": 4.03
+      "price": 179.0,
+      "change": -1.5,
+      "change_pct": -0.83
     }
   ],
   "reviews": [
+    {
+      "channel": "MKBHD",
+      "country": "US",
+      "title_en": "Santa IS Real",
+      "video_id": "_9Jn2j6tcO0",
+      "link": "https://www.youtube.com/shorts/_9Jn2j6tcO0",
+      "thumbnail": "https://i4.ytimg.com/vi/_9Jn2j6tcO0/hqdefault.jpg",
+      "published": "2026-12-21T22:27:23+00:00",
+      "title_th": "Santa IS Real"
+    },
     {
       "channel": "MKBHD",
       "country": "US",
@@ -691,104 +701,34 @@
       "title_th": "Smartphone Awards 2026!"
     },
     {
-      "channel": "MKBHD",
-      "country": "US",
-      "title_en": "10Gbps!",
-      "video_id": "E-LHnS-93Do",
-      "link": "https://www.youtube.com/shorts/E-LHnS-93Do",
-      "thumbnail": "https://i2.ytimg.com/vi/E-LHnS-93Do/hqdefault.jpg",
-      "published": "2026-12-09T19:40:07+00:00",
-      "title_th": "10Gbps!"
-    },
-    {
-      "channel": "Unbox Therapy",
-      "country": "US",
-      "title_en": "How much can Meta Muse do?",
-      "video_id": "5um211saCjk",
-      "link": "https://www.youtube.com/shorts/5um211saCjk",
-      "thumbnail": "https://i2.ytimg.com/vi/5um211saCjk/hqdefault.jpg",
-      "published": "2026-12-17T19:17:41+00:00",
-      "title_th": "How much can Meta Muse do?"
-    },
-    {
-      "channel": "Unbox Therapy",
-      "country": "US",
-      "title_en": "These Headphones Cost WHAT?",
-      "video_id": "rZKmI639usU",
-      "link": "https://www.youtube.com/shorts/rZKmI639usU",
-      "thumbnail": "https://i3.ytimg.com/vi/rZKmI639usU/hqdefault.jpg",
-      "published": "2026-12-15T20:27:07+00:00",
-      "title_th": "These Headphones Cost WHAT?"
-    },
-    {
-      "channel": "Unbox Therapy",
-      "country": "US",
-      "title_en": "How Much Can Meta Muse Do?",
-      "video_id": "zjmjdE7r5So",
-      "link": "https://www.youtube.com/watch?v=zjmjdE7r5So",
-      "thumbnail": "https://i3.ytimg.com/vi/zjmjdE7r5So/hqdefault.jpg",
-      "published": "2026-12-14T17:14:13+00:00",
-      "title_th": "How Much Can Meta Muse Do?"
+      "channel": "Beartai",
+      "country": "TH",
+      "title_en": "โทร LINE แล้วปลายสายไม่ได้ยิน เกิดจากอะไร ?",
+      "video_id": "XflXc27s3YM",
+      "link": "https://www.youtube.com/shorts/XflXc27s3YM",
+      "thumbnail": "https://i1.ytimg.com/vi/XflXc27s3YM/hqdefault.jpg",
+      "published": "2026-12-22T04:00:09+00:00",
+      "title_th": "โทร LINE แล้วปลายสายไม่ได้ยิน เกิดจากอะไร ?"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "ซื้อคอนโดปล่อยเช่า เหนื่อยกว่าที่คิด",
-      "video_id": "LV_I0fWU5Bk",
-      "link": "https://www.youtube.com/shorts/LV_I0fWU5Bk",
-      "thumbnail": "https://i1.ytimg.com/vi/LV_I0fWU5Bk/hqdefault.jpg",
-      "published": "2026-12-21T14:00:14+00:00",
-      "title_th": "ซื้อคอนโดปล่อยเช่า เหนื่อยกว่าที่คิด"
+      "title_en": "เราต้องเสียอะไรไป เพื่อให้ AI เติบโต ?",
+      "video_id": "gEuNA-tIUr0",
+      "link": "https://www.youtube.com/watch?v=gEuNA-tIUr0",
+      "thumbnail": "https://i4.ytimg.com/vi/gEuNA-tIUr0/hqdefault.jpg",
+      "published": "2026-12-22T02:00:25+00:00",
+      "title_th": "เราต้องเสียอะไรไป เพื่อให้ AI เติบโต ?"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "ทุนมนุษย์ |  วรรณสิงห์ ประเสริฐกุล",
-      "video_id": "j8Lp_OdbpQk",
-      "link": "https://www.youtube.com/watch?v=j8Lp_OdbpQk",
-      "thumbnail": "https://i3.ytimg.com/vi/j8Lp_OdbpQk/hqdefault.jpg",
-      "published": "2026-12-21T13:00:23+00:00",
-      "title_th": "ทุนมนุษย์ |  วรรณสิงห์ ประเสริฐกุล"
-    },
-    {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "เน็ตนอกเริ่ม 17 บาท ! พร้อมแชร์วิธีรับ OTP เบอร์ไทยฟรี ไม่เสียค่าโรมมิ่ง #HSimGo #eSIM #btbeartai",
-      "video_id": "I4lZ9vZ1KQU",
-      "link": "https://www.youtube.com/shorts/I4lZ9vZ1KQU",
-      "thumbnail": "https://i2.ytimg.com/vi/I4lZ9vZ1KQU/hqdefault.jpg",
-      "published": "2026-12-21T10:00:01+00:00",
-      "title_th": "เน็ตนอกเริ่ม 17 บาท ! พร้อมแชร์วิธีรับ OTP เบอร์ไทยฟรี ไม่เสียค่าโรมมิ่ง #HSimGo #eSIM #btbeartai"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "มือถือ 3000 บาทที่เหมือนคุ้ม.. รีวิว MEIZU Mblue 22 Pro #MEIZU #mBlue",
-      "video_id": "Jz-u03JHXwc",
-      "link": "https://www.youtube.com/shorts/Jz-u03JHXwc",
-      "thumbnail": "https://i3.ytimg.com/vi/Jz-u03JHXwc/hqdefault.jpg",
-      "published": "2026-12-21T12:39:39+00:00",
-      "title_th": "มือถือ 3000 บาทที่เหมือนคุ้ม.. รีวิว MEIZU Mblue 22 Pro #MEIZU #mBlue"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "Apple Intelligence ภาษาไทย เจอแน่ iOS 27.4/ ชิปฝีมือคนไทย Organoid 65nm/ Xiaomi 18 มาแล้ว",
-      "video_id": "Du9vEOzdWgs",
-      "link": "https://www.youtube.com/watch?v=Du9vEOzdWgs",
-      "thumbnail": "https://i1.ytimg.com/vi/Du9vEOzdWgs/hqdefault.jpg",
-      "published": "2026-12-19T13:00:16+00:00",
-      "title_th": "Apple Intelligence ภาษาไทย เจอแน่ iOS 27.4/ ชิปฝีมือคนไทย Organoid 65nm/ Xiaomi 18 มาแล้ว"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "แท็บเล็ตเกมมิ่งตัวจริง ดูที่ตรงไหน? Lenovo Legion Tab Gen 5 #Snapdragon #8EliteGen5 #แท็บเล็ตเกมมิ่ง",
-      "video_id": "jEOwo3N6h2A",
-      "link": "https://www.youtube.com/shorts/jEOwo3N6h2A",
-      "thumbnail": "https://i3.ytimg.com/vi/jEOwo3N6h2A/hqdefault.jpg",
-      "published": "2026-12-19T11:00:04+00:00",
-      "title_th": "แท็บเล็ตเกมมิ่งตัวจริง ดูที่ตรงไหน? Lenovo Legion Tab Gen 5 #Snapdragon #8EliteGen5 #แท็บเล็ตเกมมิ่ง"
+      "title_en": "ตึกที่ Honda อยากให้ปลอดภัยที่สุดในโลก กำลังโดนทุบ | ผ่าออฟฟิศ EP14 #Honda #ผ่าออฟฟิศ",
+      "video_id": "0-m4AHLVefk",
+      "link": "https://www.youtube.com/shorts/0-m4AHLVefk",
+      "thumbnail": "https://i1.ytimg.com/vi/0-m4AHLVefk/hqdefault.jpg",
+      "published": "2026-12-22T01:45:06+00:00",
+      "title_th": "ตึกที่ Honda อยากให้ปลอดภัยที่สุดในโลก กำลังโดนทุบ | ผ่าออฟฟิศ EP14 #Honda #ผ่าออฟฟิศ"
     }
   ]
 }
