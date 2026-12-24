@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:17:45.887479+00:00",
+  "generated_at": "2026-12-24T22:44:16.265975+00:00",
   "count": 50,
   "articles": [
     {
@@ -54,13 +54,25 @@
       "source": "TechCrunch",
       "flag": "US",
       "category": "gadget",
-      "title_en": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-      "summary_en": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "title_en": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "summary_en": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
       "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
       "published": "Thu, 24 Dec 2026 13:45:26 +0000",
-      "title_th": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-      "summary_th": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings."
+      "title_th": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "summary_th": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings."
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "gadget",
+      "title_en": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary_en": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "published": "2026-12-24T13:00:00-05:00",
+      "title_th": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary_th": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]"
     },
     {
       "source": "The Verge",
@@ -109,18 +121,6 @@
       "published": "2026-12-24T07:00:00-05:00",
       "title_th": "The night sky is not your server farm",
       "summary_th": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "software",
-      "title_en": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "summary_en": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&strip=all&crop=6%2C10.988783655458%2C94%2C73.822367063059&w=1200",
-      "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "published": "2026-12-24T06:27:03-05:00",
-      "title_th": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "summary_th": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall […]"
     },
     {
       "source": "Ars Technica",
@@ -305,6 +305,18 @@
     {
       "source": "Engadget",
       "flag": "US",
+      "category": "ev",
+      "title_en": "4 new Tesla models making their debut in 2027",
+      "summary_en": "What does Tesla have in store for 2027? Minor tweaks, a new model variant, a brand-new car and a final farewell to one of the most divisive vehicles ever.",
+      "image": "https://www.engadget.com/img/gallery/4-new-tesla-models-making-their-debut-in-2027/l-intro-1798086239.jpg",
+      "link": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+      "published": "Thu, 24 Dec 2026 21:00:00 +0000",
+      "title_th": "4 new Tesla models making their debut in 2027",
+      "summary_th": "What does Tesla have in store for 2027? Minor tweaks, a new model variant, a brand-new car and a final farewell to one of the most divisive vehicles ever."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
       "category": "chip",
       "title_en": "Singapore plans charges against Megaspeed",
       "summary_en": "Singaporean authorities have been investigating the company at the center of the NVIDIA scandal since 2025.",
@@ -349,18 +361,6 @@
       "published": "Thu, 24 Dec 2026 13:00:00 +0000",
       "title_th": "Tech's biggest losers of 2026",
       "summary_th": "From rising prices to crumbling infrastructure, here's what missed the mark in 2026."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
-      "summary_en": "A Dutch court has told Meta to stop selling its smart glasses in the Netherlands, claiming they lacked \"sufficiently effective safeguards to protect the privacy of others.\"",
-      "image": "https://www.engadget.com/img/gallery/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/l-intro-1798116179.jpg",
-      "link": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
-      "published": "Thu, 24 Dec 2026 12:44:45 +0000",
-      "title_th": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
-      "summary_th": "A Dutch court has told Meta to stop selling its smart glasses in the Netherlands, claiming they lacked \"sufficiently effective safeguards to protect the privacy of others.\""
     },
     {
       "source": "IEEE Spectrum",
@@ -426,61 +426,61 @@
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
-      "title_en": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
-      "summary_en": "The privacy -based backlash against smart glasses continues, with one European country imposing an immediate ban on the sale of Meta glasses , and other countries likely to follow. With growing concerns about privacy abuses, it now seems near-certain that Apple Glasses will not have the ability to expose either photos or videos to users, with cameras used only for AI purposes … more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/apple-glasses-02.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/",
-      "published": "Thu, 24 Dec 2026 13:22:14 +0000",
-      "title_th": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
-      "summary_th": "The privacy -based backlash against smart glasses continues, with one European country imposing an immediate ban on the sale of Meta glasses , and other countries likely to follow. With growing concerns about privacy abuses, it now seems near-certain that Apple Glasses will not have the ability to expose either photos or videos to users, with cameras used only for AI purposes … more…"
+      "title_en": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
+      "summary_en": "Around this time last year, I bought a pair of smart plugs that work with Apple Home. A year later, I’ve bought three more of the same ones. They’re easily one of the simplest and most affordable ways to make ordinary lamps or other accessories part of your smart home. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/home-ios-27-app-icon.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/",
+      "published": "Thu, 24 Dec 2026 21:52:13 +0000",
+      "title_th": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
+      "summary_th": "Around this time last year, I bought a pair of smart plugs that work with Apple Home. A year later, I’ve bought three more of the same ones. They’re easily one of the simplest and most affordable ways to make ordinary lamps or other accessories part of your smart home. more…"
     },
     {
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
-      "title_en": "Our best look yet at the minimalist iPhone 18 and 18e designs",
-      "summary_en": "We got a look at some dummy units of the iPhone 18 and iPhone 18e last week, and one of the key differences is the lack of a camera plateau. A leaker has now posted a photo of some far higher quality dummy models, and I really love the minimalist design … more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/iphone-17-black.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/",
-      "published": "Thu, 24 Dec 2026 12:53:40 +0000",
-      "title_th": "Our best look yet at the minimalist iPhone 18 and 18e designs",
-      "summary_th": "We got a look at some dummy units of the iPhone 18 and iPhone 18e last week, and one of the key differences is the lack of a camera plateau. A leaker has now posted a photo of some far higher quality dummy models, and I really love the minimalist design … more…"
+      "title_en": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
+      "summary_en": "Ever take a photo on your iPhone and reach for your iPad or Mac to edit it, only to discover that it hasn’t synced to iCloud yet? iOS 27 introduces a solution that’s especially useful around the holidays when we’re all capturing memories. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/ios-27-photos-app-icon-fi-purple.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/",
+      "published": "Thu, 24 Dec 2026 21:04:38 +0000",
+      "title_th": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
+      "summary_th": "Ever take a photo on your iPhone and reach for your iPad or Mac to edit it, only to discover that it hasn’t synced to iCloud yet? iOS 27 introduces a solution that’s especially useful around the holidays when we’re all capturing memories. more…"
     },
     {
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
-      "title_en": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
-      "summary_en": "Bloomberg’s Mark Gurman yesterday said there has been “a spec reduction” for next year’s 20th anniversary iPhone . This echoed a somewhat confusing report back in August that suggested Apple had cancelled plans for the long-expected “single slab of glass” design. I expressed my own view back then on what that likely really means, and I’m wondering how much this even matters … more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-01.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter/",
-      "published": "Thu, 24 Dec 2026 12:32:38 +0000",
-      "title_th": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
-      "summary_th": "Bloomberg’s Mark Gurman yesterday said there has been “a spec reduction” for next year’s 20th anniversary iPhone . This echoed a somewhat confusing report back in August that suggested Apple had cancelled plans for the long-expected “single slab of glass” design. I expressed my own view back then on what that likely really means, and I’m wondering how much this even matters … more…"
+      "title_en": "Two Apple TV fireplace apps to make your home feel a little more festive",
+      "summary_en": "One of my favorite things about the Apple TV 4K around Christmas is turning the biggest screen in the house into a fireplace. Judging by the App Store charts on Christmas Eve, I’m not alone. Fireplace apps are among the most popular paid downloads on Apple TV right now. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-tv-4k-4th-gen-3.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps/",
+      "published": "Thu, 24 Dec 2026 20:41:10 +0000",
+      "title_th": "Two Apple TV fireplace apps to make your home feel a little more festive",
+      "summary_th": "One of my favorite things about the Apple TV 4K around Christmas is turning the biggest screen in the house into a fireplace. Judging by the App Store charts on Christmas Eve, I’m not alone. Fireplace apps are among the most popular paid downloads on Apple TV right now. more…"
     },
     {
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
-      "title_en": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
-      "summary_en": "OpenAI has announced that its ChatGPT app and Codex tools will drop official support for Intel-based Macs next month. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/chatgpt-red.webp?resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
-      "published": "Wed, 23 Dec 2026 22:26:32 +0000",
-      "title_th": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
-      "summary_th": "OpenAI has announced that its ChatGPT app and Codex tools will drop official support for Intel-based Macs next month. Here are the details. more…"
+      "title_en": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
+      "summary_en": "After canceling Palm Royale and deciding not to move forward with a second season of Dope Thief earlier this year, Apple TV has reportedly pulled the plug on nine more shows. Here’s the full list. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/10/apple-tv-02.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/",
+      "published": "Thu, 24 Dec 2026 19:29:29 +0000",
+      "title_th": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
+      "summary_th": "After canceling Palm Royale and deciding not to move forward with a second season of Dope Thief earlier this year, Apple TV has reportedly pulled the plug on nine more shows. Here’s the full list. more…"
     },
     {
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
-      "title_en": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
-      "summary_en": "Apple TV had a stellar 2026, with its series and movies winning nearly 300 awards. That included the Broadway adaptation of Schmigadoon! winning a Tony in June, finally landing Apple TV an EGOT status. Here’s every Emmy, Grammy, Oscar, and Tony the platform took home this year. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-tv-new-logo-large.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/23/heres-every-emmy-grammy-oscar-and-tony-apple-tv-won-in-2026/",
-      "published": "Wed, 23 Dec 2026 21:18:04 +0000",
-      "title_th": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
-      "summary_th": "Apple TV had a stellar 2026, with its series and movies winning nearly 300 awards. That included the Broadway adaptation of Schmigadoon! winning a Tony in June, finally landing Apple TV an EGOT status. Here’s every Emmy, Grammy, Oscar, and Tony the platform took home this year. more…"
+      "title_en": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
+      "summary_en": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ( $309, reg. $399 ). The emphasis this time is on sticking with your fitness goals throughout the year. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-watchos-27-2-music.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
+      "published": "Thu, 24 Dec 2026 18:08:37 +0000",
+      "title_th": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
+      "summary_th": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ( $309, reg. $399 ). The emphasis this time is on sticking with your fitness goals throughout the year. more…"
     },
     {
       "source": "9to5Google",
@@ -546,6 +546,18 @@
       "source": "Electrek",
       "flag": "",
       "category": "ev",
+      "title_en": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
+      "summary_en": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/02/Hyundai-IONIQ-1-EV-back.jpeg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
+      "published": "Thu, 24 Dec 2026 18:40:01 +0000",
+      "title_th": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
+      "summary_th": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
       "title_en": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
       "summary_en": "Toyota’s quirky, egg-shaped minivan could be getting a second life, and this time, it might be going electric. Is Toyota...",
       "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-electric-minivan-Previa.jpg?quality=82&strip=all&resize=1200,628",
@@ -589,18 +601,6 @@
       "published": "Thu, 24 Dec 2026 00:48:52 +0000",
       "title_th": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
       "summary_th": "Somewhere, a guy in Pit Vipers is recording a Facebook video from the front seat of his pickup claiming that Chinese EVs are inherently unsafe. Unfortunately for him, of the nineteen Chinese models tested, all nineteen aced the brutally demanding Euro NCAP safety tests. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Sweden has a clever way to get more solar power when the sun is low",
-      "summary_en": "Sweden is about to put a solar tracking system to the test that’s designed to make the most of the sun when it’s low in the sky – and let the wind do the work when it gets blustery. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/assets_MS2053217_000001_A-Vajatrack-installation-completed-Summer-2026-in-Vallentuna-Sweden.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/23/sweden-has-a-clever-way-to-get-more-solar-power-when-the-sun-is-low/",
-      "published": "Wed, 23 Dec 2026 22:52:34 +0000",
-      "title_th": "Sweden has a clever way to get more solar power when the sun is low",
-      "summary_th": "Sweden is about to put a solar tracking system to the test that’s designed to make the most of the sun when it’s low in the sky – and let the wind do the work when it gets blustery. more…"
     }
   ],
   "indices": [
@@ -664,9 +664,9 @@
       "symbol": "DELTA.BK",
       "name": "Delta Electronics",
       "market": "TH",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "price": 183.5,
+      "change": 5.0,
+      "change_pct": 2.8
     }
   ],
   "reviews": [
