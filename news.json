@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-24T22:44:16.265975+00:00",
+  "generated_at": "2026-12-25T03:49:36.077009+00:00",
   "count": 50,
   "articles": [
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "startup",
+      "title_en": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary_en": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published": "Thu, 24 Dec 2026 22:32:42 +0000",
+      "title_th": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary_th": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+    },
     {
       "source": "TechCrunch",
       "flag": "US",
@@ -49,18 +61,6 @@
       "published": "Thu, 24 Dec 2026 15:00:00 +0000",
       "title_th": "Popular to-do app Things now works with ChatGPT and Claude",
       "summary_th": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
-    },
-    {
-      "source": "TechCrunch",
-      "flag": "US",
-      "category": "gadget",
-      "title_en": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "summary_en": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
-      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "published": "Thu, 24 Dec 2026 13:45:26 +0000",
-      "title_th": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "summary_th": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings."
     },
     {
       "source": "The Verge",
@@ -426,6 +426,18 @@
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
+      "title_en": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
+      "summary_en": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components that will enable the bezel-free design. The leak comes amid a wave of recent reports about Apple’s plans for the iPhone in 2027. 9to5Mac is supported by Sony : The Sony ULT FIELD 1 portable speaker delivers powerful bass, room-filling sound, and up to 12 hours of battery life. It’s currently over 50% off. Shop now! more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-apple-fifth-avenue-store-iphone-launch.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
+      "published": "Fri, 25 Dec 2026 01:33:46 +0000",
+      "title_th": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
+      "summary_th": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components that will enable the bezel-free design. The leak comes amid a wave of recent reports about Apple’s plans for the iPhone in 2027. 9to5Mac is supported by Sony : The Sony ULT FIELD 1 portable speaker delivers powerful bass, room-filling sound, and up to 12 hours of battery life. It’s currently over 50% off. Shop now! more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
       "title_en": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
       "summary_en": "Around this time last year, I bought a pair of smart plugs that work with Apple Home. A year later, I’ve bought three more of the same ones. They’re easily one of the simplest and most affordable ways to make ordinary lamps or other accessories part of your smart home. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/home-ios-27-app-icon.jpg?quality=82&strip=all&resize=1200,628",
@@ -471,16 +483,28 @@
       "summary_th": "After canceling Palm Royale and deciding not to move forward with a second season of Dope Thief earlier this year, Apple TV has reportedly pulled the plug on nine more shows. Here’s the full list. more…"
     },
     {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
       "category": "gadget",
-      "title_en": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
-      "summary_en": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ( $309, reg. $399 ). The emphasis this time is on sticking with your fitness goals throughout the year. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-watchos-27-2-music.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
-      "published": "Thu, 24 Dec 2026 18:08:37 +0000",
-      "title_th": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
-      "summary_th": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ( $309, reg. $399 ). The emphasis this time is on sticking with your fitness goals throughout the year. more…"
+      "title_en": "What new Google Messages features are rolling out [December 2026]",
+      "summary_en": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current state of Messages. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Messages-gradient-icon-cover.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/24/new-google-messages-features/",
+      "published": "Fri, 25 Dec 2026 01:15:00 +0000",
+      "title_th": "What new Google Messages features are rolling out [December 2026]",
+      "summary_th": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current state of Messages. more…"
+    },
+    {
+      "source": "9to5Google",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Google Antigravity resets Gemini quota as holiday surprise",
+      "summary_en": "As a holiday surprise for users, Google on Christmas Eve reset the Gemini quota in Antigravity. Given that...",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-holiday-reset.webp?resize=1200,628",
+      "link": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+      "published": "Fri, 25 Dec 2026 00:28:54 +0000",
+      "title_th": "Google Antigravity resets Gemini quota as holiday surprise",
+      "summary_th": "As a holiday surprise for users, Google on Christmas Eve reset the Gemini quota in Antigravity. Given that..."
     },
     {
       "source": "9to5Google",
@@ -519,28 +543,16 @@
       "summary_th": "The MA2 wireless Android Auto adapter was released within the last few months, and Amazon currently has it discounted by over 15%. more…"
     },
     {
-      "source": "9to5Google",
+      "source": "Electrek",
       "flag": "",
-      "category": "gadget",
-      "title_en": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
-      "summary_en": "Google’s Pixel Launcher is a clean experience, but whether you just want more from it or want to use it on another device, Lawnchair has been the go-to option in the Android community and, today, the developers are announcing a major new update. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/lawnchair-launcher-16.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/23/lawnchair-16-launcher-update/",
-      "published": "Wed, 23 Dec 2026 19:15:00 +0000",
-      "title_th": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
-      "summary_th": "Google’s Pixel Launcher is a clean experience, but whether you just want more from it or want to use it on another device, Lawnchair has been the go-to option in the Android community and, today, the developers are announcing a major new update. more…"
-    },
-    {
-      "source": "9to5Google",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "YouTube Music rolling out fullscreen cover art, Library pinning",
-      "summary_en": "Following the split view Now Playing redesign on Android, YouTube Music is rolling out fullscreen cover art and Library pinning. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2023/03/youtube-music-logo-circle-1.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
-      "published": "Wed, 23 Dec 2026 18:08:15 +0000",
-      "title_th": "YouTube Music rolling out fullscreen cover art, Library pinning",
-      "summary_th": "Following the split view Now Playing redesign on Android, YouTube Music is rolling out fullscreen cover art and Library pinning. more…"
+      "category": "ev",
+      "title_en": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
+      "summary_en": "If your parents have ever called to tell you the power’s out and then promptly gotten off the phone to save their battery, then they gave you a pretty good clue about what to give them for Christmas. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/CTC1.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
+      "published": "Thu, 24 Dec 2026 23:00:00 +0000",
+      "title_th": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
+      "summary_th": "If your parents have ever called to tell you the power’s out and then promptly gotten off the phone to save their battery, then they gave you a pretty good clue about what to give them for Christmas. more…"
     },
     {
       "source": "Electrek",
@@ -589,18 +601,6 @@
       "published": "Thu, 24 Dec 2026 14:46:54 +0000",
       "title_th": "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
       "summary_th": "Nissan just took the wraps off its next-generation Skyline, and with its turbocharged six-cylinder engine, manual transmission, and rear-wheel drive, it is everything the JDM gatekeepers could ever ask for . Despite what a deep dive into my past lives might tell you, though, I am not a GT-R purist. I want an electric Nissan halo car – but I agree that it shouldn’t be a GT-R. It should be a Z. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
-      "summary_en": "Somewhere, a guy in Pit Vipers is recording a Facebook video from the front seat of his pickup claiming that Chinese EVs are inherently unsafe. Unfortunately for him, of the nineteen Chinese models tested, all nineteen aced the brutally demanding Euro NCAP safety tests. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/china_NCAP.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/",
-      "published": "Thu, 24 Dec 2026 00:48:52 +0000",
-      "title_th": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
-      "summary_th": "Somewhere, a guy in Pit Vipers is recording a Facebook video from the front seat of his pickup claiming that Chinese EVs are inherently unsafe. Unfortunately for him, of the nineteen Chinese models tested, all nineteen aced the brutally demanding Euro NCAP safety tests. more…"
     }
   ],
   "indices": [
@@ -664,131 +664,10 @@
       "symbol": "DELTA.BK",
       "name": "Delta Electronics",
       "market": "TH",
-      "price": 183.5,
-      "change": 5.0,
-      "change_pct": 2.8
+      "price": 189.0,
+      "change": 5.5,
+      "change_pct": 3.0
     }
   ],
-  "reviews": [
-    {
-      "channel": "MKBHD",
-      "country": "US",
-      "title_en": "OnePlus 16 Review But I Respect Your Time",
-      "video_id": "UuPoIBXOttw",
-      "link": "https://www.youtube.com/watch?v=UuPoIBXOttw",
-      "thumbnail": "https://i2.ytimg.com/vi/UuPoIBXOttw/hqdefault.jpg",
-      "published": "2026-12-23T21:05:39+00:00",
-      "title_th": "OnePlus 16 Review But I Respect Your Time"
-    },
-    {
-      "channel": "MKBHD",
-      "country": "US",
-      "title_en": "Santa IS Real",
-      "video_id": "_9Jn2j6tcO0",
-      "link": "https://www.youtube.com/shorts/_9Jn2j6tcO0",
-      "thumbnail": "https://i4.ytimg.com/vi/_9Jn2j6tcO0/hqdefault.jpg",
-      "published": "2026-12-21T22:27:23+00:00",
-      "title_th": "Santa IS Real"
-    },
-    {
-      "channel": "MKBHD",
-      "country": "US",
-      "title_en": "I'm Sorry for Starting This",
-      "video_id": "565uU9YEP18",
-      "link": "https://www.youtube.com/watch?v=565uU9YEP18",
-      "thumbnail": "https://i2.ytimg.com/vi/565uU9YEP18/hqdefault.jpg",
-      "published": "2026-12-19T02:11:29+00:00",
-      "title_th": "I'm Sorry for Starting This"
-    },
-    {
-      "channel": "Unbox Therapy",
-      "country": "US",
-      "title_en": "How much can Meta Muse do?",
-      "video_id": "5um211saCjk",
-      "link": "https://www.youtube.com/shorts/5um211saCjk",
-      "thumbnail": "https://i2.ytimg.com/vi/5um211saCjk/hqdefault.jpg",
-      "published": "2026-12-17T19:17:41+00:00",
-      "title_th": "How much can Meta Muse do?"
-    },
-    {
-      "channel": "Unbox Therapy",
-      "country": "US",
-      "title_en": "These Headphones Cost WHAT?",
-      "video_id": "rZKmI639usU",
-      "link": "https://www.youtube.com/shorts/rZKmI639usU",
-      "thumbnail": "https://i3.ytimg.com/vi/rZKmI639usU/hqdefault.jpg",
-      "published": "2026-12-15T20:27:07+00:00",
-      "title_th": "These Headphones Cost WHAT?"
-    },
-    {
-      "channel": "Unbox Therapy",
-      "country": "US",
-      "title_en": "How Much Can Meta Muse Do?",
-      "video_id": "zjmjdE7r5So",
-      "link": "https://www.youtube.com/watch?v=zjmjdE7r5So",
-      "thumbnail": "https://i3.ytimg.com/vi/zjmjdE7r5So/hqdefault.jpg",
-      "published": "2026-12-14T17:14:13+00:00",
-      "title_th": "How Much Can Meta Muse Do?"
-    },
-    {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "ฝรั่งถาม ตุ๊กตุ๊กไทย มีไว้ทำไม ?",
-      "video_id": "QgeLMLgKFwg",
-      "link": "https://www.youtube.com/shorts/QgeLMLgKFwg",
-      "thumbnail": "https://i2.ytimg.com/vi/QgeLMLgKFwg/hqdefault.jpg",
-      "published": "2026-12-24T14:00:15+00:00",
-      "title_th": "ฝรั่งถาม ตุ๊กตุ๊กไทย มีไว้ทำไม ?"
-    },
-    {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "ตัวถัง Porsche ลอยข้ามถนน ตั้งแต่ยังไม่มีล้อ | ผ่าออฟฟิศ EP15 #porsche  #ผ่าออฟฟิศ",
-      "video_id": "ivIxdlY_Two",
-      "link": "https://www.youtube.com/shorts/ivIxdlY_Two",
-      "thumbnail": "https://i2.ytimg.com/vi/ivIxdlY_Two/hqdefault.jpg",
-      "published": "2026-12-24T12:00:12+00:00",
-      "title_th": "ตัวถัง Porsche ลอยข้ามถนน ตั้งแต่ยังไม่มีล้อ | ผ่าออฟฟิศ EP15 #porsche  #ผ่าออฟฟิศ"
-    },
-    {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "top5 อันดับแฮ็กเสียหายที่สุดปี 2026 อันดับ 1 หายไปกว่า 2 แสนล้านบาท #แฮ็กเกอร์ #binance",
-      "video_id": "WEzzXKwOJUs",
-      "link": "https://www.youtube.com/shorts/WEzzXKwOJUs",
-      "thumbnail": "https://i4.ytimg.com/vi/WEzzXKwOJUs/hqdefault.jpg",
-      "published": "2026-12-24T10:00:03+00:00",
-      "title_th": "top5 อันดับแฮ็กเสียหายที่สุดปี 2026 อันดับ 1 หายไปกว่า 2 แสนล้านบาท #แฮ็กเกอร์ #binance"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "ลองหูฟังใหม่ Samsung Galaxy Buds On",
-      "video_id": "zcuWpI0BSv8",
-      "link": "https://www.youtube.com/watch?v=zcuWpI0BSv8",
-      "thumbnail": "https://i3.ytimg.com/vi/zcuWpI0BSv8/hqdefault.jpg",
-      "published": "2026-12-24T12:30:07+00:00",
-      "title_th": "ลองหูฟังใหม่ Samsung Galaxy Buds On"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "รีวิว Lenovo Yoga Tab Gen 2 แท็บเล็ตที่ทำออกมาได้ดีเกินคาด",
-      "video_id": "L25MF-78XgQ",
-      "link": "https://www.youtube.com/watch?v=L25MF-78XgQ",
-      "thumbnail": "https://i1.ytimg.com/vi/L25MF-78XgQ/hqdefault.jpg",
-      "published": "2026-12-23T12:30:12+00:00",
-      "title_th": "รีวิว Lenovo Yoga Tab Gen 2 แท็บเล็ตที่ทำออกมาได้ดีเกินคาด"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "รีวิว HP OmniBook 3 โน้ตบุ๊ก Snapdragon C งบไม่ถึง 2 หมื่น แบตอึด มี Office ให้ คุ้มไหม ?",
-      "video_id": "75KnZWI7uWo",
-      "link": "https://www.youtube.com/watch?v=75KnZWI7uWo",
-      "thumbnail": "https://i4.ytimg.com/vi/75KnZWI7uWo/hqdefault.jpg",
-      "published": "2026-12-22T12:30:33+00:00",
-      "title_th": "รีวิว HP OmniBook 3 โน้ตบุ๊ก Snapdragon C งบไม่ถึง 2 หมื่น แบตอึด มี Office ให้ คุ้มไหม ?"
-    }
-  ]
+  "reviews": []
 }
