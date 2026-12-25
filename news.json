@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:02:20.790807+00:00",
+  "generated_at": "2026-12-25T20:37:31.850449+00:00",
   "count": 50,
   "articles": [
     {
@@ -66,6 +66,18 @@
       "source": "The Verge",
       "flag": "US",
       "category": "software",
+      "title_en": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "summary_en": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "published": "2026-12-25T08:00:00-05:00",
+      "title_th": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "summary_th": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "software",
       "title_en": "Volkswagen is the canary in China’s automotive coal mine",
       "summary_en": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
@@ -109,18 +121,6 @@
       "published": "2026-12-24T08:00:00-05:00",
       "title_th": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
       "summary_th": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "software",
-      "title_en": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "summary_en": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "published": "2026-12-24T07:34:55-05:00",
-      "title_th": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "summary_th": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]"
     },
     {
       "source": "Ars Technica",
@@ -305,6 +305,42 @@
     {
       "source": "Engadget",
       "flag": "US",
+      "category": "gadget",
+      "title_en": "Here's how much AppleCare cost in 2020 vs. 2026",
+      "summary_en": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.",
+      "image": "https://www.engadget.com/img/gallery/heres-how-much-applecare-cost-in-2020-vs-2026/l-intro-1797103241.jpg",
+      "link": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
+      "published": "Fri, 25 Dec 2026 17:45:00 +0000",
+      "title_th": "Here's how much AppleCare cost in 2020 vs. 2026",
+      "summary_th": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "gadget",
+      "title_en": "Common reasons your iPhone battery can drain while charging",
+      "summary_en": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.",
+      "image": "https://www.engadget.com/img/gallery/common-reasons-your-iphone-battery-can-drain-while-charging/l-intro-1797967332.jpg",
+      "link": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
+      "published": "Fri, 25 Dec 2026 15:45:00 +0000",
+      "title_th": "Common reasons your iPhone battery can drain while charging",
+      "summary_th": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "5 ways Apple's accessibility features have updated with iOS 27",
+      "summary_en": "Apple was already strong when it came to accessibility features that make life easier for persons with disabilities. iOS 27 is using AI to supercharge it.",
+      "image": "https://www.engadget.com/img/gallery/5-ways-apples-accessibility-features-have-updated-with-ios-27/l-intro-1797282668.jpg",
+      "link": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+      "published": "Fri, 25 Dec 2026 13:15:00 +0000",
+      "title_th": "5 ways Apple's accessibility features have updated with iOS 27",
+      "summary_th": "Apple was already strong when it came to accessibility features that make life easier for persons with disabilities. iOS 27 is using AI to supercharge it."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
       "category": "ev",
       "title_en": "4 new Tesla models making their debut in 2027",
       "summary_en": "What does Tesla have in store for 2027? Minor tweaks, a new model variant, a brand-new car and a final farewell to one of the most divisive vehicles ever.",
@@ -325,42 +361,6 @@
       "published": "Thu, 24 Dec 2026 16:13:19 +0000",
       "title_th": "Singapore plans charges against Megaspeed",
       "summary_th": "Singaporean authorities have been investigating the company at the center of the NVIDIA scandal since 2025."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "gadget",
-      "title_en": "Samsung's new mobile chief says he will put existing Galaxy users first",
-      "summary_en": "As he takes over from TM Roh, the newly appointed Won-Joon Choi says he wants to get people excited about upgrading their phones again.",
-      "image": "https://www.engadget.com/img/gallery/samsungs-new-mobile-chief-says-he-will-put-existing-galaxy-users-first/l-intro-1798064086.jpg",
-      "link": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
-      "published": "Thu, 24 Dec 2026 15:45:00 +0000",
-      "title_th": "Samsung's new mobile chief says he will put existing Galaxy users first",
-      "summary_th": "As he takes over from TM Roh, the newly appointed Won-Joon Choi says he wants to get people excited about upgrading their phones again."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "The popular tablets that are losing software support in 2027",
-      "summary_en": "A new year means a new batch of tablets that will stop receiving OS and security updates. If you have one of these, it might be time to upgrade.",
-      "image": "https://www.engadget.com/img/gallery/the-popular-tablets-that-are-losing-software-support-in-2027/l-intro-1798082618.jpg",
-      "link": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/",
-      "published": "Thu, 24 Dec 2026 13:15:00 +0000",
-      "title_th": "The popular tablets that are losing software support in 2027",
-      "summary_th": "A new year means a new batch of tablets that will stop receiving OS and security updates. If you have one of these, it might be time to upgrade."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "Tech's biggest losers of 2026",
-      "summary_en": "From rising prices to crumbling infrastructure, here's what missed the mark in 2026.",
-      "image": "https://www.engadget.com/img/gallery/techs-biggest-losers-of-2026/l-intro-1798053816.jpg",
-      "link": "https://www.engadget.com/2355840/techs-biggest-losers-of-2026/",
-      "published": "Thu, 24 Dec 2026 13:00:00 +0000",
-      "title_th": "Tech's biggest losers of 2026",
-      "summary_th": "From rising prices to crumbling infrastructure, here's what missed the mark in 2026."
     },
     {
       "source": "IEEE Spectrum",
@@ -426,6 +426,18 @@
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
+      "title_en": "What’s new with the Carv digital ski coach and how it’s making me better",
+      "summary_en": "I’ve been using Carv , the digital ski coach with this season’s new Stelvio update, for over 30 days on the mountain. Here’s how I’ve used it to improve my skiing, boost my fun, and connect more with friends – plus what I’d like to see in future updates. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/carv-review-ski-coach.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/",
+      "published": "Fri, 25 Dec 2026 14:29:45 +0000",
+      "title_th": "What’s new with the Carv digital ski coach and how it’s making me better",
+      "summary_th": "I’ve been using Carv , the digital ski coach with this season’s new Stelvio update, for over 30 days on the mountain. Here’s how I’ve used it to improve my skiing, boost my fun, and connect more with friends – plus what I’d like to see in future updates. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
       "title_en": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
       "summary_en": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components that will enable the bezel-free design. The leak comes amid a wave of recent reports about Apple’s plans for the iPhone in 2027. 9to5Mac is supported by Sony : The Sony ULT FIELD 1 portable speaker delivers powerful bass, room-filling sound, and up to 12 hours of battery life. It’s currently over 50% off. Shop now! more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-apple-fifth-avenue-store-iphone-launch.jpg?quality=82&strip=all&resize=1200,628",
@@ -471,16 +483,40 @@
       "summary_th": "One of my favorite things about the Apple TV 4K around Christmas is turning the biggest screen in the house into a fireplace. Judging by the App Store charts on Christmas Eve, I’m not alone. Fireplace apps are among the most popular paid downloads on Apple TV right now. more…"
     },
     {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
       "category": "gadget",
-      "title_en": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
-      "summary_en": "After canceling Palm Royale and deciding not to move forward with a second season of Dope Thief earlier this year, Apple TV has reportedly pulled the plug on nine more shows. Here’s the full list. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/10/apple-tv-02.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/",
-      "published": "Thu, 24 Dec 2026 19:29:29 +0000",
-      "title_th": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
-      "summary_th": "After canceling Palm Royale and deciding not to move forward with a second season of Dope Thief earlier this year, Apple TV has reportedly pulled the plug on nine more shows. Here’s the full list. more…"
+      "title_en": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
+      "summary_en": "The YouTube app is now on Android Auto, giving drivers a chance to catch up on videos through their car’s display and speakers when the vehicle is parked. Support is limited, though, but a clever little workaround enables support in more cars. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/youtube-android-auto-6.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/",
+      "published": "Fri, 25 Dec 2026 16:30:00 +0000",
+      "title_th": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
+      "summary_th": "The YouTube app is now on Android Auto, giving drivers a chance to catch up on videos through their car’s display and speakers when the vehicle is parked. Support is limited, though, but a clever little workaround enables support in more cars. more…"
+    },
+    {
+      "source": "9to5Google",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]",
+      "summary_en": "As a little holiday treat today, Google has shared wallpapers that show off the internals of every Google Pixel generation to date. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/pixel-11-blueprint-wallpaper.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/",
+      "published": "Fri, 25 Dec 2026 15:40:00 +0000",
+      "title_th": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]",
+      "summary_th": "As a little holiday treat today, Google has shared wallpapers that show off the internals of every Google Pixel generation to date. more…"
+    },
+    {
+      "source": "9to5Google",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "You install or try these apps on your new Android smartphone",
+      "summary_en": "Just got a new Android smartphone for the holidays? If it’s your first one, it could be a little intimidating, so to get you started, here are a few apps you should immediately install or set up on a new Android device. Alternatively, if you’re not already using these apps, it might be time to give them a shot! more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2023/10/Pixel-8-Pro-App-drawer-12.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/25/android-apps-new-smartphone/",
+      "published": "Fri, 25 Dec 2026 13:29:57 +0000",
+      "title_th": "You install or try these apps on your new Android smartphone",
+      "summary_th": "Just got a new Android smartphone for the holidays? If it’s your first one, it could be a little intimidating, so to get you started, here are a few apps you should immediately install or set up on a new Android device. Alternatively, if you’re not already using these apps, it might be time to give them a shot! more…"
     },
     {
       "source": "9to5Google",
@@ -507,40 +543,16 @@
       "summary_th": "As a holiday surprise for users, Google on Christmas Eve reset the Gemini quota in Antigravity. Given that..."
     },
     {
-      "source": "9to5Google",
+      "source": "Electrek",
       "flag": "",
-      "category": "gadget",
-      "title_en": "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
-      "summary_en": "Pebble, the revival of one of the most beloved smartwatches, has announced some major updates to close out 2026, including some long-awaited features. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/01/pebble-time-2-7.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/24/pebble-smartwatch-major-update/",
-      "published": "Thu, 24 Dec 2026 17:40:00 +0000",
-      "title_th": "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
-      "summary_th": "Pebble, the revival of one of the most beloved smartwatches, has announced some major updates to close out 2026, including some long-awaited features. more…"
-    },
-    {
-      "source": "9to5Google",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Nothing officially teases cheaper Phone (4c), says it ‘won’t be for everyone’",
-      "summary_en": "Following a leak , Nothing has officially teased its budget-focused Phone (4c), acknowledging this isn’t a device “for everyone.” more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/nothing-phone-4c-teaser.jpeg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/24/nothing-phone-4c-official-teaser-date/",
-      "published": "Thu, 24 Dec 2026 15:45:00 +0000",
-      "title_th": "Nothing officially teases cheaper Phone (4c), says it ‘won’t be for everyone’",
-      "summary_th": "Following a leak , Nothing has officially teased its budget-focused Phone (4c), acknowledging this isn’t a device “for everyone.” more…"
-    },
-    {
-      "source": "9to5Google",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Motorola’s recently released MA2 wireless Android Auto adapter is already discounted",
-      "summary_en": "The MA2 wireless Android Auto adapter was released within the last few months, and Amazon currently has it discounted by over 15%. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/motorola-ma2-4.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/23/motorola-ma2-wireless-android-auto-discount/",
-      "published": "Wed, 23 Dec 2026 19:40:09 +0000",
-      "title_th": "Motorola’s recently released MA2 wireless Android Auto adapter is already discounted",
-      "summary_th": "The MA2 wireless Android Auto adapter was released within the last few months, and Amazon currently has it discounted by over 15%. more…"
+      "category": "ev",
+      "title_en": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
+      "summary_en": "Here on Electrek ’s Wheel-E podcast, we discuss the most popular news stories from the world of electric bikes and other nontraditional electric vehicles. This time, that includes a wrap-up of the most popular stories of the year, such as new e-bike laws, Juiced’s Nomadix e-moto launch, a five-year update on Micah’s Chinese electric mini-truck, Honda’s electric mopeds, and more. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2022/05/wheel-e-podcast.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/",
+      "published": "Fri, 25 Dec 2026 13:58:51 +0000",
+      "title_th": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
+      "summary_th": "Here on Electrek ’s Wheel-E podcast, we discuss the most popular news stories from the world of electric bikes and other nontraditional electric vehicles. This time, that includes a wrap-up of the most popular stories of the year, such as new e-bike laws, Juiced’s Nomadix e-moto launch, a five-year update on Micah’s Chinese electric mini-truck, Honda’s electric mopeds, and more. more…"
     },
     {
       "source": "Electrek",
@@ -589,18 +601,6 @@
       "published": "Thu, 24 Dec 2026 15:24:48 +0000",
       "title_th": "Juiced Scrambler Mini review: This is THE e-bike I’d actually recommend for your teenager",
       "summary_th": "There are a lot of e-bikes out there that teenagers would love to get their hands on. The problem is that many of those are also e-bikes that parents would probably rather their teenagers not get their hands on. The Juiced Scrambler Mini feels like it was designed to bridge that gap. This e-bike has the cool moped-style look and surprisingly punchy performance that young riders want, but it also gives parents an important tool to keep that performance under control. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
-      "summary_en": "Nissan just took the wraps off its next-generation Skyline, and with its turbocharged six-cylinder engine, manual transmission, and rear-wheel drive, it is everything the JDM gatekeepers could ever ask for . Despite what a deep dive into my past lives might tell you, though, I am not a GT-R purist. I want an electric Nissan halo car – but I agree that it shouldn’t be a GT-R. It should be a Z. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/electric_Z_car.png?resize=1200,628",
-      "link": "https://electrek.co/2026/12/24/all-i-want-for-christmas-is-a-real-electric-sports-car-and-nissan-should-build-it/",
-      "published": "Thu, 24 Dec 2026 14:46:54 +0000",
-      "title_th": "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
-      "summary_th": "Nissan just took the wraps off its next-generation Skyline, and with its turbocharged six-cylinder engine, manual transmission, and rear-wheel drive, it is everything the JDM gatekeepers could ever ask for . Despite what a deep dive into my past lives might tell you, though, I am not a GT-R purist. I want an electric Nissan halo car – but I agree that it shouldn’t be a GT-R. It should be a Z. more…"
     }
   ],
   "indices": [
@@ -664,9 +664,9 @@
       "symbol": "DELTA.BK",
       "name": "Delta Electronics",
       "market": "TH",
-      "price": 190.0,
-      "change": 6.5,
-      "change_pct": 3.54
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN
     }
   ],
   "reviews": [
@@ -703,6 +703,16 @@
     {
       "channel": "Unbox Therapy",
       "country": "US",
+      "title_en": "Hey Google, What am I looking at Now?",
+      "video_id": "elawpcA8qKE",
+      "link": "https://www.youtube.com/shorts/elawpcA8qKE",
+      "thumbnail": "https://i2.ytimg.com/vi/elawpcA8qKE/hqdefault.jpg",
+      "published": "2026-12-25T19:18:23+00:00",
+      "title_th": "Hey Google, What am I looking at Now?"
+    },
+    {
+      "channel": "Unbox Therapy",
+      "country": "US",
       "title_en": "How much can Meta Muse do?",
       "video_id": "5um211saCjk",
       "link": "https://www.youtube.com/shorts/5um211saCjk",
@@ -721,14 +731,14 @@
       "title_th": "These Headphones Cost WHAT?"
     },
     {
-      "channel": "Unbox Therapy",
-      "country": "US",
-      "title_en": "How Much Can Meta Muse Do?",
-      "video_id": "zjmjdE7r5So",
-      "link": "https://www.youtube.com/watch?v=zjmjdE7r5So",
-      "thumbnail": "https://i3.ytimg.com/vi/zjmjdE7r5So/hqdefault.jpg",
-      "published": "2026-12-14T17:14:13+00:00",
-      "title_th": "How Much Can Meta Muse Do?"
+      "channel": "Beartai",
+      "country": "TH",
+      "title_en": "ให้มือถือลูก แค่ปีเดียว เหมือนเสียลูกไป",
+      "video_id": "F_-RHF32jQ4",
+      "link": "https://www.youtube.com/shorts/F_-RHF32jQ4",
+      "thumbnail": "https://i3.ytimg.com/vi/F_-RHF32jQ4/hqdefault.jpg",
+      "published": "2026-12-25T14:00:06+00:00",
+      "title_th": "ให้มือถือลูก แค่ปีเดียว เหมือนเสียลูกไป"
     },
     {
       "channel": "Beartai",
@@ -751,14 +761,14 @@
       "title_th": "อย่ากลัวลูกพลาด ให้กลัวลูกไม่เคยพลาด"
     },
     {
-      "channel": "Beartai",
+      "channel": "Droidsans",
       "country": "TH",
-      "title_en": "ชิซึกะ แปลว่าเงียบ ญี่ปุ่นไม่ต้องด่า แค่ปรายตามอง",
-      "video_id": "EKxbE7nTvt4",
-      "link": "https://www.youtube.com/shorts/EKxbE7nTvt4",
-      "thumbnail": "https://i2.ytimg.com/vi/EKxbE7nTvt4/hqdefault.jpg",
-      "published": "2026-12-25T06:00:01+00:00",
-      "title_th": "ชิซึกะ แปลว่าเงียบ ญี่ปุ่นไม่ต้องด่า แค่ปรายตามอง"
+      "title_en": "5,000 บาทที่ยังให้มาครบ TECNO Spark 50 5G ความจุเยอะ ชิปแรง รองรับ 5G #Tecno #Spark50",
+      "video_id": "cxKLulg9QN8",
+      "link": "https://www.youtube.com/shorts/cxKLulg9QN8",
+      "thumbnail": "https://i4.ytimg.com/vi/cxKLulg9QN8/hqdefault.jpg",
+      "published": "2026-12-25T13:00:36+00:00",
+      "title_th": "5,000 บาทที่ยังให้มาครบ TECNO Spark 50 5G ความจุเยอะ ชิปแรง รองรับ 5G #Tecno #Spark50"
     },
     {
       "channel": "Droidsans",
@@ -779,16 +789,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/zcuWpI0BSv8/hqdefault.jpg",
       "published": "2026-12-24T12:30:07+00:00",
       "title_th": "ลองหูฟังใหม่ Samsung Galaxy Buds On"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "รีวิว Lenovo Yoga Tab Gen 2 แท็บเล็ตที่ทำออกมาได้ดีเกินคาด",
-      "video_id": "L25MF-78XgQ",
-      "link": "https://www.youtube.com/watch?v=L25MF-78XgQ",
-      "thumbnail": "https://i1.ytimg.com/vi/L25MF-78XgQ/hqdefault.jpg",
-      "published": "2026-12-23T12:30:12+00:00",
-      "title_th": "รีวิว Lenovo Yoga Tab Gen 2 แท็บเล็ตที่ทำออกมาได้ดีเกินคาด"
     }
   ]
 }
