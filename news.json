@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:49:36.077009+00:00",
+  "generated_at": "2026-12-25T13:02:20.790807+00:00",
   "count": 50,
   "articles": [
     {
@@ -65,6 +65,18 @@
     {
       "source": "The Verge",
       "flag": "US",
+      "category": "software",
+      "title_en": "Volkswagen is the canary in China’s automotive coal mine",
+      "summary_en": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+      "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "published": "2026-12-25T07:00:00-05:00",
+      "title_th": "Volkswagen is the canary in China’s automotive coal mine",
+      "summary_th": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
       "category": "gadget",
       "title_en": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "summary_en": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
@@ -109,18 +121,6 @@
       "published": "2026-12-24T07:34:55-05:00",
       "title_th": "Meta ordered to stop selling smart glasses in the Netherlands",
       "summary_th": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "software",
-      "title_en": "The night sky is not your server farm",
-      "summary_en": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "published": "2026-12-24T07:00:00-05:00",
-      "title_th": "The night sky is not your server farm",
-      "summary_th": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]"
     },
     {
       "source": "Ars Technica",
@@ -185,62 +185,74 @@
     {
       "source": "Wired",
       "flag": "US",
-      "category": "ai",
-      "title_en": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-      "summary_en": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
-      "image": "https://media.wired.com/photos/6a19b8c5ab5c174f58020ca3/master/pass/Best%20Prepaid%20Phone%20Plans%20052026%20closeup%20of%20hands%20using%20phone%20SOURCE%20Unsplash-Gilles%20Lambert.jpg",
-      "link": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
-      "published": "Thu, 24 Dec 2026 11:30:00 +0000",
-      "title_th": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-      "summary_th": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more."
+      "category": "gadget",
+      "title_en": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+      "summary_en": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
+      "image": "https://media.wired.com/photos/6b21c8a015c134591680d428/master/pass/02-display.jpg",
+      "link": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+      "published": "Fri, 25 Dec 2026 12:00:00 +0000",
+      "title_th": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+      "summary_th": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid."
     },
     {
       "source": "Wired",
       "flag": "US",
       "category": "review",
-      "title_en": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-      "summary_en": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
-      "image": "https://media.wired.com/photos/6b2b1915edb0dafcbefd56af/master/pass/Review--EcoFlow-Titan-5000-Plus-Whole-Home-Battery-Storage.jpg",
-      "link": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
-      "published": "Thu, 24 Dec 2026 11:02:00 +0000",
-      "title_th": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-      "summary_th": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?"
+      "title_en": "Element Roku TV Smart Projector Review: Simply Budget",
+      "summary_en": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+      "image": "https://media.wired.com/photos/6b2b210544802f3fb7dc989e/master/pass/Review--Element-Roku-TV-Smart-Projector.jpg",
+      "link": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+      "published": "Fri, 25 Dec 2026 11:15:00 +0000",
+      "title_th": "Element Roku TV Smart Projector Review: Simply Budget",
+      "summary_th": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use."
+    },
+    {
+      "source": "Wired",
+      "flag": "US",
+      "category": "gadget",
+      "title_en": "Folding Phones Finally Broke Through in 2026",
+      "summary_en": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+      "image": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/master/pass/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
+      "link": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+      "published": "Fri, 25 Dec 2026 11:00:00 +0000",
+      "title_th": "Folding Phones Finally Broke Through in 2026",
+      "summary_th": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost."
     },
     {
       "source": "Wired",
       "flag": "US",
       "category": "ai",
-      "title_en": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "summary_en": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-      "image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "published": "Thu, 24 Dec 2026 11:00:00 +0000",
-      "title_th": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "summary_th": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?"
+      "title_en": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+      "summary_en": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
+      "image": "https://media.wired.com/photos/6b230a3c5f2aae450956957b/master/pass/Doomscrolling%20hobbies%20final.jpg",
+      "link": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+      "published": "Fri, 25 Dec 2026 11:00:00 +0000",
+      "title_th": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+      "summary_th": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?"
     },
     {
       "source": "Wired",
+      "flag": "US",
+      "category": "gadget",
+      "title_en": "Everything to Look for When Buying a New Laptop Right Now",
+      "summary_en": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+      "image": "https://media.wired.com/photos/6b25ceb154df3c21f8f5c573/master/pass/IMG_3982.JPG",
+      "link": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
+      "published": "Fri, 25 Dec 2026 10:30:00 +0000",
+      "title_th": "Everything to Look for When Buying a New Laptop Right Now",
+      "summary_th": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you."
+    },
+    {
+      "source": "MIT Technology Review",
       "flag": "US",
       "category": "ai",
-      "title_en": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "summary_en": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-      "image": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-      "published": "Thu, 24 Dec 2026 11:00:00 +0000",
-      "title_th": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-      "summary_th": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger."
-    },
-    {
-      "source": "Wired",
-      "flag": "US",
-      "category": "review",
-      "title_en": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
-      "summary_en": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
-      "image": "https://media.wired.com/photos/6b237468b2bcb76748c43b63/master/pass/Review-KLH-Audio-Model-Four-Speakers-112026-top-art-SOURCE-KLH.jpg.jpg",
-      "link": "https://www.wired.com/review/klh-audio-model-four/",
-      "published": "Thu, 24 Dec 2026 10:45:00 +0000",
-      "title_th": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
-      "summary_th": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality."
+      "title_en": "Tiny trackers are unlocking the lives of insects",
+      "summary_en": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600",
+      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "published": "Fri, 25 Dec 2026 10:00:00 +0000",
+      "title_th": "Tiny trackers are unlocking the lives of insects",
+      "summary_th": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…"
     },
     {
       "source": "MIT Technology Review",
@@ -289,18 +301,6 @@
       "published": "Wed, 23 Dec 2026 17:00:00 +0000",
       "title_th": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
       "summary_th": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…"
-    },
-    {
-      "source": "MIT Technology Review",
-      "flag": "US",
-      "category": "ai",
-      "title_en": "The Download: Science’s existential AI crisis and the right to know",
-      "summary_en": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-2a-thumb.jpg?resize=1200,600",
-      "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "published": "Wed, 23 Dec 2026 13:10:00 +0000",
-      "title_th": "The Download: Science’s existential AI crisis and the right to know",
-      "summary_th": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…"
     },
     {
       "source": "Engadget",
@@ -664,10 +664,131 @@
       "symbol": "DELTA.BK",
       "name": "Delta Electronics",
       "market": "TH",
-      "price": 189.0,
-      "change": 5.5,
-      "change_pct": 3.0
+      "price": 190.0,
+      "change": 6.5,
+      "change_pct": 3.54
     }
   ],
-  "reviews": []
+  "reviews": [
+    {
+      "channel": "MKBHD",
+      "country": "US",
+      "title_en": "OnePlus 16 Review But I Respect Your Time",
+      "video_id": "UuPoIBXOttw",
+      "link": "https://www.youtube.com/watch?v=UuPoIBXOttw",
+      "thumbnail": "https://i2.ytimg.com/vi/UuPoIBXOttw/hqdefault.jpg",
+      "published": "2026-12-23T21:05:39+00:00",
+      "title_th": "OnePlus 16 Review But I Respect Your Time"
+    },
+    {
+      "channel": "MKBHD",
+      "country": "US",
+      "title_en": "Santa IS Real",
+      "video_id": "_9Jn2j6tcO0",
+      "link": "https://www.youtube.com/shorts/_9Jn2j6tcO0",
+      "thumbnail": "https://i4.ytimg.com/vi/_9Jn2j6tcO0/hqdefault.jpg",
+      "published": "2026-12-21T22:27:23+00:00",
+      "title_th": "Santa IS Real"
+    },
+    {
+      "channel": "MKBHD",
+      "country": "US",
+      "title_en": "I'm Sorry for Starting This",
+      "video_id": "565uU9YEP18",
+      "link": "https://www.youtube.com/watch?v=565uU9YEP18",
+      "thumbnail": "https://i2.ytimg.com/vi/565uU9YEP18/hqdefault.jpg",
+      "published": "2026-12-19T02:11:29+00:00",
+      "title_th": "I'm Sorry for Starting This"
+    },
+    {
+      "channel": "Unbox Therapy",
+      "country": "US",
+      "title_en": "How much can Meta Muse do?",
+      "video_id": "5um211saCjk",
+      "link": "https://www.youtube.com/shorts/5um211saCjk",
+      "thumbnail": "https://i2.ytimg.com/vi/5um211saCjk/hqdefault.jpg",
+      "published": "2026-12-17T19:17:41+00:00",
+      "title_th": "How much can Meta Muse do?"
+    },
+    {
+      "channel": "Unbox Therapy",
+      "country": "US",
+      "title_en": "These Headphones Cost WHAT?",
+      "video_id": "rZKmI639usU",
+      "link": "https://www.youtube.com/shorts/rZKmI639usU",
+      "thumbnail": "https://i3.ytimg.com/vi/rZKmI639usU/hqdefault.jpg",
+      "published": "2026-12-15T20:27:07+00:00",
+      "title_th": "These Headphones Cost WHAT?"
+    },
+    {
+      "channel": "Unbox Therapy",
+      "country": "US",
+      "title_en": "How Much Can Meta Muse Do?",
+      "video_id": "zjmjdE7r5So",
+      "link": "https://www.youtube.com/watch?v=zjmjdE7r5So",
+      "thumbnail": "https://i3.ytimg.com/vi/zjmjdE7r5So/hqdefault.jpg",
+      "published": "2026-12-14T17:14:13+00:00",
+      "title_th": "How Much Can Meta Muse Do?"
+    },
+    {
+      "channel": "Beartai",
+      "country": "TH",
+      "title_en": "สนทนา ภาษาภาษี | Go with The Four",
+      "video_id": "YqsqT3u3BuM",
+      "link": "https://www.youtube.com/watch?v=YqsqT3u3BuM",
+      "thumbnail": "https://i2.ytimg.com/vi/YqsqT3u3BuM/hqdefault.jpg",
+      "published": "2026-12-25T11:00:33+00:00",
+      "title_th": "สนทนา ภาษาภาษี | Go with The Four"
+    },
+    {
+      "channel": "Beartai",
+      "country": "TH",
+      "title_en": "อย่ากลัวลูกพลาด ให้กลัวลูกไม่เคยพลาด",
+      "video_id": "26kprFl0dKk",
+      "link": "https://www.youtube.com/shorts/26kprFl0dKk",
+      "thumbnail": "https://i3.ytimg.com/vi/26kprFl0dKk/hqdefault.jpg",
+      "published": "2026-12-25T08:00:06+00:00",
+      "title_th": "อย่ากลัวลูกพลาด ให้กลัวลูกไม่เคยพลาด"
+    },
+    {
+      "channel": "Beartai",
+      "country": "TH",
+      "title_en": "ชิซึกะ แปลว่าเงียบ ญี่ปุ่นไม่ต้องด่า แค่ปรายตามอง",
+      "video_id": "EKxbE7nTvt4",
+      "link": "https://www.youtube.com/shorts/EKxbE7nTvt4",
+      "thumbnail": "https://i2.ytimg.com/vi/EKxbE7nTvt4/hqdefault.jpg",
+      "published": "2026-12-25T06:00:01+00:00",
+      "title_th": "ชิซึกะ แปลว่าเงียบ ญี่ปุ่นไม่ต้องด่า แค่ปรายตามอง"
+    },
+    {
+      "channel": "Droidsans",
+      "country": "TH",
+      "title_en": "ต่างกันพันเดียว เลือก Insta360 Luna Ultra หรือ DJI Osmo Pocket 4P",
+      "video_id": "sATVljh9qo8",
+      "link": "https://www.youtube.com/watch?v=sATVljh9qo8",
+      "thumbnail": "https://i4.ytimg.com/vi/sATVljh9qo8/hqdefault.jpg",
+      "published": "2026-12-25T12:30:33+00:00",
+      "title_th": "ต่างกันพันเดียว เลือก Insta360 Luna Ultra หรือ DJI Osmo Pocket 4P"
+    },
+    {
+      "channel": "Droidsans",
+      "country": "TH",
+      "title_en": "ลองหูฟังใหม่ Samsung Galaxy Buds On",
+      "video_id": "zcuWpI0BSv8",
+      "link": "https://www.youtube.com/watch?v=zcuWpI0BSv8",
+      "thumbnail": "https://i3.ytimg.com/vi/zcuWpI0BSv8/hqdefault.jpg",
+      "published": "2026-12-24T12:30:07+00:00",
+      "title_th": "ลองหูฟังใหม่ Samsung Galaxy Buds On"
+    },
+    {
+      "channel": "Droidsans",
+      "country": "TH",
+      "title_en": "รีวิว Lenovo Yoga Tab Gen 2 แท็บเล็ตที่ทำออกมาได้ดีเกินคาด",
+      "video_id": "L25MF-78XgQ",
+      "link": "https://www.youtube.com/watch?v=L25MF-78XgQ",
+      "thumbnail": "https://i1.ytimg.com/vi/L25MF-78XgQ/hqdefault.jpg",
+      "published": "2026-12-23T12:30:12+00:00",
+      "title_th": "รีวิว Lenovo Yoga Tab Gen 2 แท็บเล็ตที่ทำออกมาได้ดีเกินคาด"
+    }
+  ]
 }
