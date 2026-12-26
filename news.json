@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-26T17:19:58.150113+00:00",
+  "generated_at": "2026-12-26T21:26:59.532091+00:00",
   "count": 50,
   "articles": [
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "startup",
+      "title_en": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary_en": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published": "Sat, 26 Dec 2026 18:25:12 +0000",
+      "title_th": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary_th": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+    },
     {
       "source": "TechCrunch",
       "flag": "US",
@@ -49,18 +61,6 @@
       "published": "Thu, 24 Dec 2026 22:32:42 +0000",
       "title_th": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "summary_th": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
-    },
-    {
-      "source": "TechCrunch",
-      "flag": "US",
-      "category": "startup",
-      "title_en": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "summary_en": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Maven-sensor-on-dog-.png?w=1140",
-      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "published": "Thu, 24 Dec 2026 16:38:02 +0000",
-      "title_th": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "summary_th": "Maven Pet turns your pet's collar into a Fitbit with a chatbot."
     },
     {
       "source": "The Verge",
@@ -222,18 +222,6 @@
       "source": "Wired",
       "flag": "US",
       "category": "ai",
-      "title_en": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "summary_en": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
-      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "published": "Sat, 26 Dec 2026 10:30:00 +0000",
-      "title_th": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "summary_th": "Level up your AI interactions, even if you’re not on a paid Gemini plan."
-    },
-    {
-      "source": "Wired",
-      "flag": "US",
-      "category": "ai",
       "title_en": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
       "summary_en": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
       "image": "https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg",
@@ -241,6 +229,18 @@
       "published": "Sat, 26 Dec 2026 10:30:00 +0000",
       "title_th": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
       "summary_th": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier."
+    },
+    {
+      "source": "Wired",
+      "flag": "US",
+      "category": "ai",
+      "title_en": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "summary_en": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "published": "Sat, 26 Dec 2026 10:30:00 +0000",
+      "title_th": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "summary_th": "Level up your AI interactions, even if you’re not on a paid Gemini plan."
     },
     {
       "source": "MIT Technology Review",
@@ -305,62 +305,62 @@
     {
       "source": "Engadget",
       "flag": "US",
-      "category": "chip",
-      "title_en": "The meaning of the briefcase icon on your Android phone",
-      "summary_en": "An Android Work Profile separates your work and personal data on one phone. Learn how it works, how to set one up on a personal device and how to remove it.",
-      "image": "https://www.engadget.com/img/gallery/the-meaning-of-the-briefcase-icon-on-your-android-phone/l-intro-1796920399.jpg",
-      "link": "https://www.engadget.com/2342221/briefcase-icon-on-android-phone-meaning/",
-      "published": "Sat, 26 Dec 2026 16:45:00 +0000",
-      "title_th": "The meaning of the briefcase icon on your Android phone",
-      "summary_th": "An Android Work Profile separates your work and personal data on one phone. Learn how it works, how to set one up on a personal device and how to remove it."
+      "category": "gadget",
+      "title_en": "How Fitbits Have Changed From 2009 Vs 2026",
+      "summary_en": "Since launching in 2009, Fitbit devices have become increasingly more advanced, providing users with new and more effective ways to track activity and vitals.",
+      "image": "https://www.engadget.com/img/gallery/how-fitbits-have-changed-from-2009-vs-2026/l-intro-1796835968.jpg",
+      "link": "https://www.engadget.com/2352880/how-fitbit-changed-2007-vs-2026/",
+      "published": "Sat, 26 Dec 2026 21:00:00 +0000",
+      "title_th": "How Fitbits Have Changed From 2009 Vs 2026",
+      "summary_th": "Since launching in 2009, Fitbit devices have become increasingly more advanced, providing users with new and more effective ways to track activity and vitals."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "Your Wear OS smartwatch can use your phone to save battery when finding your location",
-      "summary_en": "A new Google Play Services release changes how Wear OS handles outdoor tracking. See who benefits most, what you give up and how to check that you have it.",
-      "image": "https://www.engadget.com/img/gallery/your-wear-os-smartwatch-can-use-your-phone-to-save-battery-when-finding-your-location/l-intro-1797513042.jpg",
-      "link": "https://www.engadget.com/2352582/wear-os-watches-save-battery-using-phone-gps/",
-      "published": "Sat, 26 Dec 2026 16:15:00 +0000",
-      "title_th": "Your Wear OS smartwatch can use your phone to save battery when finding your location",
-      "summary_th": "A new Google Play Services release changes how Wear OS handles outdoor tracking. See who benefits most, what you give up and how to check that you have it."
+      "title_en": "The 5 coolest new iOS 27 features that came out in 2026",
+      "summary_en": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best.",
+      "image": "https://www.engadget.com/img/gallery/the-5-coolest-new-ios-27-features-that-came-out-in-2026/l-intro-1797587564.jpg",
+      "link": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
+      "published": "Sat, 26 Dec 2026 20:30:00 +0000",
+      "title_th": "The 5 coolest new iOS 27 features that came out in 2026",
+      "summary_th": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "gadget",
-      "title_en": "Using ChatGPT in CarPlay is great, but there are some limitations",
-      "summary_en": "Free to use and ready on recent iPhones, ChatGPT is one of the more interesting apps to hit your car's screen. Here's what the experience is really like.",
-      "image": "https://www.engadget.com/img/gallery/using-chatgpt-in-carplay-is-great-but-there-are-some-limitations/l-intro-1797518154.jpg",
-      "link": "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/",
-      "published": "Sat, 26 Dec 2026 16:00:00 +0000",
-      "title_th": "Using ChatGPT in CarPlay is great, but there are some limitations",
-      "summary_th": "Free to use and ready on recent iPhones, ChatGPT is one of the more interesting apps to hit your car's screen. Here's what the experience is really like."
+      "title_en": "These older iPad models are less likely to update in 2027",
+      "summary_en": "Some older iPads may be on the chopping block this fall. Find out whether yours made the at-risk list and what to do if Apple cuts it loose.",
+      "image": "https://www.engadget.com/img/gallery/these-older-ipad-models-are-less-likely-to-update-in-2027/l-intro-1797621496.jpg",
+      "link": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
+      "published": "Sat, 26 Dec 2026 20:15:00 +0000",
+      "title_th": "These older iPad models are less likely to update in 2027",
+      "summary_th": "Some older iPads may be on the chopping block this fall. Find out whether yours made the at-risk list and what to do if Apple cuts it loose."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "7 types of home appliances you can power with a 3000 watt-hour solar generator",
-      "summary_en": "3,000Wh solar generators aren't the highest-capacity units on the market, but they're still more than enough to power many of your home appliances.",
-      "image": "https://www.engadget.com/img/gallery/8-types-of-home-appliances-you-can-power-with-a-3000-watt-hour-solar-generator/l-intro-1797827794.jpg",
-      "link": "https://www.engadget.com/2352519/home-appliances-can-power-with-3000-wh-solar-generator/",
-      "published": "Sat, 26 Dec 2026 14:15:00 +0000",
-      "title_th": "7 types of home appliances you can power with a 3000 watt-hour solar generator",
-      "summary_th": "3,000Wh solar generators aren't the highest-capacity units on the market, but they're still more than enough to power many of your home appliances."
+      "title_en": "The risks of using old lithium-ion batteries you should know about",
+      "summary_en": "Batteries don't last forever.",
+      "image": "https://www.engadget.com/img/gallery/the-risks-of-using-old-lithium-ion-batteries-you-should-know-about/l-intro-1797701858.jpg",
+      "link": "https://www.engadget.com/2352666/using-old-lithium-ion-battery-risks/",
+      "published": "Sat, 26 Dec 2026 19:45:00 +0000",
+      "title_th": "The risks of using old lithium-ion batteries you should know about",
+      "summary_th": "Batteries don't last forever."
     },
     {
       "source": "Engadget",
       "flag": "US",
-      "category": "gadget",
-      "title_en": "Think twice before letting your phone or laptop batteries fully discharge",
-      "summary_en": "If you run your device battery down to zero, it can wear out faster, but a few settings and habits can help it last longer.",
-      "image": "https://www.engadget.com/img/gallery/think-twice-before-letting-your-phone-or-laptop-batteries-fully-discharge/l-intro-1797844109.jpg",
-      "link": "https://www.engadget.com/2352512/avoid-fully-discharging-phone-laptop-battery/",
-      "published": "Sat, 26 Dec 2026 14:00:00 +0000",
-      "title_th": "Think twice before letting your phone or laptop batteries fully discharge",
-      "summary_th": "If you run your device battery down to zero, it can wear out faster, but a few settings and habits can help it last longer."
+      "category": "chip",
+      "title_en": "5 Safari alternatives for those looking to ditch Apple's web browser",
+      "summary_en": "If Safari isn't cutting it for your Mac browsing, give one of these other options a try that succeeds where it falls a bit short.",
+      "image": "https://www.engadget.com/img/gallery/5-safari-alternatives-for-those-looking-to-ditch-apples-web-browser/l-intro-1797882552.jpg",
+      "link": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/",
+      "published": "Sat, 26 Dec 2026 19:15:00 +0000",
+      "title_th": "5 Safari alternatives for those looking to ditch Apple's web browser",
+      "summary_th": "If Safari isn't cutting it for your Mac browsing, give one of these other options a try that succeeds where it falls a bit short."
     },
     {
       "source": "IEEE Spectrum",
@@ -426,6 +426,30 @@
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
+      "title_en": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
+      "summary_en": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . If you actively use Safari, you’ll know that not every browser extension natively supports the browser. This is largely because an Apple Developer account costs $99/year when most browser extensions are free, so many developers simply don’t bother. Viaduct is an app that helps you bring Chrome extensions into Safari, and it works fairly well. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/20ab2c762d7bbda9721ced62570fc167587be321b89ba0badd5828b287258a34.png?resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/",
+      "published": "Sat, 26 Dec 2026 20:30:00 +0000",
+      "title_th": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
+      "summary_th": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . If you actively use Safari, you’ll know that not every browser extension natively supports the browser. This is largely because an Apple Developer account costs $99/year when most browser extensions are free, so many developers simply don’t bother. Viaduct is an app that helps you bring Chrome extensions into Safari, and it works fairly well. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
+      "summary_en": "Nearly four years ago at this point, there were plentiful rumors that Apple would be ditching the physical volume and power buttons on the iPhone 15 Pro, in favor of solid state haptic buttons. This project ultimately ended up being canned because of the complexity. However, quite some time has passed: is it possible Project Bongo makes a comeback with the 20th anniversary iPhone? more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-03.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
+      "published": "Sat, 26 Dec 2026 18:53:27 +0000",
+      "title_th": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
+      "summary_th": "Nearly four years ago at this point, there were plentiful rumors that Apple would be ditching the physical volume and power buttons on the iPhone 15 Pro, in favor of solid state haptic buttons. This project ultimately ended up being canned because of the complexity. However, quite some time has passed: is it possible Project Bongo makes a comeback with the 20th anniversary iPhone? more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
       "title_en": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
       "summary_en": "This fall, Apple released its first ever touchscreen MacBook Pro . The touchscreen itself received rather lukewarm reception, with some arguing that Apple didn’t do much to prove the value of a touch display on a laptop. Personally, I just think it’s a nice feature to have – even if it came after decades of Apple insisting it would never do it. Whether or not you’re a fan of touch, it’s now part of the MacBook lineup, meaning it’ll probably come to every other MacBook eventually. Mark Gurman reported in late October that “if all shakes out positively with this week’s MacBook Pro , you can imagine a not-too-distant future where every Mac with a screen is touch-friendly.” more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/macbook-pro-proled-xdr-touch-hand.jpg?quality=82&strip=all&resize=1200,628",
@@ -457,30 +481,6 @@
       "published": "Sat, 26 Dec 2026 03:14:29 +0000",
       "title_th": "What the App Store reveals about how people spent Christmas Day",
       "summary_th": "One of the more interesting things about the iPhone App Store charts on Christmas Day is how much you can learn about what people received for Christmas. A lot of consumer electronics these days require downloading an app just to get started. This year, the App Store also offers a pretty good indication of how families spent time together after opening presents. more…"
-    },
-    {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Walmart’s Apple Pay rollout is back on track for online shoppers",
-      "summary_en": "Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again when shopping online at Walmart, following its disappearance last month. The company also confirms plans to fully roll out support — making the disappearance just a blip. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-pay-walmart.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
-      "published": "Fri, 25 Dec 2026 22:28:40 +0000",
-      "title_th": "Walmart’s Apple Pay rollout is back on track for online shoppers",
-      "summary_th": "Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again when shopping online at Walmart, following its disappearance last month. The company also confirms plans to fully roll out support — making the disappearance just a blip. more…"
-    },
-    {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "What’s new with the Carv digital ski coach and how it’s making me better",
-      "summary_en": "I’ve been using Carv , the digital ski coach with this season’s new Stelvio update, for over 30 days on the mountain. Here’s how I’ve used it to improve my skiing, boost my fun, and connect more with friends – plus what I’d like to see in future updates. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/carv-review-ski-coach.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/",
-      "published": "Fri, 25 Dec 2026 14:29:45 +0000",
-      "title_th": "What’s new with the Carv digital ski coach and how it’s making me better",
-      "summary_th": "I’ve been using Carv , the digital ski coach with this season’s new Stelvio update, for over 30 days on the mountain. Here’s how I’ve used it to improve my skiing, boost my fun, and connect more with friends – plus what I’d like to see in future updates. more…"
     },
     {
       "source": "9to5Google",
