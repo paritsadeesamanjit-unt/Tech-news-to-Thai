@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-26T21:26:59.532091+00:00",
+  "generated_at": "2026-12-27T03:17:39.863288+00:00",
   "count": 50,
   "articles": [
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "startup",
+      "title_en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary_en": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published": "Sat, 26 Dec 2026 21:30:32 +0000",
+      "title_th": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary_th": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+    },
     {
       "source": "TechCrunch",
       "flag": "US",
@@ -49,18 +61,6 @@
       "published": "Fri, 25 Dec 2026 23:25:29 +0000",
       "title_th": "2026 was the year AI pace-quitting became a thing",
       "summary_th": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
-    },
-    {
-      "source": "TechCrunch",
-      "flag": "US",
-      "category": "startup",
-      "title_en": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary_en": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "published": "Thu, 24 Dec 2026 22:32:42 +0000",
-      "title_th": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary_th": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
     },
     {
       "source": "The Verge",
@@ -222,18 +222,6 @@
       "source": "Wired",
       "flag": "US",
       "category": "ai",
-      "title_en": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-      "summary_en": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
-      "image": "https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg",
-      "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
-      "published": "Sat, 26 Dec 2026 10:30:00 +0000",
-      "title_th": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-      "summary_th": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier."
-    },
-    {
-      "source": "Wired",
-      "flag": "US",
-      "category": "ai",
       "title_en": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "summary_en": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
       "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
@@ -241,6 +229,18 @@
       "published": "Sat, 26 Dec 2026 10:30:00 +0000",
       "title_th": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "summary_th": "Level up your AI interactions, even if you’re not on a paid Gemini plan."
+    },
+    {
+      "source": "Wired",
+      "flag": "US",
+      "category": "ai",
+      "title_en": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+      "summary_en": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
+      "image": "https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg",
+      "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+      "published": "Sat, 26 Dec 2026 10:30:00 +0000",
+      "title_th": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+      "summary_th": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier."
     },
     {
       "source": "MIT Technology Review",
@@ -305,62 +305,62 @@
     {
       "source": "Engadget",
       "flag": "US",
+      "category": "chip",
+      "title_en": "Don't waste your money by making the wrong PC upgrades",
+      "summary_en": "Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect.",
+      "image": "https://www.engadget.com/img/gallery/dont-waste-your-money-by-making-the-wrong-pc-upgrades/l-intro-1797616414.jpg",
+      "link": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
+      "published": "Sun, 27 Dec 2026 01:30:00 +0000",
+      "title_th": "Don't waste your money by making the wrong PC upgrades",
+      "summary_th": "Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "How to block apps from using mobile data on your Android phone",
+      "summary_en": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.",
+      "image": "https://www.engadget.com/img/gallery/how-to-block-apps-from-using-mobile-data-on-your-android-phone/l-intro-1797635585.jpg",
+      "link": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
+      "published": "Sun, 27 Dec 2026 01:00:00 +0000",
+      "title_th": "How to block apps from using mobile data on your Android phone",
+      "summary_th": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "10 devices that can be powered by an Ethernet cable",
+      "summary_en": "If there's no power outlet available in a spot of your home, using a Power over Ethernet device can be an easier solution.",
+      "image": "https://www.engadget.com/img/gallery/10-devices-that-can-be-powered-by-an-ethernet-cable/l-intro-1797278431.jpg",
+      "link": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
+      "published": "Sun, 27 Dec 2026 00:15:00 +0000",
+      "title_th": "10 devices that can be powered by an Ethernet cable",
+      "summary_th": "If there's no power outlet available in a spot of your home, using a Power over Ethernet device can be an easier solution."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
       "category": "gadget",
-      "title_en": "How Fitbits Have Changed From 2009 Vs 2026",
-      "summary_en": "Since launching in 2009, Fitbit devices have become increasingly more advanced, providing users with new and more effective ways to track activity and vitals.",
-      "image": "https://www.engadget.com/img/gallery/how-fitbits-have-changed-from-2009-vs-2026/l-intro-1796835968.jpg",
-      "link": "https://www.engadget.com/2352880/how-fitbit-changed-2007-vs-2026/",
-      "published": "Sat, 26 Dec 2026 21:00:00 +0000",
-      "title_th": "How Fitbits Have Changed From 2009 Vs 2026",
-      "summary_th": "Since launching in 2009, Fitbit devices have become increasingly more advanced, providing users with new and more effective ways to track activity and vitals."
+      "title_en": "The QR code iPhone and Android feature most people probably overlook",
+      "summary_en": "Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple.",
+      "image": "https://www.engadget.com/img/gallery/the-qr-code-iphone-and-android-feature-most-people-probably-overlook/l-intro-1797881989.jpg",
+      "link": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/",
+      "published": "Sat, 26 Dec 2026 23:30:00 +0000",
+      "title_th": "The QR code iPhone and Android feature most people probably overlook",
+      "summary_th": "Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "The 5 coolest new iOS 27 features that came out in 2026",
-      "summary_en": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best.",
-      "image": "https://www.engadget.com/img/gallery/the-5-coolest-new-ios-27-features-that-came-out-in-2026/l-intro-1797587564.jpg",
-      "link": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
-      "published": "Sat, 26 Dec 2026 20:30:00 +0000",
-      "title_th": "The 5 coolest new iOS 27 features that came out in 2026",
-      "summary_th": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "gadget",
-      "title_en": "These older iPad models are less likely to update in 2027",
-      "summary_en": "Some older iPads may be on the chopping block this fall. Find out whether yours made the at-risk list and what to do if Apple cuts it loose.",
-      "image": "https://www.engadget.com/img/gallery/these-older-ipad-models-are-less-likely-to-update-in-2027/l-intro-1797621496.jpg",
-      "link": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
-      "published": "Sat, 26 Dec 2026 20:15:00 +0000",
-      "title_th": "These older iPad models are less likely to update in 2027",
-      "summary_th": "Some older iPads may be on the chopping block this fall. Find out whether yours made the at-risk list and what to do if Apple cuts it loose."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "The risks of using old lithium-ion batteries you should know about",
-      "summary_en": "Batteries don't last forever.",
-      "image": "https://www.engadget.com/img/gallery/the-risks-of-using-old-lithium-ion-batteries-you-should-know-about/l-intro-1797701858.jpg",
-      "link": "https://www.engadget.com/2352666/using-old-lithium-ion-battery-risks/",
-      "published": "Sat, 26 Dec 2026 19:45:00 +0000",
-      "title_th": "The risks of using old lithium-ion batteries you should know about",
-      "summary_th": "Batteries don't last forever."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "5 Safari alternatives for those looking to ditch Apple's web browser",
-      "summary_en": "If Safari isn't cutting it for your Mac browsing, give one of these other options a try that succeeds where it falls a bit short.",
-      "image": "https://www.engadget.com/img/gallery/5-safari-alternatives-for-those-looking-to-ditch-apples-web-browser/l-intro-1797882552.jpg",
-      "link": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/",
-      "published": "Sat, 26 Dec 2026 19:15:00 +0000",
-      "title_th": "5 Safari alternatives for those looking to ditch Apple's web browser",
-      "summary_th": "If Safari isn't cutting it for your Mac browsing, give one of these other options a try that succeeds where it falls a bit short."
+      "title_en": "3 things to consider when buying a new Samsung phone",
+      "summary_en": "Samsung phones don't tend to disappoint, but there are a few specs worth looking at, depending on how you typically use a phone.",
+      "image": "https://www.engadget.com/img/gallery/3-things-to-consider-when-buying-a-new-samsung-phone/l-intro-1797877408.jpg",
+      "link": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
+      "published": "Sat, 26 Dec 2026 22:30:00 +0000",
+      "title_th": "3 things to consider when buying a new Samsung phone",
+      "summary_th": "Samsung phones don't tend to disappoint, but there are a few specs worth looking at, depending on how you typically use a phone."
     },
     {
       "source": "IEEE Spectrum",
@@ -425,6 +425,30 @@
     {
       "source": "9to5Mac",
       "flag": "",
+      "category": "review",
+      "title_en": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+      "summary_en": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering , which offers 15W Qi2 charging. Both come in much lighter than you’d expect, and both offer premium aluminum builds that are cold to the touch. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC03234.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
+      "published": "Sun, 27 Dec 2026 02:12:34 +0000",
+      "title_th": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+      "summary_th": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering , which offers 15W Qi2 charging. Both come in much lighter than you’d expect, and both offer premium aluminum builds that are cold to the touch. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
+      "summary_en": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away. A third number, your readiness score, takes a little longer. Readiness needs at least seven nights of sleep data. If you started tracking sleep on Christmas night, you could wake up to your first score on New Year’s Day. Here’s what I’d set up today. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/ultra-4-siri-modular-apple-watch.webp?resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/",
+      "published": "Sat, 26 Dec 2026 21:45:50 +0000",
+      "title_th": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
+      "summary_th": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away. A third number, your readiness score, takes a little longer. Readiness needs at least seven nights of sleep data. If you started tracking sleep on Christmas night, you could wake up to your first score on New Year’s Day. Here’s what I’d set up today. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
       "category": "gadget",
       "title_en": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
       "summary_en": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . If you actively use Safari, you’ll know that not every browser extension natively supports the browser. This is largely because an Apple Developer account costs $99/year when most browser extensions are free, so many developers simply don’t bother. Viaduct is an app that helps you bring Chrome extensions into Safari, and it works fairly well. more…",
@@ -459,28 +483,28 @@
       "summary_th": "This fall, Apple released its first ever touchscreen MacBook Pro . The touchscreen itself received rather lukewarm reception, with some arguing that Apple didn’t do much to prove the value of a touch display on a laptop. Personally, I just think it’s a nice feature to have – even if it came after decades of Apple insisting it would never do it. Whether or not you’re a fan of touch, it’s now part of the MacBook lineup, meaning it’ll probably come to every other MacBook eventually. Mark Gurman reported in late October that “if all shakes out positively with this week’s MacBook Pro , you can imagine a not-too-distant future where every Mac with a screen is touch-friendly.” more…"
     },
     {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
       "category": "gadget",
-      "title_en": "Apple @ Work: The password you type twice a week is the weakest security link on your Mac",
-      "summary_en": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organizations trust Mosyle to make millions of Apple devices work ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple . Face ID and Touch ID are the most successful authentication methods ever shipped across any device in the modern era. Nobody had to be trained how they work, and more than a billion people use them dozens of times a day without thinking about it. Every attack that exists against them re",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/26/the-password-you-type-twice-a-week-is-the-weakest-link-on-your-mac/",
-      "published": "Sat, 26 Dec 2026 14:26:00 +0000",
-      "title_th": "Apple @ Work: The password you type twice a week is the weakest security link on your Mac",
-      "summary_th": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organizations trust Mosyle to make millions of Apple devices work ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple . Face ID and Touch ID are the most successful authentication methods ever shipped across any device in the modern era. Nobody had to be trained how they work, and more than a billion people use them dozens of times a day without thinking about it. Every attack that exists against them re"
+      "title_en": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
+      "summary_en": "A new leak reveals Samsung’s color choices for the upcoming Galaxy S27 Ultra along with the potential of another February launch window. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?resize=1200,628",
+      "link": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
+      "published": "Sun, 27 Dec 2026 02:05:00 +0000",
+      "title_th": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
+      "summary_th": "A new leak reveals Samsung’s color choices for the upcoming Galaxy S27 Ultra along with the potential of another February launch window. more…"
     },
     {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
       "category": "gadget",
-      "title_en": "What the App Store reveals about how people spent Christmas Day",
-      "summary_en": "One of the more interesting things about the iPhone App Store charts on Christmas Day is how much you can learn about what people received for Christmas. A lot of consumer electronics these days require downloading an app just to get started. This year, the App Store also offers a pretty good indication of how families spent time together after opening presents. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
-      "published": "Sat, 26 Dec 2026 03:14:29 +0000",
-      "title_th": "What the App Store reveals about how people spent Christmas Day",
-      "summary_th": "One of the more interesting things about the iPhone App Store charts on Christmas Day is how much you can learn about what people received for Christmas. A lot of consumer electronics these days require downloading an app just to get started. This year, the App Store also offers a pretty good indication of how families spent time together after opening presents. more…"
+      "title_en": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
+      "summary_en": "Following Black Friday and Cyber Monday , the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series and Pixel Watch 5. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/pixel-11-pro-xl-watch-5-canyon-.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/",
+      "published": "Sat, 26 Dec 2026 22:52:00 +0000",
+      "title_th": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
+      "summary_th": "Following Black Friday and Cyber Monday , the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series and Pixel Watch 5. more…"
     },
     {
       "source": "9to5Google",
@@ -517,30 +541,6 @@
       "published": "Fri, 25 Dec 2026 15:40:00 +0000",
       "title_th": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]",
       "summary_th": "As a little holiday treat today, Google has shared wallpapers that show off the internals of every Google Pixel generation to date. more…"
-    },
-    {
-      "source": "9to5Google",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "You install or try these apps on your new Android smartphone",
-      "summary_en": "Just got a new Android smartphone for the holidays? If it’s your first one, it could be a little intimidating, so to get you started, here are a few apps you should immediately install or set up on a new Android device. Alternatively, if you’re not already using these apps, it might be time to give them a shot! more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2023/10/Pixel-8-Pro-App-drawer-12.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/25/android-apps-new-smartphone/",
-      "published": "Fri, 25 Dec 2026 13:29:57 +0000",
-      "title_th": "You install or try these apps on your new Android smartphone",
-      "summary_th": "Just got a new Android smartphone for the holidays? If it’s your first one, it could be a little intimidating, so to get you started, here are a few apps you should immediately install or set up on a new Android device. Alternatively, if you’re not already using these apps, it might be time to give them a shot! more…"
-    },
-    {
-      "source": "9to5Google",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "What new Google Messages features are rolling out [December 2026]",
-      "summary_en": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current state of Messages. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Messages-gradient-icon-cover.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/24/new-google-messages-features/",
-      "published": "Fri, 25 Dec 2026 01:15:00 +0000",
-      "title_th": "What new Google Messages features are rolling out [December 2026]",
-      "summary_th": "Like other Google apps, Messages for Android A/B tests many features. It can take the RCS/SMS client a rather long time to actually launch new functionality in stable. From various reports, Google announcements , and devices we’ve checked, this is the current state of Messages. more…"
     },
     {
       "source": "Electrek",
@@ -733,62 +733,32 @@
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "เยอรมนี ไม่ต้องมีตำรวจ เพราะทุกคนคือตำรวจ",
-      "video_id": "bShC-YzyJAY",
-      "link": "https://www.youtube.com/shorts/bShC-YzyJAY",
-      "thumbnail": "https://i3.ytimg.com/vi/bShC-YzyJAY/hqdefault.jpg",
-      "published": "2026-12-26T14:00:35+00:00",
-      "title_th": "เยอรมนี ไม่ต้องมีตำรวจ เพราะทุกคนคือตำรวจ"
+      "title_en": "ลูกเบะหน้า เพราะพ่อจะไปต่อยบัวขาว",
+      "video_id": "Yk8j1sTLzoM",
+      "link": "https://www.youtube.com/shorts/Yk8j1sTLzoM",
+      "thumbnail": "https://i2.ytimg.com/vi/Yk8j1sTLzoM/hqdefault.jpg",
+      "published": "2026-12-27T02:00:10+00:00",
+      "title_th": "ลูกเบะหน้า เพราะพ่อจะไปต่อยบัวขาว"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "แมวตัวเดียวหยุดรถ Tesla ไร้พวงมาลัย Cybercab ขับเองยังไง? #Tesla #cybercab",
-      "video_id": "-C6PepANtuU",
-      "link": "https://www.youtube.com/shorts/-C6PepANtuU",
-      "thumbnail": "https://i2.ytimg.com/vi/-C6PepANtuU/hqdefault.jpg",
-      "published": "2026-12-26T10:01:39+00:00",
-      "title_th": "แมวตัวเดียวหยุดรถ Tesla ไร้พวงมาลัย Cybercab ขับเองยังไง? #Tesla #cybercab"
+      "title_en": "เด็กเก่ง AI แต่ไม่คุยกับใคร คุณอยากได้ไหม ?",
+      "video_id": "14RPvDELMCU",
+      "link": "https://www.youtube.com/shorts/14RPvDELMCU",
+      "thumbnail": "https://i2.ytimg.com/vi/14RPvDELMCU/hqdefault.jpg",
+      "published": "2026-12-27T00:00:26+00:00",
+      "title_th": "เด็กเก่ง AI แต่ไม่คุยกับใคร คุณอยากได้ไหม ?"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "GDP ไม่ถึงเป้า ห้ามลงเลือกตั้งทั้งสภา",
-      "video_id": "Wl0eW3NuHuQ",
-      "link": "https://www.youtube.com/shorts/Wl0eW3NuHuQ",
-      "thumbnail": "https://i4.ytimg.com/vi/Wl0eW3NuHuQ/hqdefault.jpg",
-      "published": "2026-12-26T08:00:08+00:00",
-      "title_th": "GDP ไม่ถึงเป้า ห้ามลงเลือกตั้งทั้งสภา"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "5,000 บาทที่ยังให้มาครบ TECNO Spark 50 5G ความจุเยอะ ชิปแรง รองรับ 5G #Tecno #Spark50",
-      "video_id": "cxKLulg9QN8",
-      "link": "https://www.youtube.com/shorts/cxKLulg9QN8",
-      "thumbnail": "https://i4.ytimg.com/vi/cxKLulg9QN8/hqdefault.jpg",
-      "published": "2026-12-25T13:00:36+00:00",
-      "title_th": "5,000 บาทที่ยังให้มาครบ TECNO Spark 50 5G ความจุเยอะ ชิปแรง รองรับ 5G #Tecno #Spark50"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "ต่างกันพันเดียว เลือก Insta360 Luna Ultra หรือ DJI Osmo Pocket 4P",
-      "video_id": "sATVljh9qo8",
-      "link": "https://www.youtube.com/watch?v=sATVljh9qo8",
-      "thumbnail": "https://i4.ytimg.com/vi/sATVljh9qo8/hqdefault.jpg",
-      "published": "2026-12-25T12:30:33+00:00",
-      "title_th": "ต่างกันพันเดียว เลือก Insta360 Luna Ultra หรือ DJI Osmo Pocket 4P"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "ลองหูฟังใหม่ Samsung Galaxy Buds On",
-      "video_id": "zcuWpI0BSv8",
-      "link": "https://www.youtube.com/watch?v=zcuWpI0BSv8",
-      "thumbnail": "https://i3.ytimg.com/vi/zcuWpI0BSv8/hqdefault.jpg",
-      "published": "2026-12-24T12:30:07+00:00",
-      "title_th": "ลองหูฟังใหม่ Samsung Galaxy Buds On"
+      "title_en": "โปรไบโอติก กินแล้วไส้งามไหม ?",
+      "video_id": "mmFK9PyHrMg",
+      "link": "https://www.youtube.com/shorts/mmFK9PyHrMg",
+      "thumbnail": "https://i2.ytimg.com/vi/mmFK9PyHrMg/hqdefault.jpg",
+      "published": "2026-12-26T23:00:01+00:00",
+      "title_th": "โปรไบโอติก กินแล้วไส้งามไหม ?"
     }
   ]
 }
