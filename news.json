@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-27T17:52:09.367416+00:00",
+  "generated_at": "2026-12-27T21:56:54.767957+00:00",
   "count": 50,
   "articles": [
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "startup",
+      "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary_en": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published": "Sun, 27 Dec 2026 19:32:22 +0000",
+      "title_th": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary_th": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+    },
     {
       "source": "TechCrunch",
       "flag": "US",
@@ -49,18 +61,6 @@
       "published": "Sat, 26 Dec 2026 21:30:32 +0000",
       "title_th": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "summary_th": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
-    },
-    {
-      "source": "TechCrunch",
-      "flag": "US",
-      "category": "startup",
-      "title_en": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary_en": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "published": "Sat, 26 Dec 2026 18:25:12 +0000",
-      "title_th": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary_th": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
     },
     {
       "source": "The Verge",
@@ -305,62 +305,62 @@
     {
       "source": "Engadget",
       "flag": "US",
-      "category": "chip",
-      "title_en": "The electronics you can (and can't) clean with isopropyl alcohol",
-      "summary_en": "Isopropyl alcohol should be part of your electronics cleaning kit, but don't use it on everything without thinking first.",
-      "image": "https://www.engadget.com/img/gallery/the-electronics-you-can-and-cant-clean-with-isopropyl-alcohol/l-intro-1797356273.jpg",
-      "link": "https://www.engadget.com/2352443/which-electronics-to-clean-with-isopropyl-alcohol/",
-      "published": "Sun, 27 Dec 2026 17:15:00 +0000",
-      "title_th": "The electronics you can (and can't) clean with isopropyl alcohol",
-      "summary_th": "Isopropyl alcohol should be part of your electronics cleaning kit, but don't use it on everything without thinking first."
+      "category": "gadget",
+      "title_en": "How to format a USB drive on your MacBook",
+      "summary_en": "You should also consider which file system is best for your needs.",
+      "image": "https://www.engadget.com/img/gallery/how-to-format-a-usb-drive-on-your-macbook/l-intro-1796918369.jpg",
+      "link": "https://www.engadget.com/2354118/how-to-format-usb-drive-macbook/",
+      "published": "Sun, 27 Dec 2026 21:30:00 +0000",
+      "title_th": "How to format a USB drive on your MacBook",
+      "summary_th": "You should also consider which file system is best for your needs."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "gadget",
-      "title_en": "5 iOS 27 upgrades for older iPhones that make updating worth it",
-      "summary_en": "Think iOS 27 has little to offer your older iPhone? These five overlooked upgrades tackle everyday annoyances and might just change your mind.",
-      "image": "https://www.engadget.com/img/gallery/5-ios-27-upgrades-for-older-iphones-that-make-updating-worth-it/l-intro-1797889852.jpg",
-      "link": "https://www.engadget.com/2353403/ios-27-upgrades-for-older-iphones/",
-      "published": "Sun, 27 Dec 2026 17:02:00 +0000",
-      "title_th": "5 iOS 27 upgrades for older iPhones that make updating worth it",
-      "summary_th": "Think iOS 27 has little to offer your older iPhone? These five overlooked upgrades tackle everyday annoyances and might just change your mind."
+      "title_en": "Every new iPhone expected in 2027",
+      "summary_en": "New iPhones will abound in 2027, as Apple commemorates 20 years since the original model released.",
+      "image": "https://www.engadget.com/img/gallery/every-new-iphone-expected-in-2027/l-intro-1797951904.jpg",
+      "link": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
+      "published": "Sun, 27 Dec 2026 21:15:00 +0000",
+      "title_th": "Every new iPhone expected in 2027",
+      "summary_th": "New iPhones will abound in 2027, as Apple commemorates 20 years since the original model released."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "Can iOS 27.3 accurately guess your age based on your health habits?",
-      "summary_en": "Apple's new Health Age measurement looks at data collected in the Health app and from your Apple Watch to determine how you're aging.",
-      "image": "https://www.engadget.com/img/gallery/can-ios-27-3-accurately-guess-your-age-based-on-your-health-habits/l-intro-1797888974.jpg",
-      "link": "https://www.engadget.com/2353380/can-ios-27-3-guess-age-based-on-health-habits/",
-      "published": "Sun, 27 Dec 2026 16:45:00 +0000",
-      "title_th": "Can iOS 27.3 accurately guess your age based on your health habits?",
-      "summary_th": "Apple's new Health Age measurement looks at data collected in the Health app and from your Apple Watch to determine how you're aging."
+      "title_en": "4 ways to help extend the life of your power banks",
+      "summary_en": "hat battery in your bag loses capacity every time you use it, and where it sits between trips matters more than most people think. Here's how to slow the wear.",
+      "image": "https://www.engadget.com/img/gallery/4-ways-to-help-extend-the-life-of-your-power-banks/l-intro-1797351305.jpg",
+      "link": "https://www.engadget.com/2354115/ways-extend-power-bank-life/",
+      "published": "Sun, 27 Dec 2026 20:30:00 +0000",
+      "title_th": "4 ways to help extend the life of your power banks",
+      "summary_th": "hat battery in your bag loses capacity every time you use it, and where it sits between trips matters more than most people think. Here's how to slow the wear."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "gadget",
+      "title_en": "How to access your Galaxy phone notifications by swiping anywhere",
+      "summary_en": "Stop stretching your thumb to the top of your screen. Learn how to enable the Galaxy home screen swipe-down gesture for easier one-handed notifications.",
+      "image": "https://www.engadget.com/img/gallery/how-to-access-your-galaxy-phone-notifications-by-swiping-anywhere/l-intro-1797339039.jpg",
+      "link": "https://www.engadget.com/2354114/how-change-home-screen-notification-gesture-galaxy-phone/",
+      "published": "Sun, 27 Dec 2026 20:00:00 +0000",
+      "title_th": "How to access your Galaxy phone notifications by swiping anywhere",
+      "summary_th": "Stop stretching your thumb to the top of your screen. Learn how to enable the Galaxy home screen swipe-down gesture for easier one-handed notifications."
     },
     {
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
-      "title_en": "Should you update your PC's BIOS? Here's when it's worth the risk",
-      "summary_en": "We update drivers and applications without a second thought, but BIOS updates can still feel intimidating due to the risks. It can be worth it, though.",
-      "image": "https://www.engadget.com/img/gallery/should-you-update-your-pcs-bios-heres-when-its-worth-the-risk/l-intro-1797484937.jpg",
-      "link": "https://www.engadget.com/2353357/bios-pc-update-should-you-do-it-worth-the-risk/",
-      "published": "Sun, 27 Dec 2026 16:00:00 +0000",
-      "title_th": "Should you update your PC's BIOS? Here's when it's worth the risk",
-      "summary_th": "We update drivers and applications without a second thought, but BIOS updates can still feel intimidating due to the risks. It can be worth it, though."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "Why your phone's camera picks up the flicker of LED lights",
-      "summary_en": "Filming a TV, a monitor or party lights can ruin the shot, and for some people the same glow brings on headaches long before anyone ever presses record.",
-      "image": "https://www.engadget.com/img/gallery/why-your-phones-camera-picks-up-the-flicker-of-led-lights/l-intro-1797521607.jpg",
-      "link": "https://www.engadget.com/2353356/why-phone-camera-sees-led-flicker/",
-      "published": "Sun, 27 Dec 2026 15:45:00 +0000",
-      "title_th": "Why your phone's camera picks up the flicker of LED lights",
-      "summary_th": "Filming a TV, a monitor or party lights can ruin the shot, and for some people the same glow brings on headaches long before anyone ever presses record."
+      "title_en": "5 clever Raspberry Pi ideas for a better bedroom setup",
+      "summary_en": "Sleep more soundly with a white noise machine or sunrise alarm clock powered by Pi.",
+      "image": "https://www.engadget.com/img/gallery/5-clever-raspberry-pi-ideas-for-a-better-bedroom-setup/l-intro-1797355434.jpg",
+      "link": "https://www.engadget.com/2354112/clever-raspberry-pi-ideas-better-bedroom-setup/",
+      "published": "Sun, 27 Dec 2026 19:45:00 +0000",
+      "title_th": "5 clever Raspberry Pi ideas for a better bedroom setup",
+      "summary_th": "Sleep more soundly with a white noise machine or sunrise alarm clock powered by Pi."
     },
     {
       "source": "IEEE Spectrum",
@@ -426,6 +426,18 @@
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
+      "title_en": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
+      "summary_en": "iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone. Kickstands are quite important with a tablet-sized device, and because of the shorter form factor, you generally need new MagSafe accessories too. Here are some of my favorite accessories I’ve been using with my iPhone Duo for the past couple of months. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC04170.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/",
+      "published": "Sun, 27 Dec 2026 21:11:54 +0000",
+      "title_th": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
+      "summary_th": "iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone. Kickstands are quite important with a tablet-sized device, and because of the shorter form factor, you generally need new MagSafe accessories too. Here are some of my favorite accessories I’ve been using with my iPhone Duo for the past couple of months. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
       "title_en": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
       "summary_en": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-daruma-wallpapers-iphone-macbook.png?resize=1200,628",
@@ -471,16 +483,16 @@
       "summary_th": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away. A third number, your readiness score, takes a little longer. Readiness needs at least seven nights of sleep data. If you started tracking sleep on Christmas night, you could wake up to your first score on New Year’s Day. Here’s what I’d set up today. more…"
     },
     {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
       "category": "gadget",
-      "title_en": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
-      "summary_en": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . If you actively use Safari, you’ll know that not every browser extension natively supports the browser. This is largely because an Apple Developer account costs $99/year when most browser extensions are free, so many developers simply don’t bother. Viaduct is an app that helps you bring Chrome extensions into Safari, and it works fairly well. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/20ab2c762d7bbda9721ced62570fc167587be321b89ba0badd5828b287258a34.png?resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/",
-      "published": "Sat, 26 Dec 2026 20:30:00 +0000",
-      "title_th": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
-      "summary_th": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . If you actively use Safari, you’ll know that not every browser extension natively supports the browser. This is largely because an Apple Developer account costs $99/year when most browser extensions are free, so many developers simply don’t bother. Viaduct is an app that helps you bring Chrome extensions into Safari, and it works fairly well. more…"
+      "title_en": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+      "summary_en": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/gemini-logo.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+      "published": "Sun, 27 Dec 2026 18:35:44 +0000",
+      "title_th": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+      "summary_th": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…"
     },
     {
       "source": "9to5Google",
@@ -529,18 +541,6 @@
       "published": "Sat, 26 Dec 2026 22:52:00 +0000",
       "title_th": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
       "summary_th": "Following Black Friday and Cyber Monday , the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series and Pixel Watch 5. more…"
-    },
-    {
-      "source": "9to5Google",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "You should 100% change these Android settings right now [Video]",
-      "summary_en": "For whatever reason, Android, as customizable as it is, has a ton of settings disabled by default. Some you should 100% enable right now on basically any supported Android phone. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Pixel-9a-with-App-bubbles.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video/",
-      "published": "Sat, 26 Dec 2026 17:00:00 +0000",
-      "title_th": "You should 100% change these Android settings right now [Video]",
-      "summary_th": "For whatever reason, Android, as customizable as it is, has a ton of settings disabled by default. Some you should 100% enable right now on basically any supported Android phone. more…"
     },
     {
       "source": "Electrek",
