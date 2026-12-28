@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-28T03:49:28.043046+00:00",
+  "generated_at": "2026-12-28T15:14:52.639592+00:00",
   "count": 50,
   "articles": [
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "startup",
+      "title_en": "Energy storage had a big 2026. Its future looks even brighter.",
+      "summary_en": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/Form-Energy-iron-air-battery-systems-built-at-Form-Factory-1.jpg?resize=1200,675",
+      "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "published": "Mon, 28 Dec 2026 14:04:00 +0000",
+      "title_th": "Energy storage had a big 2026. Its future looks even brighter.",
+      "summary_th": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further."
+    },
     {
       "source": "TechCrunch",
       "flag": "US",
@@ -51,16 +63,52 @@
       "summary_th": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
     },
     {
-      "source": "TechCrunch",
+      "source": "The Verge",
       "flag": "US",
-      "category": "startup",
-      "title_en": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "summary_en": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "published": "Sun, 27 Dec 2026 16:00:00 +0000",
-      "title_th": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "summary_th": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special."
+      "category": "software",
+      "title_en": "I’m ready to hand my inbox over to AI",
+      "summary_en": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "published": "2026-12-28T08:00:00-05:00",
+      "title_th": "I’m ready to hand my inbox over to AI",
+      "summary_th": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "software",
+      "title_en": "The year AI broke our faith in the written world",
+      "summary_en": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "published": "2026-12-28T07:30:00-05:00",
+      "title_th": "The year AI broke our faith in the written world",
+      "summary_th": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "gadget",
+      "title_en": "The Pixel Tag is almost the best Android tracker around",
+      "summary_en": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+      "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "published": "2026-12-28T07:00:00-05:00",
+      "title_th": "The Pixel Tag is almost the best Android tracker around",
+      "summary_th": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
+      "category": "software",
+      "title_en": "The AI race to where?",
+      "summary_en": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "published": "2026-12-28T07:00:00-05:00",
+      "title_th": "The AI race to where?",
+      "summary_th": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]"
     },
     {
       "source": "The Verge",
@@ -75,52 +123,16 @@
       "summary_th": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]"
     },
     {
-      "source": "The Verge",
+      "source": "Ars Technica",
       "flag": "US",
       "category": "software",
-      "title_en": "How China’s EVs became an existential threat to the US",
-      "summary_en": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "published": "2026-12-27T07:00:00-05:00",
-      "title_th": "How China’s EVs became an existential threat to the US",
-      "summary_th": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "software",
-      "title_en": "One company says Congress just gave it a green light for deep-sea mining",
-      "summary_en": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
-      "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "published": "2026-12-26T08:00:00-05:00",
-      "title_th": "One company says Congress just gave it a green light for deep-sea mining",
-      "summary_th": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "ev",
-      "title_en": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "summary_en": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&strip=all&crop=0%2C8.5074761983795%2C100%2C82.985047603241&w=1200",
-      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "published": "2026-12-26T07:00:00-05:00",
-      "title_th": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "summary_th": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "software",
-      "title_en": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "summary_en": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-      "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "published": "2026-12-25T08:00:00-05:00",
-      "title_th": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "summary_th": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]"
+      "title_en": "2026 was the year that AI changed security forever",
+      "summary_en": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "published": "Mon, 28 Dec 2026 13:00:38 +0000",
+      "title_th": "2026 was the year that AI changed security forever",
+      "summary_th": "The good, the bad, and the hype of AI's role in today's security regimens."
     },
     {
       "source": "Ars Technica",
@@ -171,76 +183,88 @@
       "summary_th": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\""
     },
     {
-      "source": "Ars Technica",
-      "flag": "US",
-      "category": "software",
-      "title_en": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "summary_en": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg",
-      "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-      "published": "Thu, 03 Dec 2026 19:28:02 +0000",
-      "title_th": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "summary_th": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what."
-    },
-    {
-      "source": "Wired",
-      "flag": "US",
-      "category": "review",
-      "title_en": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
-      "summary_en": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
-      "image": "https://media.wired.com/photos/6b2b2efde770098e1b804ab4/master/pass/Review--XGody-Gimbal-N8-Projector.jpg",
-      "link": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
-      "published": "Sun, 27 Dec 2026 12:00:00 +0000",
-      "title_th": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
-      "summary_th": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore."
-    },
-    {
       "source": "Wired",
       "flag": "US",
       "category": "ai",
-      "title_en": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
-      "summary_en": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
-      "image": "https://media.wired.com/photos/6b21d326fbfc5301003c99b7/master/pass/Qualia-Muon-Fusion-cr.Oleg-Borodin-Lede.jpg",
-      "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
-      "published": "Sun, 27 Dec 2026 11:30:00 +0000",
-      "title_th": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
-      "summary_th": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature."
-    },
-    {
-      "source": "Wired",
-      "flag": "US",
-      "category": "ai",
-      "title_en": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
-      "summary_en": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
-      "image": "https://media.wired.com/photos/6b23949ffffe84846b9d7ec8/master/pass/Do-You-Need-an-Air-Quality-Monitor-for-Your-Home-.jpg",
-      "link": "https://www.wired.com/story/best-air-quality-monitors/",
-      "published": "Sun, 27 Dec 2026 11:05:00 +0000",
-      "title_th": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
-      "summary_th": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment."
-    },
-    {
-      "source": "Wired",
-      "flag": "US",
-      "category": "ai",
-      "title_en": "Vibe Printing Is the Future of Manufacturing",
-      "summary_en": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
-      "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
-      "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-      "published": "Sun, 27 Dec 2026 11:00:00 +0000",
-      "title_th": "Vibe Printing Is the Future of Manufacturing",
-      "summary_th": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home."
+      "title_en": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+      "summary_en": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
+      "image": "https://media.wired.com/photos/6b28c7d55300d06120f020e8/master/pass/GettyImages-2275922068.jpg",
+      "link": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
+      "published": "Mon, 28 Dec 2026 12:00:00 +0000",
+      "title_th": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+      "summary_th": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled."
     },
     {
       "source": "Wired",
       "flag": "US",
       "category": "gadget",
-      "title_en": "It’s Official. I’m a Widget Guy Now",
-      "summary_en": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
-      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "published": "Sun, 27 Dec 2026 10:30:00 +0000",
-      "title_th": "It’s Official. I’m a Widget Guy Now",
-      "summary_th": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space."
+      "title_en": "The 6 Best Laptops for Battery Life",
+      "summary_en": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options",
+      "image": "https://media.wired.com/photos/6b298bd1a5204008a0a3d547/master/pass/The-Best-Laptops-for-Battery-Life.jpg",
+      "link": "https://www.wired.com/story/best-laptops-for-battery-life/",
+      "published": "Mon, 28 Dec 2026 12:00:00 +0000",
+      "title_th": "The 6 Best Laptops for Battery Life",
+      "summary_th": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options"
+    },
+    {
+      "source": "Wired",
+      "flag": "US",
+      "category": "review",
+      "title_en": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
+      "summary_en": "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.",
+      "image": "https://media.wired.com/photos/6b2b35a955c12b4d1b2dbdc2/master/pass/Review--Klipsch-the-Sevens-II-Powered-Speakers.jpg",
+      "link": "https://www.wired.com/review/review-klipsch-the-sevens-ii/",
+      "published": "Mon, 28 Dec 2026 11:30:00 +0000",
+      "title_th": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
+      "summary_th": "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound."
+    },
+    {
+      "source": "Wired",
+      "flag": "US",
+      "category": "ai",
+      "title_en": "Math Drama Is Officially the Sexiest Drama",
+      "summary_en": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+      "image": "https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/master/pass/Spicy%20math%20final.jpg",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "published": "Mon, 28 Dec 2026 11:00:00 +0000",
+      "title_th": "Math Drama Is Officially the Sexiest Drama",
+      "summary_th": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?"
+    },
+    {
+      "source": "Wired",
+      "flag": "US",
+      "category": "ai",
+      "title_en": "Carbon Removal’s New Hero? Big Oil",
+      "summary_en": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
+      "image": "https://media.wired.com/photos/6b1c746130365752dbb1d94d/master/pass/wired-etw-big-oil-carbon-4x3.jpg",
+      "link": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+      "published": "Mon, 28 Dec 2026 11:00:00 +0000",
+      "title_th": "Carbon Removal’s New Hero? Big Oil",
+      "summary_th": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer."
+    },
+    {
+      "source": "MIT Technology Review",
+      "flag": "US",
+      "category": "ai",
+      "title_en": "This invisible light could make indoor air safer",
+      "summary_en": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600",
+      "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "published": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "title_th": "This invisible light could make indoor air safer",
+      "summary_th": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…"
+    },
+    {
+      "source": "MIT Technology Review",
+      "flag": "US",
+      "category": "gadget",
+      "title_en": "What’s next in space for 2027",
+      "summary_en": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Artemis_III_SLS_Core_Stage_Integration_KSC-20261026-PH-FMX01_0024.jpg?resize=1200,600",
+      "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "published": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "title_th": "What’s next in space for 2027",
+      "summary_th": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…"
     },
     {
       "source": "MIT Technology Review",
@@ -279,28 +303,52 @@
       "summary_th": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…"
     },
     {
-      "source": "MIT Technology Review",
+      "source": "Engadget",
       "flag": "US",
-      "category": "review",
-      "title_en": "See the data behind our investigation of deaths at the border",
-      "summary_en": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AP22270725694999.jpg?resize=1200,600",
-      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "published": "Wed, 23 Dec 2026 17:00:00 +0000",
-      "title_th": "See the data behind our investigation of deaths at the border",
-      "summary_th": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…"
+      "category": "chip",
+      "title_en": "Common problems with FaceTime and how to fix them",
+      "summary_en": "FaceTime is a delight until it isn't. Here are the most common problems Apple users run into and a few easy ways to get your calls working again.",
+      "image": "https://www.engadget.com/img/gallery/common-problems-with-facetime-and-how-to-fix-them/l-intro-1797271852.jpg",
+      "link": "https://www.engadget.com/2354286/facetime-common-problems-and-fixes/",
+      "published": "Mon, 28 Dec 2026 14:45:00 +0000",
+      "title_th": "Common problems with FaceTime and how to fix them",
+      "summary_th": "FaceTime is a delight until it isn't. Here are the most common problems Apple users run into and a few easy ways to get your calls working again."
     },
     {
-      "source": "MIT Technology Review",
+      "source": "Engadget",
       "flag": "US",
-      "category": "ai",
-      "title_en": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "summary_en": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/9-15-26_Border_170.jpg?resize=1200,600",
-      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "published": "Wed, 23 Dec 2026 17:00:00 +0000",
-      "title_th": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "summary_th": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…"
+      "category": "gadget",
+      "title_en": "How to stop the endless spinning wheel on your MacBook Pro",
+      "summary_en": "Is your MacBook Pro stuck on the spinning beachball? Find out why it happens and try a few easy fixes before you book a trip to the Apple Store.",
+      "image": "https://www.engadget.com/img/gallery/how-to-stop-the-endless-spinning-wheel-on-your-macbook-pro/l-intro-1797269312.jpg",
+      "link": "https://www.engadget.com/2354284/how-stop-endless-spinning-wheel-macbook-pro/",
+      "published": "Mon, 28 Dec 2026 14:15:00 +0000",
+      "title_th": "How to stop the endless spinning wheel on your MacBook Pro",
+      "summary_th": "Is your MacBook Pro stuck on the spinning beachball? Find out why it happens and try a few easy fixes before you book a trip to the Apple Store."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "You don't need a Kindle to read Amazon ebooks",
+      "summary_en": "A new Kindle ereader starts at $150, while a top model costs more than $600. Thankfully, you don't absolutely need one at all to read Amazon ebooks.",
+      "image": "https://www.engadget.com/img/gallery/you-dont-need-a-kindle-to-read-amazon-ebooks/l-intro-1797263089.jpg",
+      "link": "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
+      "published": "Mon, 28 Dec 2026 13:45:00 +0000",
+      "title_th": "You don't need a Kindle to read Amazon ebooks",
+      "summary_th": "A new Kindle ereader starts at $150, while a top model costs more than $600. Thankfully, you don't absolutely need one at all to read Amazon ebooks."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "gadget",
+      "title_en": "The features that will make you want to keep your older Samsung Galaxy phones",
+      "summary_en": "Don't trash your old Samsung Galaxy phone. Discover clever ways to reuse legacy handsets as smart home controllers, kitchen displays, or gaming devices.",
+      "image": "https://www.engadget.com/img/gallery/the-features-that-will-make-you-want-to-keep-your-older-samsung-galaxy-phones/l-intro-1797342440.jpg",
+      "link": "https://www.engadget.com/2347926/samsung-feature-make-want-to-keep-older-galaxy-phones/",
+      "published": "Mon, 28 Dec 2026 13:15:00 +0000",
+      "title_th": "The features that will make you want to keep your older Samsung Galaxy phones",
+      "summary_th": "Don't trash your old Samsung Galaxy phone. Discover clever ways to reuse legacy handsets as smart home controllers, kitchen displays, or gaming devices."
     },
     {
       "source": "Engadget",
@@ -315,52 +363,16 @@
       "summary_th": "Despite having the hardware capabilities, the S24 isn't getting several of the new features."
     },
     {
-      "source": "Engadget",
+      "source": "IEEE Spectrum",
       "flag": "US",
-      "category": "gadget",
-      "title_en": "5 creative ways to use iOS Shortcuts on your iPhone",
-      "summary_en": "The Shortcuts app on iPhone is powerful but can be overwhelming. Try these practical workflows to put it to good use.",
-      "image": "https://www.engadget.com/img/gallery/5-creative-ways-to-use-ios-shortcuts-on-your-iphone/l-intro-1796830636.jpg",
-      "link": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
-      "published": "Mon, 28 Dec 2026 00:30:00 +0000",
-      "title_th": "5 creative ways to use iOS Shortcuts on your iPhone",
-      "summary_th": "The Shortcuts app on iPhone is powerful but can be overwhelming. Try these practical workflows to put it to good use."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "Your Apple AirPods can warn you when you leave them behind – here's how",
-      "summary_en": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.",
-      "image": "https://www.engadget.com/img/gallery/your-apple-airpods-can-warn-you-when-you-leave-them-behind-heres-how/l-intro-1796939174.jpg",
-      "link": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
-      "published": "Mon, 28 Dec 2026 00:00:00 +0000",
-      "title_th": "Your Apple AirPods can warn you when you leave them behind – here's how",
-      "summary_th": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "The pros and cons of using dual SIM instead of two separate phones",
-      "summary_en": "Before you cancel that second phone plan, here's what daily life really looks like when two numbers have to share a pocket, a signal and a little patience.",
-      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-dual-sim-instead-of-two-separate-phones/l-intro-1797014008.jpg",
-      "link": "https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones/",
-      "published": "Sun, 27 Dec 2026 23:30:00 +0000",
-      "title_th": "The pros and cons of using dual SIM instead of two separate phones",
-      "summary_th": "Before you cancel that second phone plan, here's what daily life really looks like when two numbers have to share a pocket, a signal and a little patience."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "gadget",
-      "title_en": "4 cool ways to use your Android phone with your Googlebook laptop",
-      "summary_en": "Googlebooks work best with an Android phone. Here's what they can do, together.",
-      "image": "https://www.engadget.com/img/gallery/4-cool-ways-to-use-your-android-phone-with-your-googlebook-laptop/l-intro-1797346494.jpg",
-      "link": "https://www.engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop/",
-      "published": "Sun, 27 Dec 2026 23:00:00 +0000",
-      "title_th": "4 cool ways to use your Android phone with your Googlebook laptop",
-      "summary_th": "Googlebooks work best with an Android phone. Here's what they can do, together."
+      "category": "robot",
+      "title_en": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+      "summary_en": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1 , by the end of 2027. Jet1 is a proof of concept for a future passenger plane. A successful flight would help JetZero raise the money to design, build, and certify its planned commercial successor, the Z4. The Z4 would target what the industry calls the “middle of the market”: jets with 200 to 270 seats flying medium- to long-haul routes. Airbus ’s A321neo serves that segment today. So did Boeing ’s 757 and 767 , which airlines are now retiring. In a conventional jet, a tube-shaped fuselage holds the passenge",
+      "image": "https://spectrum.ieee.org/media-library/a-silver-metallic-aircraft-shaped-like-a-manta-ray-with-engines-mounted-on-its-tail-flies-above-a-body-of-water.jpg?id=68900116&width=980",
+      "link": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+      "published": "Sun, 27 Dec 2026 15:00:02 +0000",
+      "title_th": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+      "summary_th": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1 , by the end of 2027. Jet1 is a proof of concept for a future passenger plane. A successful flight would help JetZero raise the money to design, build, and certify its planned commercial successor, the Z4. The Z4 would target what the industry calls the “middle of the market”: jets with 200 to 270 seats flying medium- to long-haul routes. Airbus ’s A321neo serves that segment today. So did Boeing ’s 757 and 767 , which airlines are now retiring. In a conventional jet, a tube-shaped fuselage holds the passenge"
     },
     {
       "source": "IEEE Spectrum",
@@ -411,16 +423,16 @@
       "summary_th": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats. HENON will be the first CubeSat to use its own thrusters to cross a vast region of space to reach a destination, a distant retrograde orbit around the sun that’s never before been occupied by an artificial satellite. The CubeSat is set to launch in March aboard an Ariane 6 rocket, as a piggyback on the Plato mission , which will search for earthlike exoplanets. “The first and foremost objective of the HENON mission is to demonstrate that CubeSats can fly by themselves in deep space and perform missions,” say"
     },
     {
-      "source": "IEEE Spectrum",
-      "flag": "US",
-      "category": "robot",
-      "title_en": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
-      "summary_en": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures. When cooling can’t keep up with modern workloads, the consequences can be costly: chips throttle, performance collapses, and systems shut down. Engineers are increasingly turning to direct-to-chip liquid cooling (D2C) — an approach that removes heat far more efficiently than traditional air systems. But simply bringing coolant to the processor isn’t enough. The real performance gains come from how precisely that fluid is controlled, metered, and distributed",
-      "image": "https://spectrum.ieee.org/media-library/row-of-illuminated-server-racks-in-a-modern-blue-lit-data-center.jpg?id=68941052&width=980",
-      "link": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
-      "published": "Wed, 23 Dec 2026 12:17:45 +0000",
-      "title_th": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
-      "summary_th": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures. When cooling can’t keep up with modern workloads, the consequences can be costly: chips throttle, performance collapses, and systems shut down. Engineers are increasingly turning to direct-to-chip liquid cooling (D2C) — an approach that removes heat far more efficiently than traditional air systems. But simply bringing coolant to the processor isn’t enough. The real performance gains come from how precisely that fluid is controlled, metered, and distributed"
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "iPhone 20 Pro rumored to have these two changes compared to iPhone 18 Pro",
+      "summary_en": "A new leak today gives us another tidbit of information on what to expect from next year’s iPhone 18 Pro. According to the latest rumor, the iPhone 20 Pro phones will have larger batteries and be wider than the iPhone 18 Pro series. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-19-20-pro-mockup-flare.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design/",
+      "published": "Mon, 28 Dec 2026 13:58:41 +0000",
+      "title_th": "iPhone 20 Pro rumored to have these two changes compared to iPhone 18 Pro",
+      "summary_th": "A new leak today gives us another tidbit of information on what to expect from next year’s iPhone 18 Pro. According to the latest rumor, the iPhone 20 Pro phones will have larger batteries and be wider than the iPhone 18 Pro series. more…"
     },
     {
       "source": "9to5Mac",
@@ -471,16 +483,16 @@
       "summary_th": "iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone. Kickstands are quite important with a tablet-sized device, and because of the shorter form factor, you generally need new MagSafe accessories too. Here are some of my favorite accessories I’ve been using with my iPhone Duo for the past couple of months. more…"
     },
     {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
       "category": "gadget",
-      "title_en": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
-      "summary_en": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-daruma-wallpapers-iphone-macbook.png?resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
-      "published": "Sun, 27 Dec 2026 15:30:32 +0000",
-      "title_th": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
-      "summary_th": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in. more…"
+      "title_en": "Wyze ‘Muscle Scale’ helps GLP-1 users track muscle vs fat loss for $120",
+      "summary_en": "Wyze has another new bodyweight scale launching, this time the “Muscle Scale” which is tailored to GLP-1 users with the goal of helping to prevent muscle loss. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/wyze-muscle-scale-2.png?resize=1200,628",
+      "link": "https://9to5google.com/2026/12/28/wyze-muscle-scale-glp-1-users/",
+      "published": "Mon, 28 Dec 2026 14:00:00 +0000",
+      "title_th": "Wyze ‘Muscle Scale’ helps GLP-1 users track muscle vs fat loss for $120",
+      "summary_th": "Wyze has another new bodyweight scale launching, this time the “Muscle Scale” which is tailored to GLP-1 users with the goal of helping to prevent muscle loss. more…"
     },
     {
       "source": "9to5Google",
@@ -531,16 +543,28 @@
       "summary_th": "A new leak reveals Samsung’s color choices for the upcoming Galaxy S27 Ultra along with the potential of another February launch window. more…"
     },
     {
-      "source": "9to5Google",
+      "source": "Electrek",
       "flag": "",
-      "category": "gadget",
-      "title_en": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
-      "summary_en": "Following Black Friday and Cyber Monday , the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series and Pixel Watch 5. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/pixel-11-pro-xl-watch-5-canyon-.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/",
-      "published": "Sat, 26 Dec 2026 22:52:00 +0000",
-      "title_th": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
-      "summary_th": "Following Black Friday and Cyber Monday , the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series and Pixel Watch 5. more…"
+      "category": "ev",
+      "title_en": "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record",
+      "summary_en": "Tesla (TSLA) has to deliver 483,900 vehicles in the fourth quarter just to match its annual delivery record. That record is from 2023. Wall Street’s consensus for Tesla’s Q4 2026 deliveries is 479,600, which would leave it about 4,300 short for the year. Either way, Tesla is on track for its first year of delivery growth since 2023. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
+      "published": "Mon, 28 Dec 2026 14:14:48 +0000",
+      "title_th": "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record",
+      "summary_th": "Tesla (TSLA) has to deliver 483,900 vehicles in the fourth quarter just to match its annual delivery record. That record is from 2023. Wall Street’s consensus for Tesla’s Q4 2026 deliveries is 479,600, which would leave it about 4,300 short for the year. Either way, Tesla is on track for its first year of delivery growth since 2023. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
+      "title_en": "Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery",
+      "summary_en": "Reporting for duty Monday morning, the specs on the Svitzer Balder electric port tug read like typos or fever dreams. Its 6 MWh battery pack would be impressive in just about any context – paired 7,100 hp, this wet harbor workhorse that makes even the heaviest heavy mining rigs look like children’s bath toys! more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/SvitzerBalder_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery/",
+      "published": "Mon, 28 Dec 2026 13:50:22 +0000",
+      "title_th": "Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery",
+      "summary_th": "Reporting for duty Monday morning, the specs on the Svitzer Balder electric port tug read like typos or fever dreams. Its 6 MWh battery pack would be impressive in just about any context – paired 7,100 hp, this wet harbor workhorse that makes even the heaviest heavy mining rigs look like children’s bath toys! more…"
     },
     {
       "source": "Electrek",
@@ -577,30 +601,6 @@
       "published": "Sun, 27 Dec 2026 15:11:22 +0000",
       "title_th": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
       "summary_th": "While many American trucking fleets continue to wait for someone else to start delivering its semi trucks at scale, 4 Gen Logistics is gettin’ the goods with the deployment of twenty new Volvo VNR Electric semi trucks at Port of Long Beach. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
-      "summary_en": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, Siemens’ new Vectron X Dual Mode locomotives are a huge efficiency win, allowing operators move cargo from electrified mainlines on to industrial sidings and branch tracks without changing locomotives. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/siemens_vectron.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/",
-      "published": "Sun, 27 Dec 2026 14:19:55 +0000",
-      "title_th": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
-      "summary_th": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, Siemens’ new Vectron X Dual Mode locomotives are a huge efficiency win, allowing operators move cargo from electrified mainlines on to industrial sidings and branch tracks without changing locomotives. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
-      "summary_en": "Here on Electrek ’s Wheel-E podcast, we discuss the most popular news stories from the world of electric bikes and other nontraditional electric vehicles. This time, that includes a wrap-up of the most popular stories of the year, such as new e-bike laws, Juiced’s Nomadix e-moto launch, a five-year update on Micah’s Chinese electric mini-truck, Honda’s electric mopeds, and more. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2022/05/wheel-e-podcast.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/",
-      "published": "Fri, 25 Dec 2026 13:58:51 +0000",
-      "title_th": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
-      "summary_th": "Here on Electrek ’s Wheel-E podcast, we discuss the most popular news stories from the world of electric bikes and other nontraditional electric vehicles. This time, that includes a wrap-up of the most popular stories of the year, such as new e-bike laws, Juiced’s Nomadix e-moto launch, a five-year update on Micah’s Chinese electric mini-truck, Honda’s electric mopeds, and more. more…"
     }
   ],
   "indices": [
@@ -608,97 +608,167 @@
       "symbol": "NVDA",
       "name": "Nvidia",
       "market": "US",
-      "price": 141.83,
-      "change": 1.02,
-      "change_pct": 0.72
+      "price": 140.05,
+      "change": -1.78,
+      "change_pct": -1.26
     },
     {
       "symbol": "TSLA",
       "name": "Tesla",
       "market": "US",
-      "price": 393.52,
-      "change": -0.5,
-      "change_pct": -0.13
+      "price": 382.13,
+      "change": -11.39,
+      "change_pct": -2.89
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet",
       "market": "US",
-      "price": 292.91,
-      "change": 3.49,
-      "change_pct": 1.21
+      "price": 288.78,
+      "change": -4.13,
+      "change_pct": -1.41
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
       "market": "US",
-      "price": 466.63,
-      "change": 6.42,
-      "change_pct": 1.4
+      "price": 464.85,
+      "change": -1.78,
+      "change_pct": -0.38
     },
     {
       "symbol": "AAPL",
       "name": "Apple",
       "market": "US",
-      "price": 345.67,
-      "change": 3.24,
-      "change_pct": 0.95
+      "price": 344.08,
+      "change": -1.59,
+      "change_pct": -0.46
     },
     {
       "symbol": "AMZN",
       "name": "Amazon",
       "market": "US",
-      "price": 274.21,
-      "change": 0.97,
-      "change_pct": 0.35
+      "price": 274.26,
+      "change": 0.05,
+      "change_pct": 0.02
     },
     {
       "symbol": "META",
       "name": "Meta",
       "market": "US",
-      "price": 736.89,
-      "change": 6.67,
-      "change_pct": 0.91
+      "price": 729.32,
+      "change": -7.57,
+      "change_pct": -1.03
     },
     {
       "symbol": "DELTA.BK",
       "name": "Delta Electronics",
       "market": "TH",
-      "price": 186.0,
-      "change": -4.0,
-      "change_pct": -2.11
+      "price": 191.0,
+      "change": 1.0,
+      "change_pct": 0.53
     }
   ],
   "reviews": [
     {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "รวม Gadget เด่น ๆ ที่ผ่านมือเราในปี 2026",
-      "video_id": "CsOACWI93Ek",
-      "link": "https://www.youtube.com/watch?v=CsOACWI93Ek",
-      "thumbnail": "https://i4.ytimg.com/vi/CsOACWI93Ek/hqdefault.jpg",
-      "published": "2026-12-28T02:00:00+00:00",
-      "title_th": "รวม Gadget เด่น ๆ ที่ผ่านมือเราในปี 2026"
+      "channel": "MKBHD",
+      "country": "US",
+      "title_en": "OnePlus 16 Review But I Respect Your Time",
+      "video_id": "UuPoIBXOttw",
+      "link": "https://www.youtube.com/watch?v=UuPoIBXOttw",
+      "thumbnail": "https://i2.ytimg.com/vi/UuPoIBXOttw/hqdefault.jpg",
+      "published": "2026-12-23T21:05:39+00:00",
+      "title_th": "OnePlus 16 Review But I Respect Your Time"
+    },
+    {
+      "channel": "MKBHD",
+      "country": "US",
+      "title_en": "Santa IS Real",
+      "video_id": "_9Jn2j6tcO0",
+      "link": "https://www.youtube.com/shorts/_9Jn2j6tcO0",
+      "thumbnail": "https://i4.ytimg.com/vi/_9Jn2j6tcO0/hqdefault.jpg",
+      "published": "2026-12-21T22:27:23+00:00",
+      "title_th": "Santa IS Real"
+    },
+    {
+      "channel": "MKBHD",
+      "country": "US",
+      "title_en": "I'm Sorry for Starting This",
+      "video_id": "565uU9YEP18",
+      "link": "https://www.youtube.com/watch?v=565uU9YEP18",
+      "thumbnail": "https://i2.ytimg.com/vi/565uU9YEP18/hqdefault.jpg",
+      "published": "2026-12-19T02:11:29+00:00",
+      "title_th": "I'm Sorry for Starting This"
+    },
+    {
+      "channel": "Unbox Therapy",
+      "country": "US",
+      "title_en": "Hey Google, What am I looking at Now?",
+      "video_id": "elawpcA8qKE",
+      "link": "https://www.youtube.com/shorts/elawpcA8qKE",
+      "thumbnail": "https://i2.ytimg.com/vi/elawpcA8qKE/hqdefault.jpg",
+      "published": "2026-12-25T19:18:23+00:00",
+      "title_th": "Hey Google, What am I looking at Now?"
+    },
+    {
+      "channel": "Unbox Therapy",
+      "country": "US",
+      "title_en": "How much can Meta Muse do?",
+      "video_id": "5um211saCjk",
+      "link": "https://www.youtube.com/shorts/5um211saCjk",
+      "thumbnail": "https://i2.ytimg.com/vi/5um211saCjk/hqdefault.jpg",
+      "published": "2026-12-17T19:17:41+00:00",
+      "title_th": "How much can Meta Muse do?"
+    },
+    {
+      "channel": "Unbox Therapy",
+      "country": "US",
+      "title_en": "These Headphones Cost WHAT?",
+      "video_id": "rZKmI639usU",
+      "link": "https://www.youtube.com/shorts/rZKmI639usU",
+      "thumbnail": "https://i3.ytimg.com/vi/rZKmI639usU/hqdefault.jpg",
+      "published": "2026-12-15T20:27:07+00:00",
+      "title_th": "These Headphones Cost WHAT?"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "คนไทยทำงานนานสุด หรือแค่อยู่ ออฟฟิศนาน ?",
-      "video_id": "wApBXWKu9Ts",
-      "link": "https://www.youtube.com/shorts/wApBXWKu9Ts",
-      "thumbnail": "https://i4.ytimg.com/vi/wApBXWKu9Ts/hqdefault.jpg",
-      "published": "2026-12-28T00:00:20+00:00",
-      "title_th": "คนไทยทำงานนานสุด หรือแค่อยู่ ออฟฟิศนาน ?"
+      "title_en": "พูดไทยไม่ชัด แต่คนไทยไม่เคยมองเป็นคนนอก",
+      "video_id": "GXsGoTxbImI",
+      "link": "https://www.youtube.com/shorts/GXsGoTxbImI",
+      "thumbnail": "https://i4.ytimg.com/vi/GXsGoTxbImI/hqdefault.jpg",
+      "published": "2026-12-28T14:00:36+00:00",
+      "title_th": "พูดไทยไม่ชัด แต่คนไทยไม่เคยมองเป็นคนนอก"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "ยื้อชีวิต เพื่อเงินบำนาญ",
-      "video_id": "9j4sT-GB6Pc",
-      "link": "https://www.youtube.com/shorts/9j4sT-GB6Pc",
-      "thumbnail": "https://i2.ytimg.com/vi/9j4sT-GB6Pc/hqdefault.jpg",
-      "published": "2026-12-27T23:00:24+00:00",
-      "title_th": "ยื้อชีวิต เพื่อเงินบำนาญ"
+      "title_en": "สอบใบขับขี่สวีเดน ต้องห้อยหัวในรถจริงไหม? เปิดกฎหมายดูให้แล้ว #ใบขับขี่ #สวีเดน",
+      "video_id": "o8d77oVOzGc",
+      "link": "https://www.youtube.com/shorts/o8d77oVOzGc",
+      "thumbnail": "https://i4.ytimg.com/vi/o8d77oVOzGc/hqdefault.jpg",
+      "published": "2026-12-28T09:03:16+00:00",
+      "title_th": "สอบใบขับขี่สวีเดน ต้องห้อยหัวในรถจริงไหม? เปิดกฎหมายดูให้แล้ว #ใบขับขี่ #สวีเดน"
+    },
+    {
+      "channel": "Beartai",
+      "country": "TH",
+      "title_en": "เจ มณฑล ปิดตัว Asiola หลังทำ 2 ปี เพราะคนมองว่าศิลปินดังแล้ว รวยแล้ว จะมาระดมทุนทำไม",
+      "video_id": "TCpeo9lmbG4",
+      "link": "https://www.youtube.com/shorts/TCpeo9lmbG4",
+      "thumbnail": "https://i1.ytimg.com/vi/TCpeo9lmbG4/hqdefault.jpg",
+      "published": "2026-12-28T08:00:28+00:00",
+      "title_th": "เจ มณฑล ปิดตัว Asiola หลังทำ 2 ปี เพราะคนมองว่าศิลปินดังแล้ว รวยแล้ว จะมาระดมทุนทำไม"
+    },
+    {
+      "channel": "Droidsans",
+      "country": "TH",
+      "title_en": "ทดสอบ Galaxy A57 กับชิป Exynos ใหม่ ดีกว่าเดิมแค่ไหน แก้ไขอะไรไปบ้าง",
+      "video_id": "OaH5jdwe1xk",
+      "link": "https://www.youtube.com/watch?v=OaH5jdwe1xk",
+      "thumbnail": "https://i4.ytimg.com/vi/OaH5jdwe1xk/hqdefault.jpg",
+      "published": "2026-12-28T11:30:28+00:00",
+      "title_th": "ทดสอบ Galaxy A57 กับชิป Exynos ใหม่ ดีกว่าเดิมแค่ไหน แก้ไขอะไรไปบ้าง"
     },
     {
       "channel": "Droidsans",
@@ -719,16 +789,6 @@
       "thumbnail": "https://i3.ytimg.com/vi/vgqT6tcspso/hqdefault.jpg",
       "published": "2026-12-27T13:00:33+00:00",
       "title_th": "เปิด Exynos 2700 ต้อนรับ Galaxy S27/ HUAWEI ครองตลาดอุปกรณ์สวมใส่/ เช็คสิทธิ์ไทยช่วยไทยใช้ที่ไหนบ้าง"
-    },
-    {
-      "channel": "Droidsans",
-      "country": "TH",
-      "title_en": "5,000 บาทที่ยังให้มาครบ TECNO Spark 50 5G ความจุเยอะ ชิปแรง รองรับ 5G #Tecno #Spark50",
-      "video_id": "cxKLulg9QN8",
-      "link": "https://www.youtube.com/shorts/cxKLulg9QN8",
-      "thumbnail": "https://i4.ytimg.com/vi/cxKLulg9QN8/hqdefault.jpg",
-      "published": "2026-12-25T13:00:36+00:00",
-      "title_th": "5,000 บาทที่ยังให้มาครบ TECNO Spark 50 5G ความจุเยอะ ชิปแรง รองรับ 5G #Tecno #Spark50"
     }
   ]
 }
