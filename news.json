@@ -1,18 +1,42 @@
 {
-  "generated_at": "2026-12-29T21:58:20.681164+00:00",
+  "generated_at": "2026-12-30T04:11:02.555859+00:00",
   "count": 50,
   "articles": [
     {
       "source": "TechCrunch",
       "flag": "US",
       "category": "startup",
+      "title_en": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary_en": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published": "Wed, 30 Dec 2026 00:02:26 +0000",
+      "title_th": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary_th": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+    },
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "startup",
+      "title_en": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary_en": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "published": "Tue, 29 Dec 2026 23:23:56 +0000",
+      "title_th": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary_th": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+    },
+    {
+      "source": "TechCrunch",
+      "flag": "US",
+      "category": "startup",
       "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "summary_en": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "summary_en": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
       "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "published": "Tue, 29 Dec 2026 20:15:00 +0000",
       "title_th": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "summary_th": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+      "summary_th": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
     },
     {
       "source": "TechCrunch",
@@ -39,28 +63,16 @@
       "summary_th": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants."
     },
     {
-      "source": "TechCrunch",
+      "source": "The Verge",
       "flag": "US",
-      "category": "startup",
-      "title_en": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "summary_en": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "published": "Tue, 29 Dec 2026 16:05:00 +0000",
-      "title_th": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "summary_th": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
-    },
-    {
-      "source": "TechCrunch",
-      "flag": "US",
-      "category": "startup",
-      "title_en": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "summary_en": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-      "published": "Tue, 29 Dec 2026 16:00:00 +0000",
-      "title_th": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "summary_th": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special."
+      "category": "software",
+      "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "summary_en": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "published": "2026-12-29T17:44:41-05:00",
+      "title_th": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "summary_th": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]"
     },
     {
       "source": "The Verge",
@@ -109,18 +121,6 @@
       "published": "2026-12-29T09:00:00-05:00",
       "title_th": "A new app tries to redefine your relationship with phone calls",
       "summary_th": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "software",
-      "title_en": "PlayStation has been training AI on your personal data for months",
-      "summary_en": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "published": "2026-12-29T08:57:14-05:00",
-      "title_th": "PlayStation has been training AI on your personal data for months",
-      "summary_th": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]"
     },
     {
       "source": "Ars Technica",
@@ -305,6 +305,54 @@
     {
       "source": "Engadget",
       "flag": "US",
+      "category": "chip",
+      "title_en": "How to block any website on Chrome",
+      "summary_en": "The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome.",
+      "image": "https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg",
+      "link": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/",
+      "published": "Wed, 30 Dec 2026 01:00:00 +0000",
+      "title_th": "How to block any website on Chrome",
+      "summary_th": "The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "The reason why some USB ports are white",
+      "summary_en": "Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest.",
+      "image": "https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg",
+      "link": "https://www.engadget.com/2354142/reason-why-usb-ports-white/",
+      "published": "Wed, 30 Dec 2026 00:00:00 +0000",
+      "title_th": "The reason why some USB ports are white",
+      "summary_th": "Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "What Apple's iCloud link checks could mean for your security",
+      "summary_en": "Apple will scan public iCloud links for harmful content starting with iOS 27.3. Here's what gets checked, and what it means for your privacy.",
+      "image": "https://www.engadget.com/img/gallery/what-apples-icloud-link-checks-could-mean-for-your-security/l-intro-1797612019.jpg",
+      "link": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
+      "published": "Tue, 29 Dec 2026 23:00:00 +0000",
+      "title_th": "What Apple's iCloud link checks could mean for your security",
+      "summary_th": "Apple will scan public iCloud links for harmful content starting with iOS 27.3. Here's what gets checked, and what it means for your privacy."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
+      "title_en": "Meta AI chief says 'humans are so stupid' in leaked comments",
+      "summary_en": "He also described the company's previous AI work as a \"s**t show.\"",
+      "image": "https://www.engadget.com/img/gallery/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/l-intro-1798584488.jpg",
+      "link": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+      "published": "Tue, 29 Dec 2026 22:49:58 +0000",
+      "title_th": "Meta AI chief says 'humans are so stupid' in leaked comments",
+      "summary_th": "He also described the company's previous AI work as a \"s**t show.\""
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
       "category": "gadget",
       "title_en": "How long is a new Samsung Galaxy phone actually supposed to last?",
       "summary_en": "Before you buy a Samsung Galaxy phone, take a look at what the expected lifespan actually is, factoring in both software updates and hardware durability.",
@@ -315,52 +363,16 @@
       "summary_th": "Before you buy a Samsung Galaxy phone, take a look at what the expected lifespan actually is, factoring in both software updates and hardware durability."
     },
     {
-      "source": "Engadget",
+      "source": "IEEE Spectrum",
       "flag": "US",
       "category": "gadget",
-      "title_en": "These 5 MacBook Pro settings can help boost your productivity",
-      "summary_en": "If you're a power user with a MacBook Pro, it's time to make the most of the latest version of macOS.",
-      "image": "https://www.engadget.com/img/gallery/these-5-macbook-pro-settings-can-help-boost-your-productivity/l-intro-1798024832.jpg",
-      "link": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
-      "published": "Tue, 29 Dec 2026 19:00:00 +0000",
-      "title_th": "These 5 MacBook Pro settings can help boost your productivity",
-      "summary_th": "If you're a power user with a MacBook Pro, it's time to make the most of the latest version of macOS."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
-      "summary_en": "Anthropic CEO Dario Amodei and Google CEO Sundar Pichai will also attend the Feb 9 hearing.",
-      "image": "https://www.engadget.com/img/gallery/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/l-intro-1798568561.jpg",
-      "link": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
-      "published": "Tue, 29 Dec 2026 18:23:59 +0000",
-      "title_th": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
-      "summary_th": "Anthropic CEO Dario Amodei and Google CEO Sundar Pichai will also attend the Feb 9 hearing."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "Why your GoPro Webcam app won't open and how to fix it",
-      "summary_en": "These fixes can prod GoPro's Webcam app into working again when it won't open. The camera app has some inherent limitations to know about, though.",
-      "image": "https://www.engadget.com/img/gallery/why-your-gopro-webcam-app-wont-open-and-how-to-fix-it/l-intro-1797522374.jpg",
-      "link": "https://www.engadget.com/2349461/why-gopro-webcam-app-wont-open-fixes/",
-      "published": "Tue, 29 Dec 2026 18:00:00 +0000",
-      "title_th": "Why your GoPro Webcam app won't open and how to fix it",
-      "summary_th": "These fixes can prod GoPro's Webcam app into working again when it won't open. The camera app has some inherent limitations to know about, though."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "The meaning behind the little arrow icons on your Android phone",
-      "summary_en": "Understanding the up and down arrows on your Android phone, or an arrow with a phone symbol in the status bar, is easy with a few simple tips",
-      "image": "https://www.engadget.com/img/gallery/the-meaning-behind-the-little-arrow-icons-on-your-android-phone/l-intro-1798046556.jpg",
-      "link": "https://www.engadget.com/2355523/little-arrow-icons-meaning-android-phone/",
-      "published": "Tue, 29 Dec 2026 17:45:00 +0000",
-      "title_th": "The meaning behind the little arrow icons on your Android phone",
-      "summary_th": "Understanding the up and down arrows on your Android phone, or an arrow with a phone symbol in the status bar, is easy with a few simple tips"
+      "title_en": "Teen Mentors Open the Door to STEM Research",
+      "summary_en": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The two met through Next in Research (NIR), a free, student-led program launched in April that matches middle school students with high school mentors in Virginia to conduct in-depth scientific research projects during the summer. Its goal is to show the younger students that advanced research is within their reach, regardless of experience or access to laboratory resources. IEEE honors high school innovators through its Presidents’ Scholarship , and NIR aims to encourage students to get interested ",
+      "image": "https://spectrum.ieee.org/media-library/a-classroom-of-middle-school-students-working-on-origami-at-their-desks.jpg?id=69028399&width=980",
+      "link": "https://spectrum.ieee.org/teen-mentors-stem-research",
+      "published": "Tue, 29 Dec 2026 19:00:03 +0000",
+      "title_th": "Teen Mentors Open the Door to STEM Research",
+      "summary_th": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The two met through Next in Research (NIR), a free, student-led program launched in April that matches middle school students with high school mentors in Virginia to conduct in-depth scientific research projects during the summer. Its goal is to show the younger students that advanced research is within their reach, regardless of experience or access to laboratory resources. IEEE honors high school innovators through its Presidents’ Scholarship , and NIR aims to encourage students to get interested "
     },
     {
       "source": "IEEE Spectrum",
@@ -411,16 +423,40 @@
       "summary_th": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It operates right on the computer memory, eliminating the time- and energy-consuming wait for data to move between memory and logic chips. Researchers have explored it for edge devices like wearables and autonomous vehicles , where fast, low-power inference is of the essence. Low accuracy has kept analog from handling heavy-duty LLMs. Yet chip designers like Mythic, EnCharge AI , and others are now exploring analog for tasks that formerly belonged to GPUs because data centers’ "
     },
     {
-      "source": "IEEE Spectrum",
-      "flag": "US",
-      "category": "robot",
-      "title_en": "IEEE Commemorates 150 Years of the Telephone",
-      "summary_en": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his harmonic telegraph. To celebrate the 150th anniversary of Bell’s achievement, IEEE cohosted an event marking the anniversary of his foundational patent being granted. The event was held at the U.S. Patent and Trademark Office ’s (USPTO) headquarters in Washington, D.C. IEEE collaborated with descendents of Bell, AT&T , the U.S. Library of Congress , Qualcomm , the Smithsonian Institution , and a number of patent and professional organizations. Panelist",
-      "image": "https://spectrum.ieee.org/media-library/a-replica-of-alexander-graham-bells-liquid-transmitter-which-consists-of-a-funnel-shaped-diaphragm-with-a-needle-at-the-bottom.jpg?id=68992396&width=980",
-      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "published": "Thu, 24 Dec 2026 19:00:03 +0000",
-      "title_th": "IEEE Commemorates 150 Years of the Telephone",
-      "summary_th": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his harmonic telegraph. To celebrate the 150th anniversary of Bell’s achievement, IEEE cohosted an event marking the anniversary of his foundational patent being granted. The event was held at the U.S. Patent and Trademark Office ’s (USPTO) headquarters in Washington, D.C. IEEE collaborated with descendents of Bell, AT&T , the U.S. Library of Congress , Qualcomm , the Smithsonian Institution , and a number of patent and professional organizations. Panelist"
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Apple rolls out age confirmation for new Apple Accounts in California",
+      "summary_en": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the company has officially revealed more information — and says that changes take effect today. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+      "published": "Wed, 30 Dec 2026 00:14:24 +0000",
+      "title_th": "Apple rolls out age confirmation for new Apple Accounts in California",
+      "summary_th": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the company has officially revealed more information — and says that changes take effect today. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+      "summary_en": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/airpods-pro-3-table.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/",
+      "published": "Tue, 29 Dec 2026 23:11:35 +0000",
+      "title_th": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+      "summary_th": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "You can now control your self-hosted Hermes Agent from your iPhone",
+      "summary_en": "Following a public beta on TestFlight that kicked off in late October, Nous Research has officially launched its Hermes Mobile app on the App Store, letting users control their self-hosted Hermes Agent directly from an iPhone or iPad. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/hermes-mobile.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
+      "published": "Tue, 29 Dec 2026 23:05:08 +0000",
+      "title_th": "You can now control your self-hosted Hermes Agent from your iPhone",
+      "summary_th": "Following a public beta on TestFlight that kicked off in late October, Nous Research has officially launched its Hermes Mobile app on the App Store, letting users control their self-hosted Hermes Agent directly from an iPhone or iPad. Here are the details. more…"
     },
     {
       "source": "9to5Mac",
@@ -447,40 +483,16 @@
       "summary_th": "If you’ve been eyeing a wall-mounted Apple HomeView, Schneider Electric will soon launch a new mount with a key feature that has been missing from the other options currently available. Here are the details. more…"
     },
     {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
       "category": "gadget",
-      "title_en": "watchOS 27 has three new updates for Apple Watch faces",
-      "summary_en": "watchOS 27 packs a variety of new Apple Watch features, including three improvements for watch faces. Here’s what’s new. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-ultra-4-fi-hero.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces/",
-      "published": "Tue, 29 Dec 2026 20:11:12 +0000",
-      "title_th": "watchOS 27 has three new updates for Apple Watch faces",
-      "summary_th": "watchOS 27 packs a variety of new Apple Watch features, including three improvements for watch faces. Here’s what’s new. more…"
-    },
-    {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "How to watch the New Year’s Eve ball drop for free on Apple TV, iPhone, and iPad",
-      "summary_en": "You can watch the New Year’s Eve ball drop in Times Square for free on Apple TV, iPhone, and iPad. The commercial-free webcast starts at 6 p.m. ET on Thursday, December 31, and runs until 12:15 a.m. ET on January 1. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Apple-TV-4K-261013.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/29/watch-new-years-eve-ball-drop-free-apple-tv-iphone-ipad/",
-      "published": "Tue, 29 Dec 2026 20:00:35 +0000",
-      "title_th": "How to watch the New Year’s Eve ball drop for free on Apple TV, iPhone, and iPad",
-      "summary_th": "You can watch the New Year’s Eve ball drop in Times Square for free on Apple TV, iPhone, and iPad. The commercial-free webcast starts at 6 p.m. ET on Thursday, December 31, and runs until 12:15 a.m. ET on January 1. more…"
-    },
-    {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Apple TV’s latest canceled shows make sense, except for one",
-      "summary_en": "Last week we learned that Apple TV quietly canceled nearly 10 series over the last couple years that went unreported. And while most of the canceled series are unsurprising, there’s one big exception. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/08/apple-tv-logo.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one/",
-      "published": "Tue, 29 Dec 2026 18:39:50 +0000",
-      "title_th": "Apple TV’s latest canceled shows make sense, except for one",
-      "summary_th": "Last week we learned that Apple TV quietly canceled nearly 10 series over the last couple years that went unreported. And while most of the canceled series are unsurprising, there’s one big exception. more…"
+      "title_en": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
+      "summary_en": "After introducing in 2025 , Google is removing Camera Coach from the Pixel 10 and Pixel 11 in January 2027. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/08/Pixel-10-Camera-Coach-UI.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/",
+      "published": "Tue, 29 Dec 2026 22:00:00 +0000",
+      "title_th": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
+      "summary_th": "After introducing in 2025 , Google is removing Camera Coach from the Pixel 10 and Pixel 11 in January 2027. more…"
     },
     {
       "source": "9to5Google",
@@ -493,6 +505,18 @@
       "published": "Tue, 29 Dec 2026 19:30:00 +0000",
       "title_th": "Google Pixel sale brings boosted trade-ins and 12 months of Google Fi for free",
       "summary_th": "There’s a crazy Google Pixel sale to end the year, with Best Buy not only offering boosted trade-ins towards a new Pixel phone, but also a full year of Google Fi service for free. more…"
+    },
+    {
+      "source": "9to5Google",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Samsung’s latest Galaxy Buds Pro update introduces hearing aid support",
+      "summary_en": "Samsung is rolling out a new FDA-approved update to Galaxy Buds 4 Pro and Galaxy Buds 3 Pro users in the US designed around both improving your current ability to hear and protecting your hearing in the years to come. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/02/galaxy-buds-4-pro-1.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+      "published": "Tue, 29 Dec 2026 17:10:00 +0000",
+      "title_th": "Samsung’s latest Galaxy Buds Pro update introduces hearing aid support",
+      "summary_th": "Samsung is rolling out a new FDA-approved update to Galaxy Buds 4 Pro and Galaxy Buds 3 Pro users in the US designed around both improving your current ability to hear and protecting your hearing in the years to come. more…"
     },
     {
       "source": "9to5Google",
@@ -519,28 +543,40 @@
       "summary_th": "Google Health’s new breathing quality metric is promised to come to Fitbit Air eventually and, as it turns out, trackers are already collecting this data. more…"
     },
     {
-      "source": "9to5Google",
+      "source": "Electrek",
       "flag": "",
-      "category": "gadget",
-      "title_en": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
-      "summary_en": "Samsung’s Galaxy S27 Ultra is bringing some notable changes, but one of those is the removal of its 3x telephoto camera and the replacement, according to one leaker, sounds pretty… bad . more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-ultra-onl-2.webp?resize=1200,628",
-      "link": "https://9to5google.com/2026/12/29/samsung-galaxy-s27-ultra-3x-telephoto-camera-leak/",
-      "published": "Tue, 29 Dec 2026 16:30:00 +0000",
-      "title_th": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
-      "summary_th": "Samsung’s Galaxy S27 Ultra is bringing some notable changes, but one of those is the removal of its 3x telephoto camera and the replacement, according to one leaker, sounds pretty… bad . more…"
+      "category": "ev",
+      "title_en": "300 XCMG autonomous, battery-swapping haul trucks get trucks to work",
+      "summary_en": "Over 300 driverless, battery-electric haul trucks are currently hard at work in China’s Yimin open-pit mine, where automated battery swaps take less than six minutes and the machines are built to keep working ’round the clock, in temperatures as low as -40° C. The future is now, kids. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/xcmg_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/",
+      "published": "Wed, 30 Dec 2026 01:47:41 +0000",
+      "title_th": "300 XCMG autonomous, battery-swapping haul trucks get trucks to work",
+      "summary_th": "Over 300 driverless, battery-electric haul trucks are currently hard at work in China’s Yimin open-pit mine, where automated battery swaps take less than six minutes and the machines are built to keep working ’round the clock, in temperatures as low as -40° C. The future is now, kids. more…"
     },
     {
-      "source": "9to5Google",
+      "source": "Electrek",
       "flag": "",
-      "category": "gadget",
-      "title_en": "This slim but mighty magnetic Qi2 power bank is over $45 off",
-      "summary_en": "Since Qi2 gained support on newer Android devices, and with Pixel devices having built-in magnetic support, slim magnetic battery packs have easily become an essential accessory. One of our favorite Qi2 battery choices just went on sale. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/01/Baseus-magsafe-5000mah-2.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/29/baseus-qi2-slim-battery-goes-on-sale/",
-      "published": "Tue, 29 Dec 2026 16:16:07 +0000",
-      "title_th": "This slim but mighty magnetic Qi2 power bank is over $45 off",
-      "summary_th": "Since Qi2 gained support on newer Android devices, and with Pixel devices having built-in magnetic support, slim magnetic battery packs have easily become an essential accessory. One of our favorite Qi2 battery choices just went on sale. more…"
+      "category": "ev",
+      "title_en": "First-ever STIHL electric snow blower clears a 10 car driveway on a single charge",
+      "summary_en": "As if to prove there’s no business like snow business the lawncare experts at STIHL are expanding their lineup with the new SFA 120, the company’s first-ever electric snow blower – and it’s packing with some pretty respectable driveway-clearing credentials! more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/stihl_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/29/stihl-first-ever-electric-snow-blower-clears-a-10-car-driveway-on-a-single-charge/",
+      "published": "Wed, 30 Dec 2026 01:08:20 +0000",
+      "title_th": "First-ever STIHL electric snow blower clears a 10 car driveway on a single charge",
+      "summary_th": "As if to prove there’s no business like snow business the lawncare experts at STIHL are expanding their lineup with the new SFA 120, the company’s first-ever electric snow blower – and it’s packing with some pretty respectable driveway-clearing credentials! more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
+      "title_en": "BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action",
+      "summary_en": "BYD is making advanced driver assistance much more accessible, bringing Tesla FSD-style city navigation to around 3 million vehicles in China for free, including some of its most affordable models like the Seagull, which starts under $10,000. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BYD-free-city-navigation.jpeg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/",
+      "published": "Tue, 29 Dec 2026 23:11:24 +0000",
+      "title_th": "BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action",
+      "summary_th": "BYD is making advanced driver assistance much more accessible, bringing Tesla FSD-style city navigation to around 3 million vehicles in China for free, including some of its most affordable models like the Seagull, which starts under $10,000. more…"
     },
     {
       "source": "Electrek",
@@ -565,42 +601,6 @@
       "published": "Tue, 29 Dec 2026 19:02:01 +0000",
       "title_th": "Lucid is offering up to $16,000 off the Gravity, but these EV deals won’t return in 2027",
       "summary_th": "Lucid is giving shoppers one last chance to save big on its electric vehicles before most of its current incentives disappear in 2027. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more",
-      "summary_en": "Our penultimate Green Deals edition for 2026 is focusing on tool deals, starting with the roundup of EGO snow clearing solutions with up to $200 savings at lows, like the heavy-duty 24-inch Two-Stage Cordless Snow Blower with 2x 6.0Ah batteries at $1,499 , and others from $299. From that brand we also spotted the 21-inch Cordless Touch Drive Mower with a 7.5Ah battery at its $599 2026 low , while the Greenworks 48V (24V x 2) 14-inch Cordless Chainsaw kit is down at $179 , and the handy Worx Aerocart Firewood Carrier Attachment is down at $33 – plus, plenty more ongoing sales waiting down below, including all our favorite collected EV deals. Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing deals . Also, check out the new Electrek ",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/EGO-Greenworks-Worx-GDs-FI.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower/",
-      "published": "Tue, 29 Dec 2026 19:00:00 +0000",
-      "title_th": "EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more",
-      "summary_th": "Our penultimate Green Deals edition for 2026 is focusing on tool deals, starting with the roundup of EGO snow clearing solutions with up to $200 savings at lows, like the heavy-duty 24-inch Two-Stage Cordless Snow Blower with 2x 6.0Ah batteries at $1,499 , and others from $299. From that brand we also spotted the 21-inch Cordless Touch Drive Mower with a 7.5Ah battery at its $599 2026 low , while the Greenworks 48V (24V x 2) 14-inch Cordless Chainsaw kit is down at $179 , and the handy Worx Aerocart Firewood Carrier Attachment is down at $33 – plus, plenty more ongoing sales waiting down below, including all our favorite collected EV deals. Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing deals . Also, check out the new Electrek "
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "BMW may have a luxury EV hit on its hands, and the sales numbers back it up",
-      "summary_en": "BMW might have finally cracked the luxury EV formula. Its new iX3 is off to an impressive start, outselling luxury EV rivals just months after hitting the road. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-iX3-sales-EV.jpeg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/29/bmw-luxury-ev-hit-sales/",
-      "published": "Tue, 29 Dec 2026 17:25:08 +0000",
-      "title_th": "BMW may have a luxury EV hit on its hands, and the sales numbers back it up",
-      "summary_th": "BMW might have finally cracked the luxury EV formula. Its new iX3 is off to an impressive start, outselling luxury EV rivals just months after hitting the road. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Tesla bans Cybercab resale without its OK, but can buy it back anytime",
-      "summary_en": "You can buy a Tesla Cybercab for $29,990, but you can’t sell it without Tesla’s written permission. Break that rule and Tesla can shut the car down remotely and charge you at least $50,000. Tesla, on the other hand, can buy the car back from you whenever it wants, at a price it determines. That further highlights our point that Tesla isn’t really selling the Cybercab to personal buyers, which is what Elon Musk’s bet with MKBHD calls for. It’s effectively leasing it, with a $30,000 down payment and an infinitely variable rate of $300 a month. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Tesla-Cybercab-orders.jpeg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback/",
-      "published": "Tue, 29 Dec 2026 15:00:15 +0000",
-      "title_th": "Tesla bans Cybercab resale without its OK, but can buy it back anytime",
-      "summary_th": "You can buy a Tesla Cybercab for $29,990, but you can’t sell it without Tesla’s written permission. Break that rule and Tesla can shut the car down remotely and charge you at least $50,000. Tesla, on the other hand, can buy the car back from you whenever it wants, at a price it determines. That further highlights our point that Tesla isn’t really selling the Cybercab to personal buyers, which is what Elon Musk’s bet with MKBHD calls for. It’s effectively leasing it, with a $30,000 down payment and an infinitely variable rate of $300 a month. more…"
     }
   ],
   "indices": [
@@ -664,9 +664,9 @@
       "symbol": "DELTA.BK",
       "name": "Delta Electronics",
       "market": "TH",
-      "price": 192.0,
-      "change": 1.0,
-      "change_pct": 0.52
+      "price": 192.5,
+      "change": 0.5,
+      "change_pct": 0.26
     }
   ],
   "reviews": [
@@ -733,32 +733,32 @@
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "หมอเด็กขอไว้ ก่อน 3 ขวบ อย่าให้ลูกดูจอ",
-      "video_id": "jBNq8lC6IHc",
-      "link": "https://www.youtube.com/shorts/jBNq8lC6IHc",
-      "thumbnail": "https://i3.ytimg.com/vi/jBNq8lC6IHc/hqdefault.jpg",
-      "published": "2026-12-29T14:00:12+00:00",
-      "title_th": "หมอเด็กขอไว้ ก่อน 3 ขวบ อย่าให้ลูกดูจอ"
+      "title_en": "เด็กที่พูดว่า ไม่เคยแพ้ใคร เปราะบางที่สุด",
+      "video_id": "bBeuN7OTyZM",
+      "link": "https://www.youtube.com/shorts/bBeuN7OTyZM",
+      "thumbnail": "https://i3.ytimg.com/vi/bBeuN7OTyZM/hqdefault.jpg",
+      "published": "2026-12-30T02:00:33+00:00",
+      "title_th": "เด็กที่พูดว่า ไม่เคยแพ้ใคร เปราะบางที่สุด"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "คำว่ารักของเด็ก เท่ากับเวลา",
-      "video_id": "S_AupxSlVnY",
-      "link": "https://www.youtube.com/shorts/S_AupxSlVnY",
-      "thumbnail": "https://i4.ytimg.com/vi/S_AupxSlVnY/hqdefault.jpg",
-      "published": "2026-12-29T12:00:33+00:00",
-      "title_th": "คำว่ารักของเด็ก เท่ากับเวลา"
+      "title_en": "พนักงานยังมี KPI แล้วรัฐบาล ทำไมไม่มี ?",
+      "video_id": "ZyIb2RbL1JY",
+      "link": "https://www.youtube.com/shorts/ZyIb2RbL1JY",
+      "thumbnail": "https://i3.ytimg.com/vi/ZyIb2RbL1JY/hqdefault.jpg",
+      "published": "2026-12-30T00:00:29+00:00",
+      "title_th": "พนักงานยังมี KPI แล้วรัฐบาล ทำไมไม่มี ?"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "ปีหน้า เหว่งจะเฟดหน้ากล้อง",
-      "video_id": "i1f3ezakK4E",
-      "link": "https://www.youtube.com/shorts/i1f3ezakK4E",
-      "thumbnail": "https://i2.ytimg.com/vi/i1f3ezakK4E/hqdefault.jpg",
-      "published": "2026-12-29T08:00:14+00:00",
-      "title_th": "ปีหน้า เหว่งจะเฟดหน้ากล้อง"
+      "title_en": "หายใจก็อ้วน เพราะกล้ามเนื้อหาย ?",
+      "video_id": "25azgV6f55g",
+      "link": "https://www.youtube.com/shorts/25azgV6f55g",
+      "thumbnail": "https://i3.ytimg.com/vi/25azgV6f55g/hqdefault.jpg",
+      "published": "2026-12-29T23:00:01+00:00",
+      "title_th": "หายใจก็อ้วน เพราะกล้ามเนื้อหาย ?"
     },
     {
       "channel": "Droidsans",
