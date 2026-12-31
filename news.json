@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:16:26.640608+00:00",
+  "generated_at": "2026-12-31T01:46:16.053216+00:00",
   "count": 50,
   "articles": [
     {
@@ -185,18 +185,6 @@
     {
       "source": "Wired",
       "flag": "US",
-      "category": "review",
-      "title_en": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-      "summary_en": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-      "image": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
-      "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
-      "published": "Wed, 30 Dec 2026 11:30:00 +0000",
-      "title_th": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-      "summary_th": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur."
-    },
-    {
-      "source": "Wired",
-      "flag": "US",
       "category": "ai",
       "title_en": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
       "summary_en": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
@@ -205,6 +193,18 @@
       "published": "Wed, 30 Dec 2026 11:30:00 +0000",
       "title_th": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
       "summary_th": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun."
+    },
+    {
+      "source": "Wired",
+      "flag": "US",
+      "category": "review",
+      "title_en": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "summary_en": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
+      "image": "https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg",
+      "link": "https://www.wired.com/story/best-pet-hair-vacuums/",
+      "published": "Wed, 30 Dec 2026 11:30:00 +0000",
+      "title_th": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+      "summary_th": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur."
     },
     {
       "source": "Wired",
@@ -426,6 +426,42 @@
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
+      "title_en": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+      "summary_en": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/37signals.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+      "published": "Thu, 31 Dec 2026 01:04:52 +0000",
+      "title_th": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+      "summary_th": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here are the details. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
+      "summary_en": "In an interview with Fortune , Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the details. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/browser-choice-screen.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/",
+      "published": "Wed, 30 Dec 2026 23:09:50 +0000",
+      "title_th": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
+      "summary_th": "In an interview with Fortune , Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the details. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+      "summary_en": "The NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances. So what does this mean for Apple? The company uses one of the technologies to verify which device sent an iMessage. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/",
+      "published": "Wed, 30 Dec 2026 22:56:06 +0000",
+      "title_th": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+      "summary_th": "The NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances. So what does this mean for Apple? The company uses one of the technologies to verify which device sent an iMessage. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
       "title_en": "Apple TV to face new Brazilian content requirements starting in 2027",
       "summary_en": "Brazil’s President Luiz Inácio Lula da Silva signed a new law that will require streaming services such as Apple TV to dedicate a minimum share of their catalogs in the country to Brazilian productions, among other changes. Here are the details. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/01/apple-tv-logo-black.jpg?quality=82&strip=all&resize=1200,628",
@@ -447,40 +483,16 @@
       "summary_th": "iOS 28’s unveiling will happen in early June at WWDC, a little over five months from now. Here are three new iPhone features to expect in iOS 28 per early rumors. more…"
     },
     {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
       "category": "gadget",
-      "title_en": "Apple Wallet’s Digital ID feature now more useful in these US states",
-      "summary_en": "Apple Wallet introduced a new Digital ID feature in iOS 26 that recently got more useful in the biggest US states. Here’s how. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/apple-wallet-app-ios-26.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states/",
-      "published": "Wed, 30 Dec 2026 18:26:34 +0000",
-      "title_th": "Apple Wallet’s Digital ID feature now more useful in these US states",
-      "summary_th": "Apple Wallet introduced a new Digital ID feature in iOS 26 that recently got more useful in the biggest US states. Here’s how. more…"
-    },
-    {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
-      "summary_en": "Apple Photos introduced many new features in iOS 27, including four that are especially easy to miss. Here’s what’s new. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss/",
-      "published": "Wed, 30 Dec 2026 16:51:19 +0000",
-      "title_th": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
-      "summary_th": "Apple Photos introduced many new features in iOS 27, including four that are especially easy to miss. Here’s what’s new. more…"
-    },
-    {
-      "source": "9to5Mac",
-      "flag": "",
-      "category": "review",
-      "title_en": "2026 Apple year in review",
-      "summary_en": "Benjamin and Chance look back on everything notable from 2026, including the launch of iPhone Duo, MacBook Neo, HomeView as well as the Apple CEO transition, hard-to-stomach price increases, Apple’s 50th anniversary and so much more. And in Happy Hour Plus, Benjamin and Chance score how well they did on their yearly predictions. Subscribe at 9to5mac.com/join , and save 20% on an annual Happy Hour Plus plan with code HOLIDAY at checkout through January 1. Sponsored by Ema : Ema is a suite of AI Employees for HR and IT. Try it today at ema.ai/happyhour . Sponsored by Square : Run your business your way with Square. Get up to $200 off Square hardware when you sign up at square.com/go/happyhour ! #squarepod more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/30/happy-hour-623/",
-      "published": "Wed, 30 Dec 2026 16:46:44 +0000",
-      "title_th": "2026 Apple year in review",
-      "summary_th": "Benjamin and Chance look back on everything notable from 2026, including the launch of iPhone Duo, MacBook Neo, HomeView as well as the Apple CEO transition, hard-to-stomach price increases, Apple’s 50th anniversary and so much more. And in Happy Hour Plus, Benjamin and Chance score how well they did on their yearly predictions. Subscribe at 9to5mac.com/join , and save 20% on an annual Happy Hour Plus plan with code HOLIDAY at checkout through January 1. Sponsored by Ema : Ema is a suite of AI Employees for HR and IT. Try it today at ema.ai/happyhour . Sponsored by Square : Run your business your way with Square. Get up to $200 off Square hardware when you sign up at square.com/go/happyhour ! #squarepod more…"
+      "title_en": "Gmail for Android gets big M3 Expressive settings redesign",
+      "summary_en": "A quality-of-life update to Gmail for Android redesigns settings with Material 3 Expressive for a more streamlined and user-friendly experience. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/gmail-1.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/",
+      "published": "Wed, 30 Dec 2026 22:03:04 +0000",
+      "title_th": "Gmail for Android gets big M3 Expressive settings redesign",
+      "summary_th": "A quality-of-life update to Gmail for Android redesigns settings with Material 3 Expressive for a more streamlined and user-friendly experience. more…"
     },
     {
       "source": "9to5Google",
@@ -531,16 +543,40 @@
       "summary_th": "With a downgrade set to be followed by another downgrade, Samsung is rumored to finally improve its telephoto camera on the Galaxy S28 Ultra. more…"
     },
     {
-      "source": "9to5Google",
+      "source": "Electrek",
       "flag": "",
-      "category": "gadget",
-      "title_en": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
-      "summary_en": "The holiday season might be wrapping up, but that just means gadget season is only beginning. Alongside CES taking over Las Vegas next week — and, apparently, the arrival of an all-new Moto Razr — Samsung is preparing for its first Galaxy Unpacked since the launch of this past summer’s Galaxy Z Fold 8, and it sounds like it’s not too far off on the horizon. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-onl-1.webp?resize=1200,628",
-      "link": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
-      "published": "Wed, 30 Dec 2026 15:24:39 +0000",
-      "title_th": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
-      "summary_th": "The holiday season might be wrapping up, but that just means gadget season is only beginning. Alongside CES taking over Las Vegas next week — and, apparently, the arrival of an all-new Moto Razr — Samsung is preparing for its first Galaxy Unpacked since the launch of this past summer’s Galaxy Z Fold 8, and it sounds like it’s not too far off on the horizon. more…"
+      "category": "ev",
+      "title_en": "China just rolled out a massive 25 MW offshore wind turbine",
+      "summary_en": "China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore wind turbine off the production line – and each turbine is able to have its own energy storage system. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Shanghai-Electric-25-MW-wind-turbine.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
+      "published": "Wed, 30 Dec 2026 23:13:41 +0000",
+      "title_th": "China just rolled out a massive 25 MW offshore wind turbine",
+      "summary_th": "China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore wind turbine off the production line – and each turbine is able to have its own energy storage system. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
+      "title_en": "BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028",
+      "summary_en": "BYD is planning to bring as many as 300 of its ultra-fast Flash Charging stations to Spain by 2028, expanding a network built around chargers capable of delivering up to 1,500 kW and topping off one of the Chinese brand’s electric vehicles in just five-minutes. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/byd_SPAIN_MAIN.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028/",
+      "published": "Wed, 30 Dec 2026 22:33:44 +0000",
+      "title_th": "BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028",
+      "summary_th": "BYD is planning to bring as many as 300 of its ultra-fast Flash Charging stations to Spain by 2028, expanding a network built around chargers capable of delivering up to 1,500 kW and topping off one of the Chinese brand’s electric vehicles in just five-minutes. more…"
+    },
+    {
+      "source": "Electrek",
+      "flag": "",
+      "category": "ev",
+      "title_en": "Podcast: our predictions in electrification in 2027",
+      "summary_en": "On the Electrek Podcast , we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss our predictions in electrification in 2027. more…",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2017/12/business_card-1.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://electrek.co/2026/12/30/podcast-our-predictions-in-electrification-in-2027/",
+      "published": "Wed, 30 Dec 2026 22:07:08 +0000",
+      "title_th": "Podcast: our predictions in electrification in 2027",
+      "summary_th": "On the Electrek Podcast , we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss our predictions in electrification in 2027. more…"
     },
     {
       "source": "Electrek",
@@ -565,42 +601,6 @@
       "published": "Wed, 30 Dec 2026 20:13:05 +0000",
       "title_th": "Toyota’s next Yaris could become an affordable EV",
       "summary_th": "Toyota has built its reputation on affordable small cars, but the next Yaris could be more than just another hybrid. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "EcoFlow’s final 2026 flash sale cuts $1,183 off power stations and alternator charger, Worx 2-in-1 chainsaw + polesaw low, more",
-      "summary_en": "We’re closing out this year’s Green Deals with a mix of new and continuing deals alike, led by EcoFlow’s final 2026 flash sale with up to $1,183 savings on three power station bundles and the 500W Alternator Charger at a new $169 low . We also spotted Worx’s 8A 10-inch Corded Electric 2-in-1 Chainsaw and Polesaw back at an $80 low , and plenty more from Lectric, EGO, Anker, and other brands down below. Happy New Year, we’ll see you all in 2027! Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing deals . Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories . more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/EcoFlow-Worx-Lectric-GDs-FI.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/30/ecoflow-final-2026-flash-sale-power-stations-and-alternator-charger/",
-      "published": "Wed, 30 Dec 2026 19:00:00 +0000",
-      "title_th": "EcoFlow’s final 2026 flash sale cuts $1,183 off power stations and alternator charger, Worx 2-in-1 chainsaw + polesaw low, more",
-      "summary_th": "We’re closing out this year’s Green Deals with a mix of new and continuing deals alike, led by EcoFlow’s final 2026 flash sale with up to $1,183 savings on three power station bundles and the 500W Alternator Charger at a new $169 low . We also spotted Worx’s 8A 10-inch Corded Electric 2-in-1 Chainsaw and Polesaw back at an $80 low , and plenty more from Lectric, EGO, Anker, and other brands down below. Happy New Year, we’ll see you all in 2027! Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing deals . Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories . more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
-      "summary_en": "Tesla’s engineers lost access to Anthropic’s Claude for a few days last month because of SpaceX, according to a new report from The New York Times. SpaceX engineers had been secretly using Anthropic’s AI models to train Grok. The report doesn’t accuse Tesla’s engineers of doing anything wrong. They lost a tool they rely on because of what another Elon Musk company did with it. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/01/Elon-Musk-self-dealing-Tesla-Spa.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
-      "published": "Wed, 30 Dec 2026 16:08:42 +0000",
-      "title_th": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
-      "summary_th": "Tesla’s engineers lost access to Anthropic’s Claude for a few days last month because of SpaceX, according to a new report from The New York Times. SpaceX engineers had been secretly using Anthropic’s AI models to train Grok. The report doesn’t accuse Tesla’s engineers of doing anything wrong. They lost a tool they rely on because of what another Elon Musk company did with it. more…"
-    },
-    {
-      "source": "Electrek",
-      "flag": "",
-      "category": "ev",
-      "title_en": "China revives EV subsidies of nearly $2,000 and cuts off gas cars",
-      "summary_en": "China will pay people to buy an electric car again in 2027, even if they don’t have an old one to trade in. The subsidy covers 6% of the price, up to 13,000 yuan (about $1,950). Gas cars are out. Smaller-engined ones still qualified for money under this year’s national trade-in program, but the 2027 version only covers battery-electric and plug-in hybrid vehicles. more…",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2025/05/BYD-sales-EV-Shanghai.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/",
-      "published": "Wed, 30 Dec 2026 15:50:49 +0000",
-      "title_th": "China revives EV subsidies of nearly $2,000 and cuts off gas cars",
-      "summary_th": "China will pay people to buy an electric car again in 2027, even if they don’t have an old one to trade in. The subsidy covers 6% of the price, up to 13,000 yuan (about $1,950). Gas cars are out. Smaller-engined ones still qualified for money under this year’s national trade-in program, but the 2027 version only covers battery-electric and plug-in hybrid vehicles. more…"
     }
   ],
   "indices": [
@@ -608,65 +608,65 @@
       "symbol": "NVDA",
       "name": "Nvidia",
       "market": "US",
-      "price": 136.67,
-      "change": -3.44,
-      "change_pct": -2.46
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     {
       "symbol": "TSLA",
       "name": "Tesla",
       "market": "US",
-      "price": 387.54,
-      "change": 3.3,
-      "change_pct": 0.86
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet",
       "market": "US",
-      "price": 282.05,
-      "change": -3.5,
-      "change_pct": -1.23
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
       "market": "US",
-      "price": 462.17,
-      "change": 0.33,
-      "change_pct": 0.07
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     {
       "symbol": "AAPL",
       "name": "Apple",
       "market": "US",
-      "price": 339.98,
-      "change": -3.42,
-      "change_pct": -1.0
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     {
       "symbol": "AMZN",
       "name": "Amazon",
       "market": "US",
-      "price": 271.84,
-      "change": -2.15,
-      "change_pct": -0.78
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     {
       "symbol": "META",
       "name": "Meta",
       "market": "US",
-      "price": 705.19,
-      "change": -16.88,
-      "change_pct": -2.34
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     {
       "symbol": "DELTA.BK",
       "name": "Delta Electronics",
       "market": "TH",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "price": 195.5,
+      "change": 3.5,
+      "change_pct": 1.82
     }
   ],
   "reviews": [
@@ -733,32 +733,32 @@
     {
       "channel": "Beartai",
       "country": "TH",
+      "title_en": "นักท่องเที่ยวลด แต่รายได้กลับเพิ่ม",
+      "video_id": "Nh0pFl83nyg",
+      "link": "https://www.youtube.com/shorts/Nh0pFl83nyg",
+      "thumbnail": "https://i3.ytimg.com/vi/Nh0pFl83nyg/hqdefault.jpg",
+      "published": "2026-12-31T00:00:27+00:00",
+      "title_th": "นักท่องเที่ยวลด แต่รายได้กลับเพิ่ม"
+    },
+    {
+      "channel": "Beartai",
+      "country": "TH",
+      "title_en": "นอนไม่ตรงเวลา ร่างกายรวนทั้งห้าง",
+      "video_id": "hiEuv_gUqGg",
+      "link": "https://www.youtube.com/shorts/hiEuv_gUqGg",
+      "thumbnail": "https://i1.ytimg.com/vi/hiEuv_gUqGg/hqdefault.jpg",
+      "published": "2026-12-30T23:00:35+00:00",
+      "title_th": "นอนไม่ตรงเวลา ร่างกายรวนทั้งห้าง"
+    },
+    {
+      "channel": "Beartai",
+      "country": "TH",
       "title_en": "ลำบากอาจไม่สำเร็จ แต่ไม่ลำบากไม่สำเร็จแน่",
       "video_id": "gQwmfxgGXMk",
       "link": "https://www.youtube.com/shorts/gQwmfxgGXMk",
       "thumbnail": "https://i4.ytimg.com/vi/gQwmfxgGXMk/hqdefault.jpg",
       "published": "2026-12-30T14:00:39+00:00",
       "title_th": "ลำบากอาจไม่สำเร็จ แต่ไม่ลำบากไม่สำเร็จแน่"
-    },
-    {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "ยกมาเหมือนกัน ทำไมสเต๊ก ทิปแพงกว่าสลัด",
-      "video_id": "z0dRtwsqfcc",
-      "link": "https://www.youtube.com/shorts/z0dRtwsqfcc",
-      "thumbnail": "https://i3.ytimg.com/vi/z0dRtwsqfcc/hqdefault.jpg",
-      "published": "2026-12-30T14:00:21+00:00",
-      "title_th": "ยกมาเหมือนกัน ทำไมสเต๊ก ทิปแพงกว่าสลัด"
-    },
-    {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "ฟูจิหลับมา 319 ปี ถ้าตื่นขึ้นมา โตเกียวเจออะไร #ภูเขาไฟฟูจิ",
-      "video_id": "umxsV5FUEyE",
-      "link": "https://www.youtube.com/shorts/umxsV5FUEyE",
-      "thumbnail": "https://i2.ytimg.com/vi/umxsV5FUEyE/hqdefault.jpg",
-      "published": "2026-12-30T12:00:39+00:00",
-      "title_th": "ฟูจิหลับมา 319 ปี ถ้าตื่นขึ้นมา โตเกียวเจออะไร #ภูเขาไฟฟูจิ"
     },
     {
       "channel": "Droidsans",
