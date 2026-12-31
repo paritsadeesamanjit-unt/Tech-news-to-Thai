@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:46:16.053216+00:00",
+  "generated_at": "2026-12-31T10:14:30.748714+00:00",
   "count": 50,
   "articles": [
     {
@@ -209,18 +209,6 @@
     {
       "source": "Wired",
       "flag": "US",
-      "category": "review",
-      "title_en": "Focal Diva Mezza Utopia Review: A Class of One",
-      "summary_en": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
-      "image": "https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg",
-      "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
-      "published": "Wed, 30 Dec 2026 11:00:00 +0000",
-      "title_th": "Focal Diva Mezza Utopia Review: A Class of One",
-      "summary_th": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot."
-    },
-    {
-      "source": "Wired",
-      "flag": "US",
       "category": "ai",
       "title_en": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
       "summary_en": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
@@ -229,6 +217,18 @@
       "published": "Wed, 30 Dec 2026 11:00:00 +0000",
       "title_th": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
       "summary_th": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life."
+    },
+    {
+      "source": "Wired",
+      "flag": "US",
+      "category": "review",
+      "title_en": "Focal Diva Mezza Utopia Review: A Class of One",
+      "summary_en": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
+      "image": "https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg",
+      "link": "https://www.wired.com/review/focal-diva-mezza-utopia/",
+      "published": "Wed, 30 Dec 2026 11:00:00 +0000",
+      "title_th": "Focal Diva Mezza Utopia Review: A Class of One",
+      "summary_th": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot."
     },
     {
       "source": "Wired",
@@ -608,57 +608,57 @@
       "symbol": "NVDA",
       "name": "Nvidia",
       "market": "US",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "price": 136.67,
+      "change": -3.44,
+      "change_pct": -2.46
     },
     {
       "symbol": "TSLA",
       "name": "Tesla",
       "market": "US",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "price": 387.54,
+      "change": 3.3,
+      "change_pct": 0.86
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet",
       "market": "US",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "price": 282.05,
+      "change": -3.5,
+      "change_pct": -1.23
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
       "market": "US",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "price": 462.17,
+      "change": 0.33,
+      "change_pct": 0.07
     },
     {
       "symbol": "AAPL",
       "name": "Apple",
       "market": "US",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "price": 339.98,
+      "change": -3.42,
+      "change_pct": -1.0
     },
     {
       "symbol": "AMZN",
       "name": "Amazon",
       "market": "US",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "price": 271.84,
+      "change": -2.15,
+      "change_pct": -0.78
     },
     {
       "symbol": "META",
       "name": "Meta",
       "market": "US",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "price": 705.19,
+      "change": -16.88,
+      "change_pct": -2.34
     },
     {
       "symbol": "DELTA.BK",
@@ -733,32 +733,32 @@
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "นักท่องเที่ยวลด แต่รายได้กลับเพิ่ม",
-      "video_id": "Nh0pFl83nyg",
-      "link": "https://www.youtube.com/shorts/Nh0pFl83nyg",
-      "thumbnail": "https://i3.ytimg.com/vi/Nh0pFl83nyg/hqdefault.jpg",
-      "published": "2026-12-31T00:00:27+00:00",
-      "title_th": "นักท่องเที่ยวลด แต่รายได้กลับเพิ่ม"
+      "title_en": "กินข้าวไม่หมด ป้าเยอรมันเดินมาเอาเรื่อง",
+      "video_id": "ulCFclbghaU",
+      "link": "https://www.youtube.com/shorts/ulCFclbghaU",
+      "thumbnail": "https://i2.ytimg.com/vi/ulCFclbghaU/hqdefault.jpg",
+      "published": "2026-12-31T08:00:09+00:00",
+      "title_th": "กินข้าวไม่หมด ป้าเยอรมันเดินมาเอาเรื่อง"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "นอนไม่ตรงเวลา ร่างกายรวนทั้งห้าง",
-      "video_id": "hiEuv_gUqGg",
-      "link": "https://www.youtube.com/shorts/hiEuv_gUqGg",
-      "thumbnail": "https://i1.ytimg.com/vi/hiEuv_gUqGg/hqdefault.jpg",
-      "published": "2026-12-30T23:00:35+00:00",
-      "title_th": "นอนไม่ตรงเวลา ร่างกายรวนทั้งห้าง"
+      "title_en": "ทำไมเหว่ง ไม่เดินพรมแดง ?",
+      "video_id": "dElPZ-whWG0",
+      "link": "https://www.youtube.com/shorts/dElPZ-whWG0",
+      "thumbnail": "https://i1.ytimg.com/vi/dElPZ-whWG0/hqdefault.jpg",
+      "published": "2026-12-31T08:00:02+00:00",
+      "title_th": "ทำไมเหว่ง ไม่เดินพรมแดง ?"
     },
     {
       "channel": "Beartai",
       "country": "TH",
-      "title_en": "ลำบากอาจไม่สำเร็จ แต่ไม่ลำบากไม่สำเร็จแน่",
-      "video_id": "gQwmfxgGXMk",
-      "link": "https://www.youtube.com/shorts/gQwmfxgGXMk",
-      "thumbnail": "https://i4.ytimg.com/vi/gQwmfxgGXMk/hqdefault.jpg",
-      "published": "2026-12-30T14:00:39+00:00",
-      "title_th": "ลำบากอาจไม่สำเร็จ แต่ไม่ลำบากไม่สำเร็จแน่"
+      "title_en": "ความเงียบของลูก บอกบางอย่างกับเราเสมอ",
+      "video_id": "tcRMxEyIGcI",
+      "link": "https://www.youtube.com/shorts/tcRMxEyIGcI",
+      "thumbnail": "https://i1.ytimg.com/vi/tcRMxEyIGcI/hqdefault.jpg",
+      "published": "2026-12-31T06:00:33+00:00",
+      "title_th": "ความเงียบของลูก บอกบางอย่างกับเราเสมอ"
     },
     {
       "channel": "Droidsans",
