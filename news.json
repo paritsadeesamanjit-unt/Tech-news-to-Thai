@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:26:56.287544+00:00",
+  "generated_at": "2027-01-02T02:03:56.142335+00:00",
   "count": 50,
   "articles": [
     {
@@ -65,6 +65,18 @@
     {
       "source": "The Verge",
       "flag": "US",
+      "category": "software",
+      "title_en": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary_en": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published": "2027-01-01T16:08:31-05:00",
+      "title_th": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary_th": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]"
+    },
+    {
+      "source": "The Verge",
+      "flag": "US",
       "category": "gadget",
       "title_en": "Google raises Pixel 11 prices by up to $350",
       "summary_en": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
@@ -109,18 +121,6 @@
       "published": "2027-01-01T08:00:00-05:00",
       "title_th": "Meet the new tech laws of 2027",
       "summary_th": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]"
-    },
-    {
-      "source": "The Verge",
-      "flag": "US",
-      "category": "review",
-      "title_en": "What to expect at CES 2027",
-      "summary_en": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0%2C10.601766195594%2C100%2C78.796467608813&w=1200",
-      "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-      "published": "2027-01-01T08:00:00-05:00",
-      "title_th": "What to expect at CES 2027",
-      "summary_th": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]"
     },
     {
       "source": "Ars Technica",
@@ -222,18 +222,6 @@
       "source": "Wired",
       "flag": "US",
       "category": "ai",
-      "title_en": "Top Home Depot Promo Codes: 30% Off in January 2027",
-      "summary_en": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
-      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
-      "link": "https://www.wired.com/story/home-depot-promo-code/",
-      "published": "Fri, 01 Jan 2027 06:00:00 +0000",
-      "title_th": "Top Home Depot Promo Codes: 30% Off in January 2027",
-      "summary_th": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January."
-    },
-    {
-      "source": "Wired",
-      "flag": "US",
-      "category": "ai",
       "title_en": "Columbia Promo Codes: 15% Off | January 2027",
       "summary_en": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
       "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png",
@@ -241,6 +229,18 @@
       "published": "Fri, 01 Jan 2027 06:00:00 +0000",
       "title_th": "Columbia Promo Codes: 15% Off | January 2027",
       "summary_th": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure."
+    },
+    {
+      "source": "Wired",
+      "flag": "US",
+      "category": "ai",
+      "title_en": "B&H Photo Promo Codes and Deals This January 2027",
+      "summary_en": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
+      "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg",
+      "link": "https://www.wired.com/story/bh-photo-coupon/",
+      "published": "Fri, 01 Jan 2027 06:00:00 +0000",
+      "title_th": "B&H Photo Promo Codes and Deals This January 2027",
+      "summary_th": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo."
     },
     {
       "source": "MIT Technology Review",
@@ -306,6 +306,18 @@
       "source": "Engadget",
       "flag": "US",
       "category": "chip",
+      "title_en": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+      "summary_en": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
+      "image": "https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg",
+      "link": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "published": "Fri, 01 Jan 2027 22:36:00 +0000",
+      "title_th": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+      "summary_th": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps."
+    },
+    {
+      "source": "Engadget",
+      "flag": "US",
+      "category": "chip",
       "title_en": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
       "summary_en": "The breach was discovered on December 15.",
       "image": "https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg",
@@ -349,18 +361,6 @@
       "published": "Thu, 31 Dec 2026 17:45:00 +0000",
       "title_th": "5 free diagnostic apps any PC owner can use",
       "summary_th": "Our PCs don't provide much information about what's going on behind the scenes, which is why diagnostic apps are so useful - especially when they're free."
-    },
-    {
-      "source": "Engadget",
-      "flag": "US",
-      "category": "chip",
-      "title_en": "Every browser has to add this privacy switch in 2027",
-      "summary_en": "A new law requires that all major internet browsers in 2027 provide a privacy setting that they didn't have in the past. Here's how to turn it on.",
-      "image": "https://www.engadget.com/img/gallery/every-browser-has-to-add-this-privacy-switch-in-2027/l-intro-1798664697.jpg",
-      "link": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
-      "published": "Thu, 31 Dec 2026 13:15:00 +0000",
-      "title_th": "Every browser has to add this privacy switch in 2027",
-      "summary_th": "A new law requires that all major internet browsers in 2027 provide a privacy setting that they didn't have in the past. Here's how to turn it on."
     },
     {
       "source": "IEEE Spectrum",
@@ -426,6 +426,30 @@
       "source": "9to5Mac",
       "flag": "",
       "category": "gadget",
+      "title_en": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
+      "summary_en": "Apple’s four-day New Year sale is live in Japan, where it’s already January 2. Select Macs come with an Apple Gift Card worth up to ¥48,000 (about $295). Four iPhone models qualify for both a gift card and a free limited-edition AirTag. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-japan-new-year-daruma-airtag-2027.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/",
+      "published": "Fri, 01 Jan 2027 23:35:10 +0000",
+      "title_th": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
+      "summary_th": "Apple’s four-day New Year sale is live in Japan, where it’s already January 2. Select Macs come with an Apple Gift Card worth up to ¥48,000 (about $295). Four iPhone models qualify for both a gift card and a free limited-edition AirTag. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
+      "title_en": "HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out",
+      "summary_en": "Adaptive Lighting is one of my favorite features in Apple Home, and it’s still frustrating that so few third-party lights support it. Once you get used to it, a lamp stuck at one color temperature all day feels broken. Aqara’s new smart lighting lineup includes six new products with plenty of great use cases. more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Aqara-adaptive-lighting.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5mac.com/2027/01/01/homekit-weekly-aqaras-new-smart-lights-bring-adaptive-lighting-indoors-and-out/",
+      "published": "Fri, 01 Jan 2027 19:58:00 +0000",
+      "title_th": "HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out",
+      "summary_th": "Adaptive Lighting is one of my favorite features in Apple Home, and it’s still frustrating that so few third-party lights support it. Once you get used to it, a lamp stuck at one color temperature all day feels broken. Aqara’s new smart lighting lineup includes six new products with plenty of great use cases. more…"
+    },
+    {
+      "source": "9to5Mac",
+      "flag": "",
+      "category": "gadget",
       "title_en": "My Apple Watch tips for New Year’s Day, from setup to closing your rings",
       "summary_en": "Apple Watch ( from $199, reg. $249 ) can be a great motivator if getting more active is one of your New Year’s resolutions for 2027. Whether you’re setting up your first Apple Watch or giving one you already own another shot, here are some of my favorite tips for getting started and making it your own. more…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/01/apple-watch-modular-ultra-new-years-day-2027.webp.png?resize=1200,628",
@@ -459,28 +483,28 @@
       "summary_th": "AI note-taking company Plaud is alerting users about a cybersecurity incident that affected a subset of its customer workspaces. Here are the details. more…"
     },
     {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
       "category": "gadget",
-      "title_en": "Here’s everything new Apple TV has coming in January",
-      "summary_en": "Apple TV kicks off the new year with three big series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to Apple TV in January. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/apple-tv-logo-mountains.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2/",
-      "published": "Fri, 01 Jan 2027 14:17:10 +0000",
-      "title_th": "Here’s everything new Apple TV has coming in January",
-      "summary_th": "Apple TV kicks off the new year with three big series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to Apple TV in January. more…"
+      "title_en": "Google Antigravity kicks off 2027 with Gemini quota reset",
+      "summary_en": "Following the previous one on Christmas Eve, Google Antigravity is rolling out another Gemini quota reset to celebrate 2027. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/Googlebook-Antigravity-Macro.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2027/01/01/google-antigravity-2027-quota-reset/",
+      "published": "Fri, 01 Jan 2027 23:13:16 +0000",
+      "title_th": "Google Antigravity kicks off 2027 with Gemini quota reset",
+      "summary_th": "Following the previous one on Christmas Eve, Google Antigravity is rolling out another Gemini quota reset to celebrate 2027. more…"
     },
     {
-      "source": "9to5Mac",
+      "source": "9to5Google",
       "flag": "",
       "category": "gadget",
-      "title_en": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
-      "summary_en": "In a year marked by AI-related headwinds , component shortages , a CEO transition , and regulatory uncertainty , Apple closed 2026 as the best-performing company among its peers. Here are the details. more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-sep-2026-keynote.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/",
-      "published": "Thu, 31 Dec 2026 22:27:26 +0000",
-      "title_th": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
-      "summary_th": "In a year marked by AI-related headwinds , component shortages , a CEO transition , and regulatory uncertainty , Apple closed 2026 as the best-performing company among its peers. Here are the details. more…"
+      "title_en": "Google botched the Pixel HiLight launch, but potential remains",
+      "summary_en": "You only get one chance to make a first impression. The HiLight notification light on the Pixel 11 Pro, Pro XL, and Fold botched its debut by launching with too few features. That said, it’s now something I use regularly, and I think Google should keep iterating on it. There is potential for HiLight to be a differentiator for the Pixel series. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/Pixel-11-Pro-Hilight-Phone-Call.jpg?quality=82&strip=all&resize=1200,628",
+      "link": "https://9to5google.com/2027/01/01/pixel-hilight-potential/",
+      "published": "Fri, 01 Jan 2027 20:00:00 +0000",
+      "title_th": "Google botched the Pixel HiLight launch, but potential remains",
+      "summary_th": "You only get one chance to make a first impression. The HiLight notification light on the Pixel 11 Pro, Pro XL, and Fold botched its debut by launching with too few features. That said, it’s now something I use regularly, and I think Google should keep iterating on it. There is potential for HiLight to be a differentiator for the Pixel series. more…"
     },
     {
       "source": "9to5Google",
@@ -517,30 +541,6 @@
       "published": "Thu, 31 Dec 2026 19:09:24 +0000",
       "title_th": "Honor confirms its wide foldable will debut at MWC 2027",
       "summary_th": "Honor’s first wide foldable is expected to be called the Magic V7, replacing the taller form factor the series has been known for. more…"
-    },
-    {
-      "source": "9to5Google",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "The one kitchen upgrade that can help your New Year’s water habit stick",
-      "summary_en": "The problem with most New Year’s resolutions is that they’re designed for a version of January where you have plenty of time. Then school starts again, the first meeting gets moved up, and the water bottle you meant to take with you is still sitting by the sink. If drinking more water is one of your goals for 2027, start with something you already do. Fill your bottle while breakfast cooks. Put a pitcher on your desk before your first meeting. Make a cup of tea when you close your laptop for the day. You don’t need another reminder if getting a glass of water is already the easiest thing to do. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/image_39233a.jpeg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/31/the-one-kitchen-upgrade-that-can-help-your-new-years-water-habit-stick/",
-      "published": "Thu, 31 Dec 2026 14:15:00 +0000",
-      "title_th": "The one kitchen upgrade that can help your New Year’s water habit stick",
-      "summary_th": "The problem with most New Year’s resolutions is that they’re designed for a version of January where you have plenty of time. Then school starts again, the first meeting gets moved up, and the water bottle you meant to take with you is still sitting by the sink. If drinking more water is one of your goals for 2027, start with something you already do. Fill your bottle while breakfast cooks. Put a pitcher on your desk before your first meeting. Make a cup of tea when you close your laptop for the day. You don’t need another reminder if getting a glass of water is already the easiest thing to do. more…"
-    },
-    {
-      "source": "9to5Google",
-      "flag": "",
-      "category": "gadget",
-      "title_en": "Gmail for Android gets big M3 Expressive settings redesign",
-      "summary_en": "A quality-of-life update to Gmail for Android redesigns settings with Material 3 Expressive for a more streamlined and user-friendly experience. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/gmail-1.jpg?quality=82&strip=all&resize=1200,628",
-      "link": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/",
-      "published": "Wed, 30 Dec 2026 22:03:04 +0000",
-      "title_th": "Gmail for Android gets big M3 Expressive settings redesign",
-      "summary_th": "A quality-of-life update to Gmail for Android redesigns settings with Material 3 Expressive for a more streamlined and user-friendly experience. more…"
     },
     {
       "source": "Electrek",
@@ -733,32 +733,32 @@
     {
       "channel": "Beartai",
       "country": "TH",
+      "title_en": "พ่อให้เล่นชั่วโมงเดียว หลานบอกลุงว่า ได้ทั้งวัน",
+      "video_id": "J-6Avis29R0",
+      "link": "https://www.youtube.com/shorts/J-6Avis29R0",
+      "thumbnail": "https://i3.ytimg.com/vi/J-6Avis29R0/hqdefault.jpg",
+      "published": "2027-01-02T00:00:16+00:00",
+      "title_th": "พ่อให้เล่นชั่วโมงเดียว หลานบอกลุงว่า ได้ทั้งวัน"
+    },
+    {
+      "channel": "Beartai",
+      "country": "TH",
+      "title_en": "พาลูกไปหาหมอ ทำไมต้องแก้ที่พ่อแม่ ?",
+      "video_id": "4tB-YnhtKuw",
+      "link": "https://www.youtube.com/shorts/4tB-YnhtKuw",
+      "thumbnail": "https://i1.ytimg.com/vi/4tB-YnhtKuw/hqdefault.jpg",
+      "published": "2027-01-01T23:00:26+00:00",
+      "title_th": "พาลูกไปหาหมอ ทำไมต้องแก้ที่พ่อแม่ ?"
+    },
+    {
+      "channel": "Beartai",
+      "country": "TH",
       "title_en": "ไม่ได้ล้ม แค่เลิกเร็วไป",
       "video_id": "ICKNKm8UDNU",
       "link": "https://www.youtube.com/shorts/ICKNKm8UDNU",
       "thumbnail": "https://i2.ytimg.com/vi/ICKNKm8UDNU/hqdefault.jpg",
       "published": "2027-01-01T14:00:24+00:00",
       "title_th": "ไม่ได้ล้ม แค่เลิกเร็วไป"
-    },
-    {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "ความรักปราบเครียดได้จริงไหม ?",
-      "video_id": "QGOSzHNKIZY",
-      "link": "https://www.youtube.com/shorts/QGOSzHNKIZY",
-      "thumbnail": "https://i2.ytimg.com/vi/QGOSzHNKIZY/hqdefault.jpg",
-      "published": "2027-01-01T12:00:09+00:00",
-      "title_th": "ความรักปราบเครียดได้จริงไหม ?"
-    },
-    {
-      "channel": "Beartai",
-      "country": "TH",
-      "title_en": "ศาลสั่งคุกหมื่นปี แต่ติดจริงไม่ถึง 20 ปี",
-      "video_id": "DOGt5asURqk",
-      "link": "https://www.youtube.com/shorts/DOGt5asURqk",
-      "thumbnail": "https://i1.ytimg.com/vi/DOGt5asURqk/hqdefault.jpg",
-      "published": "2027-01-01T08:00:09+00:00",
-      "title_th": "ศาลสั่งคุกหมื่นปี แต่ติดจริงไม่ถึง 20 ปี"
     },
     {
       "channel": "Droidsans",
